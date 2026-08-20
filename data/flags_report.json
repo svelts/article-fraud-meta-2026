@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "2508.02283",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_data"
+ },
+ {
+  "id": "2508.06574",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2508.06574",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_public_code"
+ },
+ {
+  "id": "2508.09237",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2508.09237",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_realistic_prevalence,affiliation_type"
+ },
+ {
+  "id": "2508.09765",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods"
+ },
+ {
+  "id": "2508.11021",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2508.11021",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,strongest_baseline_family"
+ },
+ {
+  "id": "2508.12641",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2508.14699",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2508.14699",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,has_comparison_table,q_realistic_prevalence"
+ },
+ {
+  "id": "2508.16915",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_strong_classical_baseline,has_comparison_table"
+ },
+ {
+  "id": "2508.20829",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_temporal_split,q_realistic_prevalence,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2508.21366",
+  "field": "uncertain",
+  "detail": "has_comparison_table,strongest_baseline_family"
+ },
+ {
+  "id": "2509.00931",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2509.00931",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family"
+ },
+ {
+  "id": "2509.03260",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2509.03260",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2509.03260",
+  "field": "uncertain",
+  "detail": "primary_method,affiliation_type,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2509.05362",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2509.05362",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2509.05362",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_code,q_multi_seed_or_ci,baseline_methods"
+ },
+ {
+  "id": "2509.03860",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2509.03860",
+  "field": "uncertain",
+  "detail": "q_temporal_split,component_methods,baseline_methods"
+ },
+ {
+  "id": "2509.03939",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2509.08380",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said none_stated"
+ },
+ {
+  "id": "2509.08380",
+  "field": "uncertain",
+  "detail": "baseline_methods,strongest_baseline_family,q_cost_aware_metric,q_strong_classical_baseline,component_methods,affiliation_type,q_deployment"
+ },
+ {
+  "id": "2509.08493",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_cost_aware_metric,has_comparison_table"
+ },
+ {
+  "id": "2509.09127",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,has_comparison_table"
+ },
+ {
+  "id": "2509.09928",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,primary_method_name"
+ },
+ {
+  "id": "2509.12255",
+  "field": "uncertain",
+  "detail": "component_methods,baseline_methods,strongest_baseline_family,q_temporal_split,has_comparison_table"
+ },
+ {
+  "id": "2509.12262",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_data"
+ },
+ {
+  "id": "2509.10715",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_public_data"
+ },
+ {
+  "id": "2509.11595",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2509.11595",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2509.11595",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence,q_public_code,has_comparison_table"
+ },
+ {
+  "id": "2509.19359",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2509.19359",
+  "field": "uncertain",
+  "detail": "baseline_methods,strongest_baseline_family,q_strong_classical_baseline,primary_method_name"
+ },
+ {
+  "id": "2509.15044",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2509.15493",
+  "field": "q_deployment",
+  "detail": "DOWNGRADE: abstract said pilot"
+ },
+ {
+  "id": "2509.15493",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_strong_classical_baseline,q_multi_seed_or_ci,q_realistic_prevalence,q_deployment"
+ },
+ {
+  "id": "2509.17176",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,has_comparison_table,baseline_methods"
+ },
+ {
+  "id": "2509.18405",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_public_data,component_methods"
+ },
+ {
+  "id": "2509.18499",
+  "field": "q_public_data",
+  "detail": "coded unclear, first-pass public-data=True"
+ },
+ {
+  "id": "2509.18499",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2509.18499",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence,q_public_data"
+ },
+ {
+  "id": "2509.18719",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said offline_only"
+ },
+ {
+  "id": "2509.18719",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2509.18719",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,q_strong_classical_baseline,q_deployment"
+ },
+ {
+  "id": "2509.18739",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,baseline_methods,q_strong_classical_baseline"
+ },
+ {
+  "id": "2509.19032",
+  "field": "uncertain",
+  "detail": "component_methods,affiliation_type,q_temporal_split"
+ },
+ {
+  "id": "2509.20339",
+  "field": "q_deployment",
+  "detail": "DOWNGRADE: abstract said production"
+ },
+ {
+  "id": "2509.20339",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_cost_aware_metric,component_methods"
+ },
+ {
+  "id": "2509.25245",
+  "field": "q_public_data",
+  "detail": "coded unclear, first-pass public-data=True"
+ },
+ {
+  "id": "2509.25245",
+  "field": "uncertain",
+  "detail": "q_public_data,recurring_benchmarks_used,q_strong_classical_baseline"
+ },
+ {
+  "id": "2509.23101",
+  "field": "q_temporal_split",
+  "detail": "coded no, 10 temporal-split mentions"
+ },
+ {
+  "id": "2509.23101",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2509.23101",
+  "field": "uncertain",
+  "detail": "q_temporal_split,has_comparison_table,component_methods,q_cost_aware_metric"
+ },
+ {
+  "id": "2509.23712",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,baseline_methods"
+ },
+ {
+  "id": "2509.25410",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2509.25410",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split,q_strong_classical_baseline,q_realistic_prevalence"
+ },
+ {
+  "id": "2510.00156",
+  "field": "q_public_data",
+  "detail": "coded unclear, first-pass public-data=True"
+ },
+ {
+  "id": "2510.00156",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_public_data,component_methods"
+ },
+ {
+  "id": "2510.02165",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2510.02165",
+  "field": "uncertain",
+  "detail": "primary_method,affiliation_type,baseline_methods"
+ },
+ {
+  "id": "2510.03819",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_public_data,other_named_datasets"
+ },
+ {
+  "id": "2510.05676",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2510.05676",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,strongest_baseline_family"
+ },
+ {
+  "id": "2510.06211",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2510.06211",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_multi_seed_or_ci,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2510.08948",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_strong_classical_baseline"
+ },
+ {
+  "id": "2510.10102",
+  "field": "uncertain",
+  "detail": "component_methods,baseline_methods,q_realistic_prevalence,q_strong_classical_baseline"
+ },
+ {
+  "id": "2510.17848",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2510.17848",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_cost_aware_metric,q_multi_seed_or_ci,component_methods,baseline_methods"
+ },
+ {
+  "id": "2510.12652",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2510.12652",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2510.12652",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2510.13205",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2510.13205",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_realistic_prevalence"
+ },
+ {
+  "id": "2510.18493",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,baseline_methods,component_methods"
+ },
+ {
+  "id": "2510.19957",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said none_stated"
+ },
+ {
+  "id": "2510.19957",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family"
+ },
+ {
+  "id": "2511.00047",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2511.00047",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2511.00047",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence,q_multi_seed_or_ci,component_methods"
+ },
+ {
+  "id": "2511.01746",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2511.01746",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2511.15434",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2511.15434",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_cost_aware_metric"
+ },
+ {
+  "id": "2512.02534",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_public_code,component_methods"
+ },
+ {
+  "id": "2512.02726",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_public_data,q_cost_aware_metric,q_realistic_prevalence"
+ },
+ {
+  "id": "2512.03696",
+  "field": "uncertain",
+  "detail": "baseline_methods,strongest_baseline_family,q_strong_classical_baseline,q_temporal_split,recurring_benchmarks_used,has_comparison_table"
+ },
+ {
+  "id": "2512.06240",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2512.06240",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_temporal_split,other_named_datasets"
+ },
+ {
+  "id": "2512.06555",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_realistic_prevalence,component_methods,q_public_data"
+ },
+ {
+  "id": "2512.06648",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2512.06648",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split"
+ },
+ {
+  "id": "2512.06925",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2512.06925",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,q_public_data,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2512.12174",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,affiliation_type,q_cost_aware_metric"
+ },
+ {
+  "id": "2512.12689",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_strong_classical_baseline,has_comparison_table"
+ },
+ {
+  "id": "2512.13040",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_multi_seed_or_ci,component_methods"
+ },
+ {
+  "id": "2512.14410",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_strong_classical_baseline"
+ },
+ {
+  "id": "2512.16037",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods"
+ },
+ {
+  "id": "2512.17660",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_public_code,component_methods,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2512.18133",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said offline_only"
+ },
+ {
+  "id": "2512.18133",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2512.19061",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said offline_only"
+ },
+ {
+  "id": "2512.19061",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2512.21866",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2512.21866",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,baseline_methods"
+ },
+ {
+  "id": "2512.23124",
+  "field": "uncertain",
+  "detail": "primary_method"
+ },
+ {
+  "id": "2601.01392",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_cost_aware_metric"
+ },
+ {
+  "id": "2601.05578",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,primary_method_name"
+ },
+ {
+  "id": "2601.06241",
+  "field": "q_public_data",
+  "detail": "coded no, first-pass public-data=True"
+ },
+ {
+  "id": "2601.06241",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,affiliation_type,component_methods"
+ },
+ {
+  "id": "2601.06774",
+  "field": "uncertain",
+  "detail": "q_temporal_split,has_comparison_table,strongest_baseline_family,component_methods"
+ },
+ {
+  "id": "2601.06800",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2601.06800",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,component_methods"
+ },
+ {
+  "id": "2601.07276",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2601.07276",
+  "field": "q_deployment",
+  "detail": "DOWNGRADE: abstract said pilot"
+ },
+ {
+  "id": "2601.07276",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_realistic_prevalence,q_deployment,recurring_benchmarks_used,q_public_data"
+ },
+ {
+  "id": "2601.11073",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,baseline_methods"
+ },
+ {
+  "id": "2601.12839",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2601.12839",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_code"
+ },
+ {
+  "id": "2601.13581",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2601.13581",
+  "field": "affiliation_type",
+  "detail": "coded public_sector, parser academic"
+ },
+ {
+  "id": "2601.13581",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,q_public_code,affiliation_type"
+ },
+ {
+  "id": "2601.17935",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,primary_method"
+ },
+ {
+  "id": "2601.19684",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2601.19684",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,component_methods,primary_method_name"
+ },
+ {
+  "id": "2601.21446",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2601.22426",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_temporal_split,has_comparison_table"
+ },
+ {
+  "id": "2601.22579",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2601.22579",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence"
+ },
+ {
+  "id": "2601.22800",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_temporal_split,has_comparison_table"
+ },
+ {
+  "id": "2601.22949",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family"
+ },
+ {
+  "id": "2602.02641",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_multi_seed_or_ci,q_public_code,has_comparison_table"
+ },
+ {
+  "id": "2602.06955",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family"
+ },
+ {
+  "id": "2603.13237",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2602.15773",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_cost_aware_metric,q_temporal_split,q_public_code"
+ },
+ {
+  "id": "2602.17842",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_public_code"
+ },
+ {
+  "id": "2603.06632",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_cost_aware_metric"
+ },
+ {
+  "id": "2602.23599",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2602.23599",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_realistic_prevalence,q_multi_seed_or_ci,q_cost_aware_metric"
+ },
+ {
+  "id": "2602.24223",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_cost_aware_metric,q_public_data,q_deployment"
+ },
+ {
+  "id": "2603.13290",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,baseline_methods,q_realistic_prevalence"
+ },
+ {
+  "id": "2603.01863",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2603.01863",
+  "field": "uncertain",
+  "detail": "component_methods,q_cost_aware_metric,has_comparison_table"
+ },
+ {
+  "id": "2603.01874",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2603.01874",
+  "field": "q_deployment",
+  "detail": "DOWNGRADE: abstract said pilot"
+ },
+ {
+  "id": "2603.01874",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_cost_aware_metric,q_deployment"
+ },
+ {
+  "id": "2603.06671",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2603.06671",
+  "field": "uncertain",
+  "detail": "recurring_benchmarks_used,baseline_methods,primary_method_name,affiliation_type"
+ },
+ {
+  "id": "2603.03106",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split"
+ },
+ {
+  "id": "2603.06473",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence"
+ },
+ {
+  "id": "2603.11358",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2603.11358",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,baseline_methods"
+ },
+ {
+  "id": "2603.13014",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2603.13014",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split"
+ },
+ {
+  "id": "2603.13566",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_temporal_split,baseline_methods"
+ },
+ {
+  "id": "2603.13617",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2603.13617",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_multi_seed_or_ci,baseline_methods,primary_method_name"
+ },
+ {
+  "id": "2603.19314",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2603.19314",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2603.14592",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence"
+ },
+ {
+  "id": "2603.16080",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,component_methods,q_realistic_prevalence"
+ },
+ {
+  "id": "2604.19755",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2604.19755",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_realistic_prevalence,q_cost_aware_metric,recurring_benchmarks_used,component_methods"
+ },
+ {
+  "id": "2603.23584",
+  "field": "uncertain",
+  "detail": "q_temporal_split,affiliation_type"
+ },
+ {
+  "id": "2603.26290",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_cost_aware_metric,q_public_data,other_named_datasets"
+ },
+ {
+  "id": "2605.21490",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,component_methods"
+ },
+ {
+  "id": "2605.16268",
+  "field": "uncertain",
+  "detail": "baseline_methods,strongest_baseline_family,q_deployment,has_comparison_table"
+ },
+ {
+  "id": "2604.01315",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2604.02899",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_strong_classical_baseline,q_realistic_prevalence,has_comparison_table"
+ },
+ {
+  "id": "2604.07952",
+  "field": "uncertain",
+  "detail": "primary_method,has_comparison_table,component_methods,baseline_methods"
+ },
+ {
+  "id": "2604.13125",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2604.13125",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,baseline_methods,component_methods,q_temporal_split,has_comparison_table,affiliation_type"
+ },
+ {
+  "id": "2604.12241",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2604.12329",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2604.14231",
+  "field": "q_temporal_split",
+  "detail": "coded no, 4 temporal-split mentions"
+ },
+ {
+  "id": "2604.14231",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_cost_aware_metric,recurring_benchmarks_used,affiliation_type"
+ },
+ {
+  "id": "2604.14235",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.05215",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2605.05215",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_cost_aware_metric,q_deployment"
+ },
+ {
+  "id": "2604.17420",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2604.17420",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_multi_seed_or_ci,strongest_baseline_family"
+ },
+ {
+  "id": "2604.19514",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_code"
+ },
+ {
+  "id": "2604.20652",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2604.20652",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,has_comparison_table,q_public_data"
+ },
+ {
+  "id": "2604.21093",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2604.21093",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_realistic_prevalence,q_cost_aware_metric,has_comparison_table"
+ },
+ {
+  "id": "2608.07471",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence,q_public_code,has_comparison_table"
+ },
+ {
+  "id": "2604.21789",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2604.21789",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2604.21789",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2604.22096",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_cost_aware_metric"
+ },
+ {
+  "id": "2604.23437",
+  "field": "q_cost_aware_metric",
+  "detail": "coded yes, no cost/budget metric mentions"
+ },
+ {
+  "id": "2604.23437",
+  "field": "uncertain",
+  "detail": "component_methods,baseline_methods,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2604.23494",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2604.23494",
+  "field": "q_public_code",
+  "detail": "coded no, first-pass own-link=True"
+ },
+ {
+  "id": "2604.23494",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,baseline_methods,strongest_baseline_family,has_comparison_table"
+ },
+ {
+  "id": "2604.24590",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2604.24590",
+  "field": "uncertain",
+  "detail": "component_methods,strongest_baseline_family,q_cost_aware_metric,has_comparison_table"
+ },
+ {
+  "id": "2607.19350",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,component_methods,baseline_methods"
+ },
+ {
+  "id": "2605.01207",
+  "field": "q_temporal_split",
+  "detail": "coded no, 3 temporal-split mentions"
+ },
+ {
+  "id": "2605.01207",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2605.01207",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_strong_classical_baseline,q_cost_aware_metric"
+ },
+ {
+  "id": "2605.02502",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2605.02502",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_temporal_split,q_realistic_prevalence,q_public_code,affiliation_type,has_comparison_table"
+ },
+ {
+  "id": "2605.07383",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said offline_only"
+ },
+ {
+  "id": "2605.07383",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.10522",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said none_stated"
+ },
+ {
+  "id": "2605.10522",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_deployment,q_cost_aware_metric"
+ },
+ {
+  "id": "2605.11232",
+  "field": "q_multi_seed_or_ci",
+  "detail": "coded yes, 0 seed/CI mentions"
+ },
+ {
+  "id": "2605.11232",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_cost_aware_metric"
+ },
+ {
+  "id": "2605.12243",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_realistic_prevalence,q_cost_aware_metric,q_public_data,has_comparison_table"
+ },
+ {
+  "id": "2605.12782",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2605.12782",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_temporal_split"
+ },
+ {
+  "id": "2605.18844",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2605.18844",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence,q_strong_classical_baseline,q_multi_seed_or_ci,has_comparison_table"
+ },
+ {
+  "id": "2605.17039",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2605.17039",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,strongest_baseline_family"
+ },
+ {
+  "id": "2605.17245",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.18913",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_realistic_prevalence,affiliation_type"
+ },
+ {
+  "id": "2605.17891",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,baseline_methods,component_methods"
+ },
+ {
+  "id": "2605.20032",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.20157",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence,q_deployment"
+ },
+ {
+  "id": "2605.21164",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.26135",
+  "field": "affiliation_type",
+  "detail": "coded unclear, parser academic"
+ },
+ {
+  "id": "2605.26135",
+  "field": "uncertain",
+  "detail": "q_cost_aware_metric,affiliation_type"
+ },
+ {
+  "id": "2605.25442",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2605.25442",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2605.25442",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,q_cost_aware_metric,q_realistic_prevalence,q_temporal_split"
+ },
+ {
+  "id": "2605.26040",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,baseline_methods,q_realistic_prevalence,q_temporal_split"
+ },
+ {
+  "id": "2605.27557",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2605.28524",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,q_multi_seed_or_ci,baseline_methods"
+ },
+ {
+  "id": "2605.29272",
+  "field": "uncertain",
+  "detail": "primary_method,has_comparison_table"
+ },
+ {
+  "id": "2605.31257",
+  "field": "uncertain",
+  "detail": "primary_method"
+ },
+ {
+  "id": "2606.00672",
+  "field": "uncertain",
+  "detail": "component_methods,baseline_methods,q_cost_aware_metric"
+ },
+ {
+  "id": "2607.01257",
+  "field": "affiliation_type",
+  "detail": "coded academic, parser mixed"
+ },
+ {
+  "id": "2607.01257",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,affiliation_type"
+ },
+ {
+  "id": "2606.08146",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2606.08146",
+  "field": "uncertain",
+  "detail": "component_methods,baseline_methods,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2606.08345",
+  "field": "uncertain",
+  "detail": "affiliation_type,has_comparison_table,q_public_data"
+ },
+ {
+  "id": "2606.10393",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,component_methods"
+ },
+ {
+  "id": "2606.16659",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_public_code,q_public_data,has_comparison_table,institutions"
+ },
+ {
+  "id": "2606.16663",
+  "field": "uncertain",
+  "detail": "baseline_methods,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2606.17555",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,affiliation_type,q_strong_classical_baseline,q_public_code"
+ },
+ {
+  "id": "2606.18444",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2606.18444",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence,baseline_methods"
+ },
+ {
+  "id": "2607.09704",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,has_comparison_table,component_methods"
+ },
+ {
+  "id": "2606.24523",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_public_data,component_methods"
+ },
+ {
+  "id": "2606.25007",
+  "field": "uncertain",
+  "detail": "q_cost_aware_metric,baseline_methods"
+ },
+ {
+  "id": "2606.26189",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_realistic_prevalence"
+ },
+ {
+  "id": "2606.28002",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2606.28002",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split"
+ },
+ {
+  "id": "2606.28048",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2606.28048",
+  "field": "uncertain",
+  "detail": "primary_method,component_methods,baseline_methods,strongest_baseline_family,q_cost_aware_metric,has_comparison_table"
+ },
+ {
+  "id": "2606.28134",
+  "field": "uncertain",
+  "detail": "primary_method,q_multi_seed_or_ci,q_realistic_prevalence"
+ },
+ {
+  "id": "2607.00477",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,component_methods,baseline_methods,strongest_baseline_family"
+ },
+ {
+  "id": "2607.04184",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_public_data,q_temporal_split"
+ },
+ {
+  "id": "2607.07751",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2607.07751",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_temporal_split,q_realistic_prevalence,q_public_code,has_comparison_table"
+ },
+ {
+  "id": "2607.09528",
+  "field": "q_temporal_split",
+  "detail": "coded no, 6 temporal-split mentions"
+ },
+ {
+  "id": "2607.09528",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2607.09528",
+  "field": "uncertain",
+  "detail": "component_methods,strongest_baseline_family,q_temporal_split,q_realistic_prevalence,has_comparison_table"
+ },
+ {
+  "id": "2607.09641",
+  "field": "uncertain",
+  "detail": "strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2607.10131",
+  "field": "uncertain",
+  "detail": "primary_method,q_cost_aware_metric,q_public_code,strongest_baseline_family"
+ },
+ {
+  "id": "2607.10317",
+  "field": "q_public_data",
+  "detail": "coded yes, first-pass public-data=False"
+ },
+ {
+  "id": "2607.10317",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2607.13078",
+  "field": "uncertain",
+  "detail": "q_public_code,primary_method_name"
+ },
+ {
+  "id": "2607.11107",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,baseline_methods,component_methods"
+ },
+ {
+  "id": "2607.11212",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence"
+ },
+ {
+  "id": "2607.11707",
+  "field": "uncertain",
+  "detail": "primary_method_name,component_methods,q_cost_aware_metric,q_public_code"
+ },
+ {
+  "id": "2607.14686",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,baseline_methods"
+ },
+ {
+  "id": "2607.17353",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2607.17353",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2607.17353",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_multi_seed_or_ci"
+ },
+ {
+  "id": "2607.17586",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_realistic_prevalence,component_methods"
+ },
+ {
+  "id": "2607.18616",
+  "field": "uncertain",
+  "detail": "q_multi_seed_or_ci,primary_method_name,affiliation_type"
+ },
+ {
+  "id": "2607.18869",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2607.18869",
+  "field": "uncertain",
+  "detail": "primary_method,strongest_baseline_family,q_cost_aware_metric"
+ },
+ {
+  "id": "2607.19259",
+  "field": "q_temporal_split",
+  "detail": "coded no, 5 temporal-split mentions"
+ },
+ {
+  "id": "2607.19259",
+  "field": "affiliation_type",
+  "detail": "coded mixed, parser academic"
+ },
+ {
+  "id": "2607.19259",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,baseline_methods,primary_method_name"
+ },
+ {
+  "id": "2607.19266",
+  "field": "q_temporal_split",
+  "detail": "coded no, 4 temporal-split mentions"
+ },
+ {
+  "id": "2607.19266",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_cost_aware_metric"
+ },
+ {
+  "id": "2607.21449",
+  "field": "uncertain",
+  "detail": "primary_method,q_multi_seed_or_ci,q_realistic_prevalence"
+ },
+ {
+  "id": "2607.23075",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_public_data"
+ },
+ {
+  "id": "2608.02168",
+  "field": "q_temporal_split",
+  "detail": "coded yes, 0 temporal-split keyword mentions"
+ },
+ {
+  "id": "2608.02168",
+  "field": "q_deployment",
+  "detail": "UPGRADE: abstract said offline_only"
+ },
+ {
+  "id": "2608.02168",
+  "field": "uncertain",
+  "detail": "primary_method,q_temporal_split,strongest_baseline_family"
+ },
+ {
+  "id": "2608.03063",
+  "field": "uncertain",
+  "detail": "q_realistic_prevalence,component_methods,baseline_methods"
+ },
+ {
+  "id": "2608.15177",
+  "field": "uncertain",
+  "detail": "q_temporal_split,q_multi_seed_or_ci,has_comparison_table"
+ },
+ {
+  "id": "2608.15447",
+  "field": "uncertain",
+  "detail": "primary_method,affiliation_type,strongest_baseline_family,baseline_methods"
+ },
+ {
+  "id": "2608.15718",
+  "field": "uncertain",
+  "detail": "primary_method,primary_method_name,component_methods,baseline_methods"
+ },
+ {
+  "id": "2608.15768",
+  "field": "uncertain",
+  "detail": "primary_method,baseline_methods,strongest_baseline_family,q_realistic_prevalence,recurring_benchmarks_used"
+ },
+ {
+  "id": "2608.17355",
+  "field": "q_public_code",
+  "detail": "coded yes, first-pass own-link=False"
+ },
+ {
+  "id": "2608.17355",
+  "field": "uncertain",
+  "detail": "primary_method,q_realistic_prevalence,q_temporal_split,affiliation_type,baseline_methods"
+ }
+]

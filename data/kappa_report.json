@@ -1,0 +1,499 @@
+{
+ "summary": {
+  "n_papers": 40,
+  "min_kappa": 0.875,
+  "median_kappa": 1.0,
+  "max_kappa": 1.0,
+  "fields_below_06": []
+ },
+ "fields": {
+  "q_temporal_split": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     28,
+     28
+    ],
+    "true": [
+     12,
+     12
+    ]
+   }
+  },
+  "q_realistic_prevalence": {
+   "kappa": 0.886,
+   "ci": [
+    0.733,
+    1.04
+   ],
+   "agreement": 0.95,
+   "n": 40,
+   "distribution": {
+    "false": [
+     26,
+     28
+    ],
+    "true": [
+     14,
+     12
+    ]
+   }
+  },
+  "q_strong_classical_baseline": {
+   "kappa": 0.89,
+   "ci": [
+    0.742,
+    1.039
+   ],
+   "agreement": 0.95,
+   "n": 40,
+   "distribution": {
+    "false": [
+     26,
+     26
+    ],
+    "true": [
+     14,
+     14
+    ]
+   }
+  },
+  "q_multi_seed_or_ci": {
+   "kappa": 0.875,
+   "ci": [
+    0.633,
+    1.117
+   ],
+   "agreement": 0.975,
+   "n": 40,
+   "distribution": {
+    "false": [
+     36,
+     35
+    ],
+    "true": [
+     4,
+     5
+    ]
+   }
+  },
+  "q_cost_aware_metric": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     29,
+     29
+    ],
+    "true": [
+     11,
+     11
+    ]
+   }
+  },
+  "q_public_code": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     32,
+     32
+    ],
+    "true": [
+     8,
+     8
+    ]
+   }
+  },
+  "q_public_data": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     17,
+     17
+    ],
+    "true": [
+     23,
+     23
+    ]
+   }
+  },
+  "q_deployment": {
+   "kappa": 0.935,
+   "ci": [
+    0.811,
+    1.06
+   ],
+   "agreement": 0.975,
+   "n": 40,
+   "distribution": {
+    "false": [
+     29,
+     30
+    ],
+    "true": [
+     11,
+     10
+    ]
+   }
+  },
+  "affiliation_type": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "academic": [
+     18,
+     18
+    ],
+    "industry": [
+     8,
+     8
+    ],
+    "mixed": [
+     9,
+     9
+    ],
+    "unclear": [
+     5,
+     5
+    ]
+   }
+  },
+  "industry_involved": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     23,
+     23
+    ],
+    "true": [
+     17,
+     17
+    ]
+   }
+  },
+  "primary_family": {
+   "kappa": 0.885,
+   "ci": [
+    0.778,
+    0.992
+   ],
+   "agreement": 0.9,
+   "n": 40,
+   "distribution": {
+    "anomaly": [
+     2,
+     2
+    ],
+    "federated_privacy": [
+     1,
+     1
+    ],
+    "generative": [
+     2,
+     2
+    ],
+    "gnn": [
+     9,
+     9
+    ],
+    "llm": [
+     7,
+     8
+    ],
+    "not_applicable": [
+     4,
+     2
+    ],
+    "other": [
+     5,
+     6
+    ],
+    "quantum": [
+     1,
+     1
+    ],
+    "rl_bandit": [
+     4,
+     4
+    ],
+    "rules": [
+     2,
+     2
+    ],
+    "ssl": [
+     1,
+     1
+    ],
+    "tabular_classical": [
+     1,
+     1
+    ],
+    "tabular_dl": [
+     1,
+     1
+    ]
+   }
+  },
+  "primary_method": {
+   "kappa": 0.89,
+   "ci": [
+    0.788,
+    0.992
+   ],
+   "agreement": 0.9,
+   "n": 40,
+   "distribution": {
+    "contrastive_ssl": [
+     1,
+     1
+    ],
+    "diffusion": [
+     1,
+     1
+    ],
+    "ensemble_stacking": [
+     1,
+     1
+    ],
+    "federated": [
+     1,
+     1
+    ],
+    "gan": [
+     1,
+     1
+    ],
+    "gat": [
+     1,
+     1
+    ],
+    "gcn": [
+     1,
+     1
+    ],
+    "gnn_generic": [
+     3,
+     3
+    ],
+    "graphsage": [
+     1,
+     1
+    ],
+    "hetero_gnn": [
+     2,
+     2
+    ],
+    "isolation_forest": [
+     2,
+     2
+    ],
+    "llm_named": [
+     7,
+     8
+    ],
+    "not_applicable": [
+     4,
+     2
+    ],
+    "other": [
+     5,
+     6
+    ],
+    "quantum": [
+     1,
+     1
+    ],
+    "rl": [
+     4,
+     4
+    ],
+    "rules_heuristics": [
+     2,
+     2
+    ],
+    "tabnet": [
+     1,
+     1
+    ],
+    "temporal_gnn": [
+     1,
+     1
+    ]
+   }
+  },
+  "strongest_baseline_family": {
+   "kappa": 0.909,
+   "ci": [
+    0.81,
+    1.008
+   ],
+   "agreement": 0.925,
+   "n": 40,
+   "distribution": {
+    "deep_nongraph": [
+     4,
+     5
+    ],
+    "gbdt": [
+     9,
+     8
+    ],
+    "gnn": [
+     9,
+     9
+    ],
+    "llm": [
+     6,
+     5
+    ],
+    "none_run": [
+     8,
+     9
+    ],
+    "other_classical": [
+     2,
+     1
+    ],
+    "unclear": [
+     2,
+     3
+    ]
+   }
+  },
+  "benchmark_user": {
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "agreement": 1.0,
+   "n": 40,
+   "distribution": {
+    "false": [
+     31,
+     31
+    ],
+    "true": [
+     9,
+     9
+    ]
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "id": "2509.20339",
+   "field": "q_realistic_prevalence",
+   "A": "yes",
+   "B": "unclear",
+   "evidence_A": "tens of millions of sessions with a very low ATO base rate (extreme class imbalance)",
+   "evidence_B": "The dataset comprises tens of millions of sessions with a very low ATO base rate (extreme class imbalance)."
+  },
+  {
+   "id": "2604.19755",
+   "field": "q_realistic_prevalence",
+   "A": "yes",
+   "B": "unclear",
+   "evidence_A": "Random baseline (p=0.019)",
+   "evidence_B": ""
+  },
+  {
+   "id": "2509.19359",
+   "field": "q_strong_classical_baseline",
+   "A": "yes",
+   "B": "unclear",
+   "evidence_A": "In conclusion the GCN model outperforms the XGBoost algorithm, which confirms our research question.",
+   "evidence_B": "In conclusion the GCN model outperforms the XGBoost algorithm, which confirms our research question."
+  },
+  {
+   "id": "2512.14410",
+   "field": "q_strong_classical_baseline",
+   "A": "no",
+   "B": "yes",
+   "evidence_A": "",
+   "evidence_B": "a simplified, algorithmic ranking of feature importance specifically derived from the XGBoost classifier"
+  },
+  {
+   "id": "2509.15493",
+   "field": "q_multi_seed_or_ci",
+   "A": "no",
+   "B": "yes",
+   "evidence_A": "",
+   "evidence_B": "Random Forest | > 400 | 08.5\u00b10.5 | 86.6\u00b11.6 | 41.5\u00b12.1"
+  },
+  {
+   "id": "2509.18719",
+   "field": "q_deployment",
+   "A": "yes",
+   "B": "no",
+   "evidence_A": "In production, it achieves inference latencies of less than 50 milliseconds using standard CPU infrastructure",
+   "evidence_B": "the model supports efficient deployment across both transaction stages"
+  },
+  {
+   "id": "2509.15493",
+   "field": "primary_family",
+   "A": "rules",
+   "B": "other",
+   "evidence_A": "",
+   "evidence_B": ""
+  },
+  {
+   "id": "2510.19957",
+   "field": "primary_family",
+   "A": "not_applicable",
+   "B": "other",
+   "evidence_A": "",
+   "evidence_B": ""
+  },
+  {
+   "id": "2605.10522",
+   "field": "primary_family",
+   "A": "other",
+   "B": "rules",
+   "evidence_A": "",
+   "evidence_B": ""
+  },
+  {
+   "id": "2607.17353",
+   "field": "primary_family",
+   "A": "not_applicable",
+   "B": "llm",
+   "evidence_A": "",
+   "evidence_B": ""
+  }
+ ]
+}

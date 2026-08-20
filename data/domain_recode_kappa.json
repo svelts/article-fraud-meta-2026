@@ -1,0 +1,553 @@
+{
+ "n": 40,
+ "kappa_primary_label": 0.858,
+ "primary_agreement": 0.875,
+ "any_overlap": 0.95,
+ "rows": [
+  {
+   "id": "2508.02283",
+   "abstract_level": [
+    "insurance"
+   ],
+   "full_text": [
+    "insurance"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Unambiguously auto-insurance claim fraud. Title: \"An Enhanced Focal Loss Function to Mitigate Class Imbalance in Auto Insurance Fraud Detection with Explainable AI.\" The decisive evaluation sentence: \"The empirical analysis uses a dataset of automobile insurance claims from a large U.S. insurer. The sample contains 39,981 records, each associated with a single customer, and 39 explanatory variables describing policy, vehicle, customer, and claim characteristics.\" The target variable is `fraud_reported` and the feature set is insurance-native (policy_state, policy_deductable, umbrella_limit, incident_severity, authorities_contacted, police_report_available, injury_claim, property_claim, vehicle_claim, auto_make/model/year). The contribution claim is also framed in insurance terms: \"Using a proprietary auto-insurance dataset, the proposed method improves minority-class F1-scores and AUC relative to conventional focal-loss training and resampling baselines... offering transparency for actuarial and fraud-analytics applications.\" The method itself (three-stage convex-to-non-convex focal loss on an LSTM, SHAP explanations) is generic imbalanced-classification machinery, but the paper never evaluates outside insurance \u2014 other domains appear only as future work (\"extending the proposed framework to other high-impact domains such as cybersecurity... and broader financial fraud detection\"), which does not meet the cross_domain_general bar. Single label: insurance."
+  },
+  {
+   "id": "2508.06574",
+   "abstract_level": [
+    "ecommerce_platform_abuse"
+   ],
+   "full_text": [
+    "ecommerce_platform_abuse"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "medium",
+   "evidence": "Paper: \"Semi-Supervised Supply Chain Fraud Detection with Unsupervised Pre-Filtering\" (arXiv 2508.06574). It proposes Isolation Forest pre-filtering + self-training SVM and evaluates on exactly one dataset. Deciding sentence (Sec. IV-A Dataset): \"We evaluated our proposed two-phase learning model on the DataCo Smart Supply Chain Dataset [7], containing 180,519 transactions (2015-2018) with 1.5% fraud rate and 52 features covering comprehensive supply chain operations across multiple countries.\" Reinforced in Sec. III-B: \"The framework begins with the DataCo dataset containing 180,519 transactions with a 1.5% fraud rate,\" and in the conclusion: \"achieving an F1-score of 0.817 with 2.9% false positive rate on the DataCo dataset.\"\n\nMapping rationale: the taxonomy has no \"supply chain / procurement\" bucket, so the label must follow what the evaluated data actually is. DataCo Smart Supply Chain is a retail/e-commerce order dataset (DataCo Global) whose fraud label is the SUSPECTED_FRAUD order status; the paper's own feature-engineering description confirms retail order/merchant records rather than bank or card data \u2014 \"target encoding for high-cardinality features (e.g., Customer City)\" and removal of \"Order Item Total and Sales per Customer (both highly correlated with Sales)\", plus \"median values within product categories\". Fraud is thus detected at the level of customer orders/transactions on a merchant's commerce platform, which is the best fit for ecommerce_platform_abuse (marketplace/merchant order abuse).\n\nLabels ruled out: payments_card (no card or payment-instrument data; card fraud appears only as a self-citation [11] in the reference list); banking_transactions (the word \"transaction\" here means supply-chain order records, not bank account activity \u2014 online banking fraud appears only as related work, Wei et al. [16]); aml_mules (no laundering or mule framing); cross_domain_general (the method is generic ML, but the paper claims and tests a single domain on a single dataset \u2014 \"for supply chain fraud detection under real-world constraints\" \u2014 with no multi-domain benchmark); market_accounting_fraud (procurement/invoice/vendor-impersonation fraud is only mentioned once in the introduction as motivation and is never evaluated).\n\nConfidence is medium rather than high only because \"supply chain fraud\" is not itself an option in the label set; given the actual evaluation data, ecommerce_platform_abuse is the closest defensible bucket."
+  },
+  {
+   "id": "2508.09237",
+   "abstract_level": [
+    "crypto_web3",
+    "aml_mules"
+   ],
+   "full_text": [
+    "aml_mules",
+    "crypto_web3"
+   ],
+   "primary_match": false,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Deciding sentence (Abstract): \"This system is tailored specifically for blockchain network analysis in anti-money laundering (AML) efforts.\" The paper is squarely an AML paper executed on on-chain data, so both AML and crypto apply.\n\nSupporting evidence that this is what the paper actually evaluates (not a passing intro mention):\n- Data: \"The Elliptic Dataset serves as a foundational component in constructing our system designed to identify illicit transactions within the Bitcoin network... over 200,000 Bitcoin transactions represented as nodes and 234,355 directed payment flows depicted as edges\" \u2014 the sole dataset, evaluated as node classification of licit/illicit Bitcoin transactions across 49 time steps with a temporal train/val/test split.\n- Framing throughout Sections II, IV, V: \"During the design of our system architecture for a blockchain-based anti-money laundering (AML) solution...\" and \"This section presents a detailed analysis of the results obtained from the implementation of a blockchain based anti-money laundering (AML) system.\"\n- Section II.1 is titled \"Anti-Money Laundering (AML) Background\" and grounds the task in laundering stages (placement/layering/integration), transaction monitoring systems and SARs, while noting \"The growth of cryptocurrency adoption has brought with it challenges related to illicit financial activities.\"\n- Conclusion: \"We conducted an in-depth analysis utilizing state-of-the-art architectures for Graph Neural Networks (GNNs) and an ensemble algorithm specifically designed for anti-money laundering (AML) tasks.\"\n\nMethod/results are quantum-inspired GNN (CP-decomposition tGNN) plus QBoost/RF/XGBoost ensembles, reported by F2 on the Elliptic test set (best CP-GCN + RF at F2 = 0.748). Nothing is evaluated outside the Bitcoin/AML setting.\n\nWhy not other labels: identity_kyc is mentioned only once in passing (\"Know Your Customer (KYC) standards\" as part of the AML compliance five-step description) and is never modeled or evaluated. banking_transactions is only a generic problem formulation (\"W comprises internal bank accounts\") that is instantiated entirely on Bitcoin transaction data. No cards, scams, marketplace, insurance, or securities content."
+  },
+  {
+   "id": "2508.09765",
+   "abstract_level": [
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"Enhance the machine learning algorithm performance in phishing detection with keyword features\" (Zijiang Yang, NYU). It is purely a phishing-URL classification study. Deciding sentence from the Conclusion: \"In this paper, a novel hybrid method is developed to enhance the existing machine learning algorithms for phishing URL detection. It combines the traditional features with the keyword features to improve the accuracy. The keyword features are proven to be effective and significant in distinguishing the phishing URLs from the legitimate URLs.\" Abstract confirms the target: \"In a typical phishing attack, the attacker sets up a malicious website that looks similar to the legitimate website in order to obtain the end-users' information.\" Evaluation is on ISCX-URL2016 (10,000 legitimate vs 9,965 phishing URLs, plus a 10% subsample), with Random Forest/XGBoost/MLP/SVM/Logistic Regression/kNN scored on TPR/FNR/TNR/FPR/accuracy over phishing vs legitimate URLs \u2014 no financial-transaction, card, account, or AML data anywhere. Features are URL-derived (special-character counts, segment lengths) plus six keyword counts (\"http\", \"ref\", \"login\", \"account\", \"apple\", \"paypal\"). The mentions of financial loss, PayPal/Apple payment information, and credential theft are motivational context for the phishing lure, not a payments or identity/KYC evaluation task: the model never sees an account, a transaction, or an identity document, so payments_card and identity_kyc do not apply. Consumer-facing deception via fraudulent websites/credential harvesting sits squarely in scams_social_engineering. Method is a single-task URL classifier, not a deliberately domain-general or multi-domain benchmark, so cross_domain_general is also excluded."
+  },
+  {
+   "id": "2508.11021",
+   "abstract_level": [
+    "identity_kyc"
+   ],
+   "full_text": [
+    "identity_kyc"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "medium",
+   "evidence": "Paper: \"Can Multi-modal (reasoning) LLMs detect document manipulation?\" (arXiv 2508.11021, cs.CV). It is a document-forgery/tampering-detection benchmark, not a transaction-data fraud paper.\n\nDeciding sentence (Sec. 1): \"In this study, we systematically evaluate the effectiveness of multi-modal LLMs for detecting forged receipts using the 'FindIt Again' dataset, which contains a diverse collection of forged and authentic receipts.\"\n\nSupporting evidence that this is what it actually evaluates on and claims to solve:\n- Abstract: \"Document fraud poses a significant threat to industries reliant on secure and verifiable documentation, necessitating robust detection mechanisms... We benchmark these models against each other and prior work on document fraud detection techniques using a standard dataset with real transactional document.\"\n- Sec. 3: \"This study addresses the problem of receipt forgery detection comparing SOTA LLMs with traditional methods like CNN and SVM.\"\n- Sole evaluation dataset is RDDFD (\"Receipt dataset for document forgery detection\"), 1K retail receipt images; metrics are image-level AUC on forged-vs-pristine receipt images (Table 3, GPT-O1 best at 0.71 AUC over 218 receipt images).\n- The full experimental prompt (Appendix A) is \"Task: Receipt Fraud Detection Analysis... Determine if this receipt is legitimate or fraudulent,\" instructing checks for digital manipulation signs, font mismatch, erasures, and arithmetic inconsistency \u2014 i.e., document authenticity verification.\n- Related work is entirely image/document forensics (copy-move, splicing, JPEG DCT/PQL compression artifacts, CMID ID-document copy-move dataset, MIDV-2020 identity documents).\n\nDomain mapping rationale: the task is verifying the authenticity of a submitted document artifact against tampering/forgery, which falls under the \"document\" branch of identity_kyc (document authenticity/verification fraud) rather than any transaction-monitoring domain. No account/transaction ledger, card rails, AML typology, chain data, or marketplace behavior is modeled \u2014 receipts are treated purely as images to be authenticated. Caveat on the coding: the documents are retail receipts, not identity credentials, so a coder reading identity_kyc narrowly as \"ID/KYC onboarding\" might instead place this in cross_domain_general (industry-agnostic document forensics); the intro's \"industries reliant on secure and verifiable documentation\" is deliberately vertical-neutral. No evaluation is done on expense-claim, insurance-claim, or refund-abuse pipelines, so insurance/ecommerce_platform_abuse are ruled out despite being the natural downstream uses of forged receipts."
+  },
+  {
+   "id": "2508.14699",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper is squarely about credit card fraud detection (CCFD) models and their vulnerability to adversarial perturbation; every experiment is run on a credit card transaction dataset. Deciding sentence (Sec. IV-A Dataset): \"We use a publicly available credit card transaction dataset from Kaggle [23], containing 284,807 transactions from European cardholders over two days in 2013.\" Supporting: the title \"Foe for Fraud: Transferable Adversarial Attacks in Credit Card Fraud Detection\"; the framework statement in Sec. III \u2014 \"The objective of this work is to investigate the security of machine learning (ML) models in credit card fraud detection (CCFD) within the financial sector... transactions are classified as either legitimate or fraudulent (e.g., credit card skimming) based on extracted features such as transaction time, transaction amount, frequency, and type\"; and the conclusion \u2014 \"we have examined the vulnerability of credit card fraud detection (CCFD) models to adversarial attacks.\" The only evaluation artifacts are the ULB/Kaggle creditcard PCA features V1\u2013V28 plus Time and Amount, attacked with FGSM against logistic regression and transferred to random forest. AML is named once in the introduction (\"fraud detection, risk assessment, and anti-money laundering (AML)\") as scene-setting only, with no AML/mule data or task, so it does not warrant a second label. Likewise the method (FGSM adversarial robustness) is generic ML security, but the paper makes no domain-general or multi-domain benchmark claim \u2014 it explicitly scopes itself to \"adversarial defenses for machine learning (ML) models on tabular datasets\" in the CCFD context, so cross_domain_general is not appropriate."
+  },
+  {
+   "id": "2508.16915",
+   "abstract_level": [
+    "banking_transactions"
+   ],
+   "full_text": [
+    "banking_transactions",
+    "identity_kyc"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper is a methods paper (spiking neural network + RL hyper-heuristic hyperparameter optimizer + XAI) whose sole empirical target is bank fraud on the Bank Account Fraud (BAF) suite. Deciding sentence (Sec. 4.1.1 Dataset Description): \"The BAF Dataset Suite [19] serves as a fairness-oriented benchmark, encompassing six variations from real-world online bank account application processes.\" Abstract confirms this is the only evaluation: \"Evaluated on the Bank Account Fraud (BAF) dataset suite, our model achieves a 90.8% recall at a strict 5% false positive rate (FPR), outperforming state-of-the-art spiking and non-spiking models while maintaining over 98% predictive equality across key demographic attributes.\" Framing throughout is retail-banking fraud, not cards, AML, or crypto: \"Home banking systems have become increasingly popular... with this increased reliance on digital platforms comes the additional risk of cyberfraud\" (Sec. 1); \"This threshold... making the model compatible with the banking and finance sector's standards\" (Sec. 5.1); limitations note \"the current evaluation relies on the synthetic BAF dataset, which... may not fully capture the complexity of live banking environments\" and plans \"extending evaluation to proprietary banking datasets\" (Sec. 6). Primary label banking_transactions: the paper claims to solve bank account fraud detection generally, evaluates only on the 30-feature BAF tabular benchmark with six fairness variants and sensitive attributes age/income/employment, and reasons in banking-transaction terms (\"processing 10 million transactions daily with an average fraud loss of $500\", Sec. 5.4.3). Secondary label identity_kyc because the underlying BAF task is specifically fraudulent online bank-account *application* detection, i.e. onboarding/application fraud at the KYC stage, and prior work it benchmarks against is described as tested on the \"Account Opening Fraud (AOF)\" dataset (Sec. 2). Notably the paper itself never discusses identity, documents, or KYC mechanics \u2014 identity_kyc is warranted only by the nature of the data it evaluates on. Ruled out: payments_card (the European credit-card dataset is mentioned only to dismiss it as \"outdated compared to the BAF dataset\" in the literature review \u2014 a passing mention, never evaluated); cross_domain_general (single dataset suite, single domain; \"banking and insurance\" in Sec. 5.4.2 is a one-clause aside about where compute cost is justified, with no insurance evaluation); aml_mules, crypto_web3, scams_social_engineering (never addressed)."
+  },
+  {
+   "id": "2509.03939",
+   "abstract_level": [
+    "crypto_web3"
+   ],
+   "full_text": [
+    "crypto_web3"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper is LMAE4Eth, an Ethereum fraud/phishing account detection framework evaluated purely on on-chain data. Deciding sentence (contributions, Sec. I): \"We propose a new Ethereum fraud account detection method, LMAE4Eth, which combines semantic encoding from pre-trained Transformers, self-supervised graph embeddings, and expert-engineered features. It outperforms previous best methods by over 10% in F1-score across three public datasets.\" Supporting evaluation evidence: the three datasets are all Ethereum on-chain transaction graphs with phishing-address labels \u2014 \"we utiliz three datasets: MulDiGraph, B4E, and SPN... allowing for the evaluation of the model's performance across various Ethereum transaction views\" (Sec. V), e.g. MulDiGraph from XBlock with \"2,973,489 nodes, 13,551,303 edges, and 1,165 phishing nodes.\" Inputs are Ethereum EOA external transactions (amount, direction, timestamp) and an account interaction graph; baselines are blockchain-specific (Trans2Vec, TSGN, TTAGN, GrabPhisher, BERT4ETH, ZipZap). Although labels derive from \"phishing\" addresses, no messaging/social-engineering content is modeled \u2014 detection is entirely from on-chain transaction semantics and graph structure \u2014 so scams_social_engineering is not what the paper evaluates. Conclusion reinforces the domain: \"highlighting the potential of combining linguistic, semantic, and structural analysis in blockchain analytics and fraud detection.\""
+  },
+  {
+   "id": "2509.08380",
+   "abstract_level": [
+    "aml_mules"
+   ],
+   "full_text": [
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Decisive sentence (Abstract): \"Generating regulatorily compliant Suspicious Activity Report (SAR) remains a high-cost, low-scalability bottleneck in Anti-Money Laundering (AML) workflows.\" The paper's entire object of study is SAR narrative generation for AML compliance at financial institutions. Sec. 2: \"The Suspicious Activity Report (SAR) is a cornerstone in Anti-Money Laundering (AML) compliance, acting as the primary mechanism for financial institutions (FIs) to report suspicious activities... to regulators like FinCEN.\" What it actually evaluates confirms this: Sec. 10 \"A comprehensive evaluation was conducted by a team of six domain-expert investigators from a leading global fintech company, each with multi-year experience in AML investigations, SAR reporting, and compliance operations,\" rating AI-generated SAR drafts (Table 1: narrative completeness 70%, time savings 61%), plus a pre-production framework comparing AI narratives to investigator-crafted SAR narratives (Sec. 7), and a live Compliance Validation Agent checking narratives against \"Regulatory Memory: Retrieves updated AML standards, compliance guidelines.\" Crime typologies handled are explicitly AML/SAR typologies: \"elder financial exploitation, romance scams, human trafficking, money mule schemes, terrorist financing, CSAM, identity theft, and various fraud schemes\" (Sec. 5.4) \u2014 a laundering/suspicious-activity-reporting taxonomy, not a card or e-commerce one. Sub-agents (Transaction Fraud, Payment Volume Velocity, Country Risk, Dispute/Chargeback) are internal components feeding the SAR narrative, not separately benchmarked fraud detectors, so they do not shift the domain; card fraud appears only as a citation in the reference list (ref 22). No second label is warranted \u2014 the claimed contribution is a single-domain AML compliance-reporting system, not a domain-general method or multi-domain benchmark."
+  },
+  {
+   "id": "2509.12262",
+   "abstract_level": [
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "banking_transactions",
+    "identity_kyc"
+   ],
+   "primary_match": false,
+   "any_overlap": false,
+   "confidence": "high",
+   "evidence": "Full text read at <cache>/pdf_fallback/2509.12262.txt (LaTeXML HTML absent; fulltext_txt absent). The paper is an NUS B.Comp dissertation, \"Explainable Fraud Detection with GNNExplainer and Shapley Values\": an xFraud/HGT-style heterogeneous GNN detector plus a composite explainer (GNNExplainer subgraph + node-feature Shapley + edge-missingness Shapley).\n\nDECIDING SENTENCE (target fraud type): \"This project will focus on detecting and explaining ATO frauds.\" Reinforced in the conclusion: \"This project focus on ATO fraud, but there are a myriad of fraud scenarios with varying complexity that are not captured by the synthetic J.P.Morgan dataset.\"\n\nDECIDING SENTENCE (what it evaluates on): \"We obtain the synthetic payment data for fraud detection from J.P.Morgan.\" \u2014 tabular bank transaction data with \"1,467,358 non-fraudulent transactions and 30,819 fraudulent transactions\", fields Sender_Account, Bene_Account, USD Amount, timestamp, engineered dAmount/dTime; graph node types are \"{Transaction, Account, User, Country}\" with edge types Sent_To/Sent_By/Transferred_By/Received_By/Executed_In. Case studies are bank transaction instances: WITHDRAWAL-975088, QUICK-PAYMENT-158942, WITHDRAWAL-1007467.\n\nPrimary label banking_transactions: the evaluation is account-to-account bank transfers and withdrawals in a bank payment simulator \u2014 there are no card entities, no merchant/PAN/CNP features, and no AML/laundering-typology labels. Secondary label identity_kyc: account takeover is explicitly the fraud type being detected and explained (\"Unauthorized fraud occurs when the account holder does not give consent and a criminal completes the transaction... usually referred to as account takeover fraud (ATO)\"), and the explanations are validated against ATO typology: \"This behaviour is consistent with the ATO... pattern, where the fraudster quickly makes instant payments from the victim's account to another account and withdraw from there afterwards.\"\n\nRejected: payments_card \u2014 the keyword list says \"Payment Fraud\" and the background makes one passing reference to \"using the victim's card information\", but nothing card-specific is modelled or evaluated. aml_mules \u2014 money laundering appears only in the related-work sweep (Weber et al. Elliptic citation), not in the data or task. cross_domain_general \u2014 the method is applied to one dataset and one fraud type, not offered as a multi-domain benchmark. ecommerce_platform_abuse \u2014 eBay/xFraud is cited as prior work only; the evaluation is bank data."
+  },
+  {
+   "id": "2509.17176",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Deciding sentence (Abstract): \"This study presents a comprehensive performance comparison between traditional machine learning models like Random Forest, SVM, Logistic Regression, XGBoost, and ensemble methods like Stacking and Voting Classifier for detecting credit card fraud on a heavily imbalanced public dataset, where the number of fraudulent transactions is 492 out of 284,807 total transactions.\"\n\nThe paper is a benchmarking study of Random Forest, SVM, Logistic Regression, XGBoost, Stacking and Voting classifiers on the standard ULB Kaggle credit-card transaction dataset. Section III.D confirms the evaluation data: \"In this dataset, V1, V2, V3, . . . , and V29 are features of the transactions, but the details cannot be shared because credit card information is sensitive and private... The data includes 284,315 legal transactions (denoted by 0) and 492 fraud entries\" \u2014 the PCA-anonymized card-transaction dataset. Methodology explicitly frames the task as card fraud: \"the performance of diverse machine learning methods... in identifying debit card fraud\" and \"it would be easier to point out which algorithm is the best suited for debit card fraud identification\" (the paper uses credit/debit card interchangeably). Data preprocessing: \"The data used has credit card transactions marked as legitimate or fraudulent.\"\n\nOnly one dataset and one task are evaluated: card-not-present/online card payment transaction classification. Mentions of mortgage, healthcare, insurance, e-commerce, Elliptic Bitcoin and Yelp/Amazon review datasets appear solely as passing citations in the Introduction and Literature Review, never in the paper's own experiments, so they do not qualify it as cross_domain_general. There is no AML/mule-network, KYC/identity, or account-level (non-card) banking framing anywhere in the evaluation, so banking_transactions is not warranted as a second label."
+  },
+  {
+   "id": "2509.18499",
+   "abstract_level": [
+    "aml_mules"
+   ],
+   "full_text": [
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Deciding sentence (Section 4 Discussion): \"We evaluated the effectiveness of a hybrid dataset for money-laundering detection model training.\" The entire paper is about anti-money-laundering (AML) transaction monitoring. Title: \"Hybrid Data can Enhance the Utility of Synthetic Data for Training Anti-Money Laundering Models.\" The evaluation is a Relational Graph Convolutional Network trained on JPMorgan's synthetic AML dataset \u2014 \"The dataset includes 523,877 individual transactions from 16 countries. The transaction labels (either 'GOOD' or 'BAD') are imbalanced\" \u2014 with the model classifying transactions as suspicious/non-suspicious; performance is reported as accuracy 64.93%\u219283.39%, F1 7.75%\u219259.37%, AUC 43.64%\u219274.63% after augmenting with country-level features. The augmentation features are explicitly AML-risk oriented (Basel Anti-Money Laundering Index, Corruption Perceptions Index, Digital Evolution Index, GDP per capita), and the stated payoff is compliance: \"financial institutions can significantly improve their AML detection methods by utilizing GNN models trained on hybrid datasets\" and \"strengthen compliance workflows without accessing sensitive customer data.\" Cross-border payments are mentioned only as the transaction context in which country-level cues help (\"the use of country-level features may be particularly relevant for modeling cross-border transactions, such as those handled by Swift\"), not as a payments/card-fraud contribution, so no second label is warranted; the Ethereum-fraud and general graph-fraud citations are background only."
+  },
+  {
+   "id": "2510.00156",
+   "abstract_level": [
+    "market_accounting_fraud"
+   ],
+   "full_text": [
+    "market_accounting_fraud"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "AuditAgent targets financial-statement (accounting) fraud in listed-company disclosures, evaluated on securities-regulator enforcement cases. Decisive sentence (Sec. 3, Dataset): \"To construct a dataset that reflects real-world financial fraud scenarios, we collected N=1,570 fraud cases disclosed by the China Securities Regulatory Commission (CSRC) over the past decade, specifically designed to support fine-grained evaluation of evidence chain localization in financial fraud detection.\" Supporting: the opening framing is \"Financial statement fraud has long been an issue of significant concern to regulatory authorities, investors, auditors, and stakeholders worldwide... damaging investor confidence, and threatening market integrity\"; the task is \"accurately retrieving explicit textual evidence of fraudulent activities across financial statements spanning multiple fiscal years,\" with inputs being annual/semi-annual report PDFs from cninfo (main statements, MD&A, notes to consolidated financial statements). The prior model is over accounting subjects \u2014 \"secondary categories such as goodwill and accounts receivable... are revealed as preferred targets for fraudsters,\" and \"the association between construction-in-progress and fixed assets\" over \"historical A-share data.\" Baselines are LLMs/agent frameworks (DeepSeek-R1, QwQ-32B, DianJin-R1, Search-o1) scored by issue-level and evidence-level recall on this corpus. No payments, cards, bank transactions, AML/mule, crypto, phishing, KYC, insurance, or telecom data is used; the framework is explicitly domain-specific (\"embeds auditing expertise directly into each stage\"), so cross_domain_general does not apply \u2014 generalization to \"broader risk domains\" is only named as future work."
+  },
+  {
+   "id": "2510.05167",
+   "abstract_level": [
+    "banking_transactions"
+   ],
+   "full_text": [
+    "banking_transactions",
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"Machine Learning for Fraud Detection in Digital Banking: A Systematic Literature Review\" (George, Alam, Hasan) \u2014 a PRISMA-style SLR of 118 studies, not an empirical model paper. Source read: <cache>/pdf_fallback/2510.05167.txt (the fulltext_txt and LaTeXML HTML copies are absent from the cache).\n\nDECIDING SENTENCE (abstract, line 23-24): \"This systematic literature review examines the role of machine learning in fraud detection within digital banking, synthesizing evidence from 118 peer-reviewed studies and institutional reports.\"\n\nScope is explicitly bounded to bank accounts/transactions, not domain-general: the screening criteria (line 656-659) state \"Studies were retained if they focused on the application of machine learning, artificial intelligence, or data mining in the context of fraud detection within financial services or digital banking. Exclusion criteria included studies unrelated to financial contexts (e.g., healthcare fraud)...\" \u2014 so cross_domain_general is ruled out; multi-domain work is deliberately excluded.\n\nSecondary label payments_card is supported by the evidence base rather than a passing mention: one of the four stated search strings is \"credit card fraud AND deep learning\" (line 649), and the Findings section characterizes the corpus as built on \"labeled transaction datasets, often drawn from credit card payments or online banking systems, to build and validate predictive models\" (line 692-693); the literature review likewise notes deep architectures in \"payment fraud, credit card streams, and online channels\" (line 561-562).\n\nDomains considered and rejected: aml_mules \u2014 AML/CFT appears only as regulatory context (FATF/FinCEN data-retention and information-sharing constraints, lines 443, 467), not as the detection problem being synthesized; identity_kyc \u2014 account takeover and synthetic identity appear only in the introduction's definition of digital-banking fraud (lines 53, 166-167) with no dedicated synthesis; scams_social_engineering \u2014 phishing is named once in the same definitional list; insurance/crypto \u2014 appear only in reference-list titles (lines 974, 1176, 1200), never in the analysis. Regional framing (PSD2/SCA, North American model risk, emerging-economy mobile banking) further anchors the paper in retail bank/payment channels.\n\nCaveat on provenance: the PDF is typeset for \"ASRC Procedia ... May 2023\" yet cites 2024-2025 works, and the citation-count-based \"findings\" are unverifiable; this affects paper quality, not the domain coding."
+  },
+  {
+   "id": "2510.06211",
+   "abstract_level": [
+    "crypto_web3",
+    "market_accounting_fraud"
+   ],
+   "full_text": [
+    "crypto_web3",
+    "market_accounting_fraud"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"Tensor time series change-point detection in cryptocurrency network data\" (Anastasiou & Cribben), proposing TenSeg \u2014 CP tensor decomposition plus cross-covariance isolate-detect for change-points in the second-order (network) structure of tensor-variate data.\n\nDECIDING SENTENCE (Abstract, line 16): \"To detect possible cryptocurrency fraud, and in particular market manipulation, previous research focused on the detection of changes in the network of trades; however, market manipulators are now trading across multiple cryptocurrency platforms, making their detection more difficult.\"\n\nSupporting evidence that this is what it evaluates on, not a passing intro mention:\n- Sec. 2 / Sec. 5.1 real-data evaluation is on-chain: \"Our Ethereum data set used in this article consists of extracted traded token networks between investors from the publicly available Ethereum blockchain... The processed data consist of 6 tokens, namely 'bat', 'golem', 'mcap', 'statusnetwork', 'storj', and 'tenxpay' over a period of 300 days\" \u2014 a 6x100x100x300 tensor (tokens x investor network x time).\n- Stated target crime (Sec. 1, line 28): \"The TenSeg method assumes a tensor variate structure of the data, as crime on blockchain transaction networks, such as market manipulation or money laundering, usually involves multiple parties who have the opportunity to move funds across multiple cryptocurrency tokens... these change-points could be due to various factors including a pump-and-dump scheme.\"\n- Gap claim (line 27): \"there is not, to the best of our knowledge, any change-point method to detect change-points (or market manipulation) in several cryptocurrency networks (or ledgers).\"\n- Results interpretation (Sec. 5.1, line 237): \"There is a particular investor node that has a great deal of activity with the other investors across all tokens during this stationary network. This surge in activity is notable and may indicate potential market manipulation, which should have been further investigated.\"\n- Conclusion: \"We apply TenSeg to a set of networks from the Ethereum blockchain... TenSeg detected 7 change-points that coincided with macro blockchain events, but also showed unusual activity at the micro investor level.\"\n\nLabel rationale: crypto_web3 is primary \u2014 the entire fraud framing, the motivating crime types (pump-and-dump, cross-token laundering), and the sole fraud-relevant evaluation are on Ethereum token transaction networks. market_accounting_fraud is a legitimate secondary because the specific fraud type the paper claims to detect is explicitly and repeatedly market manipulation / pump-and-dump (trading-market manipulation), stated in the abstract and reiterated in the results.\n\nDomains considered and rejected: cross_domain_general \u2014 the Enron email application (Sec. 5.2) is explicitly only a generalizability demo of the statistical method (\"To show the generalizability of TenSeg\"), analyzing email-exchange patterns across 33 topics with no fraud task, target, or fraud evaluation; the simulations are synthetic Sylvester-tensor/graph models designed to \"mimic the properties of our Ethereum blockchain data\", so there is no multi-domain fraud benchmark. aml_mules \u2014 money laundering is named once as motivation but nothing in the evaluation targets mule networks or AML monitoring. scams_social_engineering \u2014 the intro's paragraph on phishing/Ponzi/identity theft is generic background, not evaluated."
+  },
+  {
+   "id": "2510.12652",
+   "abstract_level": [
+    "ecommerce_platform_abuse"
+   ],
+   "full_text": [
+    "ecommerce_platform_abuse"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "arXiv 2510.12652 = \"PromoGuardian: Detecting Promotion Abuse Fraud with Multi-Relation Fused Graph Neural Networks\" (Peking Univ. + Meituan). It is squarely marketplace/promotion abuse.\n\nDeciding sentence (Abstract): \"Promotion abuse is one of the fastest-growing types of fraud in recent years and is characterized by users exploiting promotional activities to gain financial benefits from the platform.\"\n\nReinforced by the evaluation claim (Contributions, line 32): \"We evaluate PromoGuardian on a real-world dataset from Meituan, one of the largest e-commerce platforms, and demonstrate its effectiveness in detecting promotion abuse fraudsters compared with five state-of-the-art methods. We also deploy PromoGuardian in the production environment of Meituan...\"\n\nAnd the Threat Model (Sec. III): \"In this paper, we focus on the promotion abuse fraud in e-commerce platforms, in which fraudsters exploit the promotion strategies of the platform to make a profit and cause financial losses to the platform.\"\n\nWhat it evaluates on: the released `ppa` dataset (5.69M Meituan users, 8 relation types \u2014 order location geohash, share link, delivery, retail store, group chat ID, promotion ID, coupon type, dealer stimulation \u2014 29M edges), plus one week of live production deployment at Meituan. Fraud types studied are \"Stocking Up\" (bulk-buying subsidized goods for resale) and \"Cashback Abuse\" (offline dealers/headers fabricating orders to farm cashback commission). Baselines are all e-commerce graph fraud detectors (FRAUDAR, GFDN, COFRAUD, DiG-In-GNN, GraphSAGE), and related work is framed as review fraud / click fraud / platform transaction fraud.\n\nWhy not other labels: \"transaction data\" here means marketplace order records (user, product, price, coupon, promotion ID), not bank or card rails \u2014 no payment instrument, issuer, or account-level banking fraud is modeled (\"The platform only has information on the transactions\"). No laundering, KYC, or identity angle; multi-accounting is only a means to abuse promotions. Single-domain, single-platform work, so no cross_domain_general."
+  },
+  {
+   "id": "2511.01746",
+   "abstract_level": [
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper (\"Scam Shield: Multi-Model Voting and Fine-Tuned LLMs Against Adversarial Attacks\", arXiv 2511.01746) builds a Hierarchical Scam Detection System that classifies scam *text messages/emails* as scam vs. not-scam, evaluated on curated adversarial scam datasets plus SMS spam/spam-ham datasets. Deciding sentence (abstract/intro): \"We propose a Hierarchical Scam Detection System (HSDS) that combines a lightweight multi-model voting front end with a fine-tuned LLaMA 3.1 8B Instruct back end to improve accuracy and robustness against adversarial attacks.\" Also decisive on the evaluation target, Sec. IV-E Table V breaks results down by scam type: \"The system performs exceptionally well in detecting finance, pet, and loan scams... romance scams exhibit a comparatively lower recall of 0.7308\" \u2014 i.e., consumer social-engineering scam categories (romance, recruitment, finance, pet, lottery, loan). Training data comes from Kaggle fraudulent job posting / email spam / spam-or-not sets and ScamWarners; the classification prompt is \"You are a scam-detection assistant. Respond ONLY with 'yes' (scam) or 'no' (not scam)\". No transactional, card, bank-account, on-chain, or KYC data is used anywhere; the sole reference to credit-card fraud is a citation ([11]) in Related Work, and \"finance scams\" here means fraudulent solicitation messages, not payment-transaction fraud. Delivery channel is generic text (email/SMS), so telecom is not the framing \u2014 SMS spam datasets are used only as generic additional scam-text corpora, not for telecom-network fraud."
+  },
+  {
+   "id": "2512.12174",
+   "abstract_level": [
+    "crypto_web3",
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "crypto_web3",
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"EIP-7702 Phishing Attack\" (arXiv 2512.12174v1, cs.CR). Everything it evaluates is Ethereum/EVM on-chain: the EIP-7702 set-code (type-0x04) transaction, authorization tuples, delegate contracts, ERC-4337 EntryPoint composition, and chain-agnostic (chainId=0) replay.\n\nDecisive sentence (Conclusion \u00a79): \"We reveal that EIP-7702 creates an attack surface fundamentally different from traditional transaction phishing: a shift from transaction-level consent to account-level takeover.\" Paired with the abstract: \"EIP-7702 introduces a delegation-based authorization mechanism that allows an externally owned account (EOA) to authenticate a single authorization tuple, after which all subsequent calls are routed to arbitrary delegate code.\"\n\nWhat it actually evaluates: (a) \u00a75 controlled experiments on a patched Hardhat local Ethereum network (chain id 1337, Cancun rules, Solidity 0.8.24) instantiating MaliciousDelegate.sol, MockERC20.sol and three trigger pathways (user-driven, attacker-driven, ambient protocol callback); (b) Appendix B empirical on-chain measurement \u2014 \"our dataset aggregates over 150k 7702-related authorization and execution transactions collected from major EVM chains, spanning more than 26k unique victim addresses and hundreds of distinct delegator and vault-style contracts\" (Dune Analytics), with losses in ETH, ERC-20 and NFTs; (c) \u00a77 protocol-level and ERC-4337 bundler/EntryPoint/paymaster/wallet-UI defenses.\n\n=> crypto_web3 is the primary and dominant label: the contribution is a blockchain protocol/smart-contract security analysis, and the drain logic is ERC-20 balanceOf/transferFrom, ERC-721 transfers, AMM swaps under the victim EOA's authority.\n\n=> scams_social_engineering is a genuine secondary: the attack class is phishing and the paper positions itself in the Ethereum phishing literature (Table 1 enumerates fake DApp, airdrop/giveaway, impersonation, approval, permit-based and NFT approval phishing, with \"EIP-7702 Phishing (Ours)\" as the new row). \u00a74.3: \"A practical phishing flow therefore begins with presenting the victim with an approval request disguised as a routine session message or application login, prompting them to sign data that reveals neither operational semantics nor code-level intent,\" and \u00a74.4 notes \"Wallets typically render only the outer transaction fields and do not display the authorization list.\" Caveat that keeps it secondary rather than co-equal: the deceptive UI/consent step is assumed as an adversary capability, not measured or studied; no user study, message corpus, or phishing-detection evaluation exists.\n\nNot identity_kyc despite the phrase \"full account takeover\" \u2014 the takeover is a delegation write into an EOA's code slot, with no identity documents, KYC, or credential/identity-verification component (\"No private keys, credentials, or sensitive personal information were accessed or collected at any stage\")."
+  },
+  {
+   "id": "2512.12689",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Title and abstract fix the target: \"FiD-QAE: A Fidelity-Driven Quantum Autoencoder for Credit Card Fraud Detection\" / \"Credit card fraud detection is a critical task in financial security, as fraudulent transactions are rare, highly imbalanced, and often resemble legitimate ones.\" The deciding evaluation sentence (Sec. IV-A): \"We evaluate the FiD-QAE model on a publicly available dataset of credit card transactions from European cardholders [72]. The dataset contains 284,807 transactions, of which 492 are fraudulent (approximately 0.17%)\" \u2014 i.e. the ULB Kaggle creditcard dataset with Time, Amount, V1-V28 PCA features. Generalization experiments stay strictly in the same domain: \"we implement the FiD-QAE model on additional credit card fraud datasets\" (Table IV: BankSim synthetic payment-system data [21] and another Kaggle credit card fraud dataset [61]), and Table V is \"Comparison between FiD-QAE and existing models on the same dataset\". Conclusion: \"we proposed the FiD-QAE model to enhance credit card fraud detection\". The method contribution is quantum (amplitude encoding, SWAP-test fidelity, 4-qubit ansatz, IBM Quantum hardware runs), but the quantum-computing angle is a modeling technique, not a fraud domain \u2014 every dataset, metric and claim concerns card payment transactions. Nothing on AML/mule networks, KYC/ATO, crypto, or multi-domain benchmarking, so no second label is warranted."
+  },
+  {
+   "id": "2512.16037",
+   "abstract_level": [
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "cross_domain_general"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Non-empirical survey + conceptual architecture paper (no dataset, no experiments, no evaluation of any kind). Its scope is explicitly multi-sector and its subject is the explainability layer, not any one fraud vertical.\n\nDeciding sentence (Abstract): \"Big Data has become central to modern applications in finance, insurance, and cybersecurity, enabling machine learning systems to perform large-scale risk assessments and fraud detection.\"\n\nCorroborating: research question is framed generically \u2014 \"How can explainable artificial intelligence (XAI) be integrated into Big Data analytics for risk management and fraud detection to improve transparency, regulatory compliance, and trust in automated decision-making systems?\" (Sec. I). Sec. II-F lists the target application areas as \"credit risk scoring, money laundering detection, and cybersecurity intrusion monitoring\"; Sec. IV-E names \"banking, insurance, and healthcare\"; Sec. V-C names \"payment monitoring platforms and cybersecurity intrusion detection\"; Sec. VI-C names \"credit card authorizations and digital banking transactions\". No single one of these is the evaluation target \u2014 each is cited as one instance of the general problem. Contributions (Sec. I) are \"a literature review\", \"a critical analysis\", and \"a conceptual framework\" (REXAI-FD), i.e. deliberately domain-general method work. Sec. VI-F even calls for benchmarks that do not yet exist (\"There is no standard benchmark for evaluating XAI performance in financial fraud detection\"), confirming nothing was evaluated on a domain-specific dataset. Cited fraud methods span AML, card/UPI transactions, GNN fraud rings, and IoT intrusion detection without committing to one.\n\nI considered banking_transactions as a second label because streaming transaction scoring recurs (Fig. 2: \"Streaming Transaction Data ... ML Model (GNN, LSTM, XGBoost) ... Approve / Block / Investigate\"), but this is illustrative of the framework rather than a claim to solve bank-transaction fraud specifically, and insurance/cybersecurity/credit risk are given equal billing throughout, so a single cross_domain_general label is the honest coding."
+  },
+  {
+   "id": "2512.21866",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card",
+    "banking_transactions"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper is a privacy-preserving dataset-distillation method (random-forest leaf hyperrectangles -> synthetic transactions) whose entire empirical program is card/payment transaction fraud detection on the IEEE-CIS dataset, split into pseudo-institutions.\n\nDeciding sentence (abstract): \"Using the IEEE-CIS fraud dataset (590k transactions; three institution-style clusters), our distilled sets reduce volume by 85-93% (typically <15% of the original size) while maintaining competitive performance: models trained on distilled data achieve comparable precision and micro-F1 with only a modest AUC reduction.\"\n\nSupporting evidence that the transaction type is card payments: the motivating fraud typology is explicitly card-payment-shaped -- \"Fraudulent behavior often arises from sparse, segment-specific pockets of elevated risk that emerge from the co-occurrence of a few interpretable conditions (e.g., new device & cross-border & atypical MCC & off-hours)\" (MCC = merchant category code, a card-network construct), and the cost-of-fraud citation in the Introduction is the Nilson \"Card fraud losses worldwide in 2023\" report. Section 3: \"Our experiments use the IEEE-CIS Fraud Detection dataset from a Kaggle competition ... 590,492 transactions with 29 features\" -- this is the sole dataset; every table (Tables 3-7), the cross-cluster study, the disagreement-filtering ablation, the distillation-ratio sensitivity, and the membership-inference/privacy assessment run on it.\n\nSecondary label banking_transactions is warranted because the paper frames and evaluates the task as generic inter-bank transaction fraud rather than card-network-specific mechanics: \"We simulate a scenario involving three financial institutions, each with its own transaction data but unable to share flagged suspicious transactions with other organizations for collaborative model training\" (Sec. 5.2); authors are from Standard Chartered Bank, and the deployment claim is \"secure, explainable analytics at scale in regulated financial environments\" (Conclusion). No card-specific modeling (no PAN/BIN/authorization/chargeback handling) is done -- features are treated as anonymous tabular columns.\n\nWhy not other labels: money laundering, synthetic identities, and account takeover appear only in one throwaway Introduction sentence (\"Financial fraud--including payment card abuse, money laundering, synthetic identities, and account takeover--continues to rise\") and are never modeled or evaluated, so aml_mules and identity_kyc are excluded per the \"passing mention\" rule. It is not cross_domain_general: there is a single financial dataset and no multi-domain benchmark, and the contribution is pitched at \"collaborative fraud detection in finance,\" not at domain-generality. The privacy/XAI machinery (MIA, t-SNE, cosine similarity, rule lift) is method-level, not a separate fraud domain."
+  },
+  {
+   "id": "2601.01392",
+   "abstract_level": [
+    "telecom",
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "scams_social_engineering",
+    "telecom"
+   ],
+   "primary_match": false,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper (SAFE-QAQ) is an end-to-end audio-text model that classifies live phone-call audio as fraudulent, trained/evaluated entirely on the TeleAntiFraud-28k / TeleAntiFraud-Bench telephone-call corpus. Decisive sentences: (1) framing \u2014 \"With the rapid development of mobile communication technology, the problem of telecom fraud has become increasingly severe, emerging as a global social challenge.\" and \"These limitations highlight the inadequacy of text-only approaches in tackling modern telecommunications fraud and sophisticated deceptive strategies.\" (2) What it actually evaluates and solves is consumer voice-scam / social-engineering detection: \"Figure 4 shows our models' reasoning processes in a typical 'lost package refund' scam scenario,\" and the threat model is \"psychologically coercive scripts\" plus \"voice spoofing or synthetic audio\" and \"fabricated background sounds (e.g., fake call center noise)\"; real-time value is that \"promptly stopping active scams can prevent financial losses.\" Evaluation tasks are 7-class call-scenario classification, 2-class fraud detection, and 7-class fraud-type classification on call audio; deployment is \"in collaboration with telecom operators via privacy-preserving intermediate number services,\" processing \"over 70,000 calls daily.\" No card, bank-transaction, AML, or on-chain data is used anywhere (blockchain/financial-fraud works appear only as introduction citations). Hence scams_social_engineering (phone scam / social-engineering content is what is detected) with telecom as the channel/industry setting."
+  },
+  {
+   "id": "2601.13581",
+   "abstract_level": [
+    "scams_social_engineering",
+    "telecom"
+   ],
+   "full_text": [
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"ScriptMind: Crime Script Inference and Cognitive Evaluation for LLM-based Social Engineering Scam Detection System\" (arXiv 2601.13581). Deciding sentence from the abstract: \"We propose ScriptMind, an integrated framework for LLM-based scam detection that bridges automated reasoning and human cognition... Using 571 Korean phone scam cases, we built 22,712 structured scammer-sequence training instances.\" The evaluation data is explicitly voice-phishing dialogue: \"The dataset was constructed based on voice phishing call records released by the Korean National Police Agency, comprising conversations in which scammers impersonate prosecutors to fabricate criminal cases and exert financial pressure on victims.\" Tasks evaluated are scam/non-scam classification of conversation segments, next-scammer-utterance prediction, and intent rationale generation (Table 2), plus a human-subject phone-scam simulation measuring users' suspicion levels under AI warning conditions (Table 3). This is consumer scam / social-engineering (vishing) detection and user-awareness defense end to end. No secondary domain qualifies: banking/account language appears only as scam pretext content (\"bank accounts... were used in this crime\"), there is no transaction, card, or AML modeling; \"telecom\" appears once only in the ethics discussion about telecom companies' privacy obligations, not as a fraud type studied; and the paper explicitly scopes itself narrowly rather than domain-generally \u2014 \"the study focused only on phone scams, excluding multimodal attacks\" and \"the findings remain limited to phone based cases.\""
+  },
+  {
+   "id": "2601.17935",
+   "abstract_level": [
+    "aml_mules",
+    "crypto_web3"
+   ],
+   "full_text": [
+    "aml_mules",
+    "crypto_web3"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Deciding sentence (Abstract): \"This paper presents FedGraph-VASP, a privacy-preserving federated graph learning framework that enables collaborative anti-money laundering (AML) without exposing raw user data.\" The stated task is cross-institutional AML among Virtual Asset Service Providers, framed by FATF Recommendation 16 (Travel Rule): \"The Financial Action Task Force (FATF) Recommendation 16 [7], commonly known as the 'Travel Rule,' mandates that VASPs exchange originator and beneficiary information...\" \u2014 hence aml_mules.\n\nThe second label is crypto_web3 because everything the paper actually evaluates on is on-chain blockchain data, not bank transactions: \"We evaluate on the Elliptic Bitcoin Dataset [17], comprising 203,769 transaction nodes and 234,355 directed edges, with 4,545 nodes labeled as illicit (2.23%) and 42,019 as licit.\" Generalization is to another chain: \"To demonstrate the broader applicability of GNN-based detection beyond Bitcoin (UTXO-based), we evaluated our framework on the Ethereum Fraud Detection Dataset [16] (Account-based).\" The target threat is crypto-specific: \"'chain-hopping' techniques move illicit funds across multiple VASPs and blockchain networks to obscure their origin, creating what we term the 'cross-chain blind spot' in siloed detection systems.\" Index terms confirm both: \"Anti-Money Laundering ... Blockchain Security.\"\n\nNot banking_transactions: the \"fragmented real-world banking\"/\"Open Banking\" phrasing in Table V is analogy for the METIS/Louvain partition regimes, not a banking dataset or banking evaluation. Not cross_domain_general: the two datasets are both crypto illicit-transaction datasets serving one task (AML), not a multi-domain benchmark; the federated-learning/post-quantum-crypto machinery is method contribution, not a claim of domain generality."
+  },
+  {
+   "id": "2602.23599",
+   "abstract_level": [
+    "crypto_web3",
+    "aml_mules"
+   ],
+   "full_text": [
+    "aml_mules",
+    "crypto_web3"
+   ],
+   "primary_match": false,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"Normalisation and Initialisation Strategies for Graph Neural Networks in Blockchain Anomaly Detection\" (arXiv:2602.23599). It is a training-practice ablation (Xavier init, GraphNorm) across GCN/GAT/GraphSAGE evaluated on a single benchmark: the Elliptic Bitcoin transaction graph, framed throughout as anti-money laundering.\n\nDeciding sentence (Sec. 3.1): \"The Elliptic Bitcoin Dataset [23] is a widely used benchmark for AML tasks in cryptocurrency networks such as evaluating GCNs [23], architectural benchmarks [8], temporal models [19], and sampling-based training methods [24, 6].\"\n\nCorroborating claims of what it solves:\n- Abstract: \"their effectiveness on real-world anti-money laundering (AML) benchmarks depends critically on training practices such as specifically weight initialisation and normalisation that remain underexplored... These findings offer practical, architecture-specific guidance for deploying GNNs in AML pipelines for datasets with severe class imbalance.\"\n- Conclusion: \"This study presents a systematic investigation into the role of weight initialisation and graph-specific normalisation in GNN-based anti-money laundering on the Elliptic dataset.\"\n- Keywords: \"Graph neural networks Anti-money laundering Elliptic dataset Transaction networks GraphNorm Normalisation Financial fraud detection.\"\n\nCrypto/on-chain is not a passing mention: the entire evaluation is on-chain Bitcoin data \u2014 \"It contains 203,769 nodes representing transactions and 234,355 directed edges representing payment flows... 166-dimensional feature vector... 49 time steps\"; task is \"classifying Bitcoin transactions as licit or illicit\"; future work targets \"the more recent Elliptic2 dataset [4] ... a more realistic and fine-grained view of money laundering at the subgraph level\" and the repo is \"Blockchain-Anomaly-Detection.\" Comparisons are to Weber et al. (AML in Bitcoin), Alarab et al. (\"anti-money laundering in bitcoin blockchain\"), and Marasi & Ferretti (\"Anti-money laundering in cryptocurrencies through graph neural networks\").\n\nHence aml_mules (the stated task, metrics framed as investigator false-positive/false-negative cost in AML institutions) plus crypto_web3 (the sole data substrate is a blockchain transaction graph). Not cross_domain_general: no multi-domain benchmark and no claim of domain-generality \u2014 a single dataset, single task. No cards, no consumer scam/phishing, no KYC/identity content."
+  },
+  {
+   "id": "2603.01874",
+   "abstract_level": [
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "SpecularNet is a web phishing webpage detector \u2014 a deceptive-webpage / credential-theft social-engineering problem \u2014 and every evaluation is a benign-vs-phishing webpage classification task. Deciding sentence (Sec. 2.3 Problem Statement): \"Formally, given a webpage, we design a deep learning model that relies solely on its domain name and HTML structure to predict whether it is benign or phishing.\" Corroborating: abstract \u2014 \"We introduce SpecularNet, a novel lightweight framework for reference-free web phishing detection\"; Sec. 2.1 \u2014 \"Phishing comprises fraudulent activities in which attackers deceive users into disclosing sensitive information by impersonating legitimate services.\" Evaluation is entirely on phishing-webpage corpora (phishpedia-dataset 2021 training; knowphish-dataset from Tranco + PhishTank; phishllm-dataset; a 2026 open-world set of 6,000 sites from Cloudflare rankings + Phishing.Database feed), benchmarked against 13 phishing detectors (HTMLPhish, Web2Vec, PhishDet, KnowPhish, PhishAgent, PhishLLM, Phishpedia) and SpacePhish adversarial HTML evasion. No financial-transaction, card, banking, crypto, or KYC data is used anywhere; \"financial fraud\" and \"credential theft\" appear only as motivating consequences in the abstract/intro, and spear-phishing and account-takeover analysis are explicitly out of scope (\"We do not consider highly targeted spear-phishing attacks...\"). No second label is warranted: identity_kyc would rest only on the passing \"credential theft\" mention, and the method is phishing-specific rather than domain-general (it consumes DOM trees and domain names only)."
+  },
+  {
+   "id": "2603.03106",
+   "abstract_level": [
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "cross_domain_general",
+    "ecommerce_platform_abuse"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "MANDATE is a generic graph-fraud-detection (GFD) architecture \u2014 a multi-scale positional-encoding graph Transformer that fixes GNN inductive bias (homophily assumption, weak global modeling). It makes no domain-specific modeling claim; the domain framing is explicitly plural.\n\nDeciding sentence (Abstract): \"Graph fraud detection (GFD) is crucial for identifying fraudulent behavior within graphs, benefiting various domains such as financial networks and social media.\"\n\nReinforced in the Introduction: \"fraudulent activities have increased significantly in financial networks [8], social media [3], review networks [11], and e-Commerce platforms [16]\" \u2014 the paper positions itself against all of these at once, and the entire methodology section (Sections 3.1\u20133.3) is written purely in terms of nodes, hops, random-walk matrices, homophilic/heterophilic edges and multi-relation graphs, with no fraud-domain semantics anywhere.\n\nEvaluation (Section 4.1) confirms the multi-domain, benchmark-driven scope: \"We conduct experiments on three widely used fraud detection datasets: YelpChi, Amazon, and T-Finance. YelpChi is collected from Yelp.com. Amazon is based on user review data from Amazon.com. T-Finance is designed to detect anomalous users within a financial network.\" Section 4.2 frames the win as generality: \"confirming the widespread effectiveness and strong competitiveness of our approach across different datasets.\" Baselines are likewise the standard cross-domain GFD/graph-anomaly suite (CARE-GNN, BWGNN, GHRN, H2-FDetector, ConsisGAD, PMP, DiG-in-GNN).\n\nPrimary label cross_domain_general: the contribution is a domain-agnostic graph method evaluated on a multi-domain benchmark set.\n\nSecondary label ecommerce_platform_abuse: two of the three evaluation datasets (YelpChi, Amazon) are marketplace/review-network fraud \u2014 fake reviewers on Yelp and Amazon \u2014 and the strongest reported gains are on YelpChi (\"MANDATE outperforms other methods by up to 17.04% on the F1-macro and Gmean metrics\"), so review/platform abuse carries the bulk of the empirical claim. T-Finance is a generic \"anomalous users within a financial network\" node-classification benchmark, not bank-transaction, card, or AML modeling, so no financial-specific label is warranted."
+  },
+  {
+   "id": "2603.06473",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Title and abstract fix the domain: \"A Mixture-of-Experts Framework for Practical Hybrid-Quantum Models in Credit Card Fraud Detection\" \u2014 \"This paper investigates whether hybrid quantum\u2013classical machine learning can deliver practical improvements in financial fraud detection performance for card-based and other payment transactions... Using a European credit card dataset with severe class imbalance, the routed hybrid architecture with 0.6 threshold achieves average precision scores of 0.793\u00b10.085 compared to 0.770\u00b10.096 of XGBoost on 3 repeated 5-fold cross-validation benchmarks.\"\n\nThe single decisive evaluation sentence (Section 3.1, the only dataset used): \"We used a data set consisting of European Credit Card transactions [52] from September 2013 by European cardholders. It is representative of real world data because it comes from real world usage and is highly imbalanced, with roughly 0.172% of the data classified as fraud.\"\n\nEverything the paper claims to solve is framed in card-authorization terms: Section 2 opens \"Credit card fraud detection is a critical application of machine learning, characterized by extreme class imbalance, high-dimensional time series data, and adversarial non-stationarity\"; the motivation for the mixture-of-experts router is card-authorization latency \u2014 \"even strategies such as train on classical, deploy on quantum [66] are infeasible due to the extremely low-latency requirements of financial transactions (e.g., credit card authorization)\"; and the precision/recall trade-off is justified as \"In the context of credit card transactions, this trade-off remains valuable... false positives are often as costly as fraud itself due to their associated fallout\" (false declines, cardholders abandoning cards). Two of the six authors are from Mastercard's Foundry group.\n\nNot cross_domain_general: the introduction's list of \"credit card fraud, loan default schemes, money laundering, insurance fraud, and fraudulent financial statements\" is scene-setting only \u2014 no multi-domain benchmark, no second dataset, no domain-agnostic claim. There is exactly one dataset and it is card transactions. The quantum-ML content (Guided Quantum Compressor, VQC, angle encoding, MoE routing) is method, not a fraud domain, so it does not warrant a second label."
+  },
+  {
+   "id": "2603.14592",
+   "abstract_level": [
+    "banking_transactions"
+   ],
+   "full_text": [
+    "banking_transactions",
+    "insurance"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Primary label \u2014 banking_transactions. The paper's main and defining evaluation is account-level fraud detection on the PaySim mobile-money transfer network, not cards, not AML, not crypto. Deciding sentence (Abstract): \"We evaluate the framework primarily on the PaySim dataset under strict chronological splits, supplementing the analysis with Porto Seguro and FEMA data to probe cross-domain component behavior.\" Reinforced in Sec. 5.1: \"We perform evaluation using the PaySim corpus [10], a widely used synthetic mobile money transaction benchmark for fraud detection research... Each transaction record contains originator and recipient identifiers, a temporal index, a transaction amount, and a binary fraud label,\" and in Sec. 3.2 the task is defined as flagging accounts: \"an entity receives a positive label within window t if it participates, as originator or recipient, in at least one fraudulent transaction during that window.\" The whole modeling contribution (STC-MixHop: MixHop multi-hop diffusion + snapshot-to-snapshot temporal attention + contrastive pretraining) is framed as \"fraud detection in transaction networks,\" with Table 2, the ablation (Table 3) and both sensitivity analyses run on PaySim. Crypto/AML appear only as related-work citations (Elliptic/Bitcoin AML, Ethereum phishing) \u2014 the Conclusion explicitly distances the work from them: \"PaySim, a synthetic mobile money transaction dataset for fraud detection whose data generation properties differ substantially from commonly studied blockchain transaction benchmarks.\" No card-specific (CP/CNP) evaluation, no laundering typologies or mule-network modeling, so payments_card and aml_mules are out.\n\nSecond label \u2014 insurance. This is more than a passing mention: two of the nine experimental subsections (5.7, 5.8) are insurance datasets with full result tables, ablations and sensitivity plots (Tables 4\u20137, Figures 6\u201313). Sec. 5.1: \"The Porto Seguro Safe Driver Prediction dataset [13] contains 595,212 Brazilian auto insurance policies with binary claim indicators and 57 anonymized policyholder features... The FEMA National Flood Insurance Program (NFIP) dataset [4] supplies policy-level flood insurance records... We build policyholder networks by connecting entities sharing common geographic regions, policy characteristics, or temporal claim patterns,\" concluding \"the overall framework shows consistent behavioral properties under substantial class imbalance across varied insurance domains.\" Table 4 is captioned \"Overall performance comparison on the Porto Seguro auto insurance fraud dataset,\" and Sec. 2.1 frames the whole related-work positioning around \"Risk Modeling in Imbalanced Transaction and Insurance Systems.\"\n\nWhy not cross_domain_general as the second label: the cross-domain runs are hedged as exploratory rather than presented as a domain-general method or multi-domain benchmark \u2014 \"the FEMA results should be interpreted primarily as supplementary evidence about component behavior rather than as a direct fraud-detection benchmark\" and \"we focus on qualitative consistency rather than exhaustive quantitative benchmarking on these supplementary datasets.\" The extra datasets are concretely insurance, so the specific label carries more information. If only one label were allowed, it would be banking_transactions."
+  },
+  {
+   "id": "2603.26290",
+   "abstract_level": [
+    "crypto_web3",
+    "aml_mules"
+   ],
+   "full_text": [
+    "crypto_web3",
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Paper: \"PEB Separation and State Migration: Unmasking the New Frontiers of DeFi AML Evasion\" (arXiv 2603.26290, EigenPhi). It is entirely about the failure of transfer-graph-based anti-money-laundering monitoring in composable DeFi/smart-contract ecosystems.\n\nDeciding sentence (Abstract, opening): \"Transfer-based anti-money laundering (AML) systems monitor token flows through transaction-graph abstractions, implicitly assuming that economically meaningful value migration is sufficiently encoded in transfer-layer connectivity. In this paper, we demonstrate that this assumption\u2014the bedrock of current industrial forensics\u2014fundamentally collapses in composable smart-contract ecosystems.\"\n\nSupporting evidence that both labels are load-bearing rather than passing mentions:\n- AML is the object of study, not background: Sec. 2.1 \"Industrial Graph-Based AML Systems\" (Elliptic, Chainalysis, TRM Labs), Sec. 2.2 reviews FATF Rec. 15, the Travel Rule, EU 2023/1113, OFAC; Sec. 6.3 \"Limitations of Graph-Based AML Methods\" targets Weber et al./Elliptic GCN and Elliptic2 subgraph laundering detection. Conclusion: \"we identify two orthogonal structural mechanisms\u2013PEB separation and state-mediated value migration\u2013that jointly define the limit of transfer-based AML.\" Keywords: \"Anti-Money Laundering DeFi PEB Separation Transaction Tracing RegTech.\"\n- The evaluation substrate is exclusively on-chain/DeFi: Sec. 3 analyses a real Ethereum Mainnet transaction (hash 0x04c4366..., Block 15,937,667) where \"approximately 38.2M USDC were converted into 38.1M DAI via a 1inch limit order filled by an independent MEV bot. The execution involved the 1inch Limit Order Protocol, Uniswap V3, and Aave flash liquidity\"; the principal is \"the phishing-labeled maker address\". Sec. 5 + Appendix A give a constructive constant-product AMM proof, and Appendix B validates it on \"a local Anvil fork of the Ethereum Mainnet at Block 21808947\" achieving \"a relocation efficiency (\u03b7) of approximately 93.5%\".\n\ncrypto_web3 is the primary domain (blockchain/on-chain/smart-contract mechanisms: AMM invariants, flash loans, MEV, intent-centric limit orders); aml_mules is the co-equal second because the claimed contribution is a limit theorem about AML transaction-monitoring/tracing itself (\"advocate for a paradigm shift toward AML based on execution semantics\"). The phishing label on the source address is provenance for the case study, not a scam-detection contribution, so scams_social_engineering does not apply."
+  },
+  {
+   "id": "2604.01315",
+   "abstract_level": [
+    "aml_mules"
+   ],
+   "full_text": [
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Unambiguous AML paper. Title: \"Detecting Complex Money Laundering Patterns with Incremental and Distributed Graph Modeling\"; index terms \"Fuzzy communities, graph modeling, anti-money laundering, anomaly detection.\" The Related Work section explicitly disclaims the adjacent fraud space and pins the scope: \"AML modeling and fraud detection have several similarities; and face some common challenges. However, in the context of our research, we want to distinguish the two problem spaces. The focus of our research is strictly on detecting complex money laundering networks.\" The framework (ReDiRect: Reduce, Distribute, Rectify) is explicitly a transaction-monitoring false-positive-reduction system for banks \u2014 \"we assume that the transactions produced by the last step are all alerts generated by the primary (risk-based) transaction monitoring system of a bank. Our goal is now to reduce the huge volume of false positive alerts\" \u2014 with its headline metric being reduction in AML analysts' Investigation Lead Time. Evaluation is on two AML-specific datasets only: the real Libra Internet Bank transaction dataset (Dlib_real, benchmarked against Dumitrescu et al.'s AML anomaly-detection-in-bank-transaction-graphs work using TPR/TPR-AUC) and the IBM Watson synthetic AML dataset (Dibm_syn), where labels are injected money laundering patterns and the proposed context-weighted recall/confusion matrix scores recovery of laundering flows. Mule accounts appear as the domain vocabulary (\"smurfing (or structuring) ... broken into smaller and less noticeable deposits in several mule accounts\"), and future work targets trade-based money laundering typologies. Nodes are bank accounts and edges are transactions, but the paper is not about generic bank-transaction fraud \u2014 it is squarely AML/transaction monitoring, so aml_mules alone; banking_transactions would be a substrate description rather than the problem addressed, and identity_kyc/crypto_web3 appear only as passing mentions (KYC/CDD listed once as institutional context in the Introduction)."
+  },
+  {
+   "id": "2604.21093",
+   "abstract_level": [
+    "ecommerce_platform_abuse"
+   ],
+   "full_text": [
+    "ecommerce_platform_abuse",
+    "identity_kyc"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "TravelFraudBench (arXiv 2604.21093) is a synthetic heterogeneous-graph benchmark for GNN fraud-ring detection on an online travel agency (OTA) platform. Deciding sentence (Abstract): \"TFG addresses this gap by simulating three travel-specific fraud ring types\u2014ticketing fraud rings (star topology with shared device/IP clusters), ghost hotel schemes (dense reviewer \u00d7 hotel bipartite cliques), and account takeover rings (loyalty point transfer chains)\u2014within a single heterogeneous graph containing 9 node types and 12 edge relation types.\"\n\nPRIMARY = ecommerce_platform_abuse. Everything it evaluates is marketplace/platform abuse on a booking platform: fake (\"ghost\") hotel listings with fake-reviewer bipartite cliques, coordinated booking + chargeback rings, loyalty-program abuse. Sec. 4.1: \"TFG models a travel platform as a heterogeneous property graph\"; the schema is users, devices, IPs, bookings, flights, hotels, reviews, payment cards, loyalty accounts. Sec. 4.2 Type 2: \"A ghost hotel ring injects 1\u20133 synthetic hotel listings alongside a dense clique of 10\u201380 fake reviewer accounts. Every ring reviewer posts a 5-star review (rating=5) of every ghost hotel\" \u2014 this is review/listing platform abuse, and it is the ring type on which the graph-vs-tabular gap is most decisive (\"MLP recovers just 1/6 ghost hotel rings versus 6/6 for all graph models\"). Sec. 3 also frames the target user explicitly as platform operators: \"None of these benchmarks supports the evaluative questions that travel fraud teams need to answer\".\n\nSECONDARY = identity_kyc. Account takeover is one of the three explicitly generated and separately evaluated ring types, with its own reported per-type metrics (Table 9 ATO N=10; Table 10 per-ring-type ablation where \"Removing uses_ip causes the largest AUC drop for ATO rings (\u22128.6 pp): ATO attackers access multiple compromised accounts from the same attacker IP cluster\"). Sec. 4.2 Type 3: \"An ATO ring models compromised accounts being used to drain loyalty points. 5\u201330 compromised user accounts each hold a loyalty account; they transfer points to 2\u20138 mule loyalty accounts in a directed chain, which then redeem the points.\" This is a genuine evaluated component, not a passing mention, though it is one third of the benchmark rather than its focus.\n\nNOT chosen: cross_domain_general is explicitly rejected by the paper itself \u2014 its stated contribution is to escape \"domain-generic patterns\" of YelpChi/Amazon-Fraud/Elliptic/PaySim and provide a travel-specific graph (\"no graph-structured fraud dataset exists for the travel domain with ring-level ground truth and controllable generation\"). payments_card is not the target despite payment-card nodes and chargeback flags: the ablation finds card/booking/review/loyalty edges contribute essentially nothing (\"device and IP co-occurrence are the primary discriminative signals\"), and no card-fraud task is evaluated. aml_mules is only a metaphor (\"mule loyalty accounts\") inside the ATO topology, with no AML transaction-monitoring evaluation."
+  },
+  {
+   "id": "2604.21789",
+   "abstract_level": [
+    "aml_mules",
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "The paper is a mechanism-design (TVA) framework for federated/decentralized risk detection whose model primitives, evaluation, and policy claims are all anti-money-laundering. Decisive sentence (Sec. 2.4, line 108): \"We illustrate the model's predictions using the IBM AML synthetic benchmark (3), which contains over 1.4 million transactions across seven markets (United States, Germany, France, Italy, Spain, China, Rest of World) over 10 days, with illicit transactions representing less than 1% of volume.\" Supporting: Sec. 1 (line 22): \"We illustrate the framework throughout using anti-money laundering (AML) in cross-border banking networks, where the information fragmentation problem is acute and well-documented: $800 billion to $2 trillion is laundered annually through legitimate financial channels...\" The adversary is explicitly \"Adversaries (Money Launderers)\" who evade via \"transaction splitting, temporal manipulation, route switching, and account replacement\"; label confirmation is modeled on the SAR/FinCEN investigation process; assumptions are justified by how \"anti-money laundering investigations work in practice\"; the policy payoff targets \"existing AML rules such as the EU 6th AML Directive and FinCEN \u00a7314(b) programs,\" and the coalition-design result is pitched as \"a tractable, data-based criterion for coalition expansion that is absent from existing AML policy guidance.\" All three empirical tables (reporting strategies, adversarial adaptation, intervention policies) and the entire online appendix run on the IBM AML benchmark. The abstract's closing clause \u2014 \"the same machinery extends to platform fraud, cybersecurity threat intelligence, and supply chain risk detection\" \u2014 is an unevaluated extension claim (repeated once in the conclusion) with no benchmark, model, or result behind it, so it does not support cross_domain_general; likewise the generic \"firms\" framing in the abstract is instantiated everywhere in the body as banks/institutions in AML consortia."
+  },
+  {
+   "id": "2605.12782",
+   "abstract_level": [
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "payments_card",
+    "banking_transactions"
+   ],
+   "primary_match": false,
+   "any_overlap": false,
+   "confidence": "high",
+   "evidence": "Paper: \"Graph-Based Financial Fraud Detection with Calibrated Risk Scoring and Structural Regularization\" (arXiv 2605.12782). Full text read at <cache>/pdf_fallback/2605.12782.txt.\n\nDECIDING SENTENCE (Sec. 3.1 Dataset): \"The experiment utilizes the IEEE CIS Fraud Detection open-source dataset, publicly released by Kaggle. This dataset is designed for large-scale online transaction fraud detection tasks... The dataset contains approximately 590,000 transactions, including a mixture of continuous and discrete features, and covers multi-dimensional signals such as device information, email domains, payment, and product-related features.\"\n\nSupporting: the graph is built from card-payment identifiers \u2014 \"shared attributes such as card number, address, device information, and email domain name can be used to construct the connection edges between transactions\" (Sec. 3.1), and Sec. 3.2 repeats \"consistent connections of payment-related identifiers, addresses, and device environments\". IEEE-CIS is a card-not-present e-commerce payment dataset (Vesta), and it is the SOLE evaluation corpus \u2014 a single dataset, no multi-domain benchmark, so cross_domain_general does not apply despite generic \"financial fraud\" phrasing.\n\nSecondary label rationale (banking_transactions): the paper consistently frames its claim one level above cards, as generic account/transaction fraud rather than card fraud specifically \u2014 Abstract: \"This paper proposes a graph neural network representation learning and risk discrimination framework for financial transaction fraud prevention\"; Intro: fraudsters \"evade rule interception through multi-account collaboration, chain-like fund transfers, and cross-scenario masquerading\"; Conclusion targets \"payment security, digital banking, cross-border settlement, and internet platform transaction governance.\" No bank-transfer dataset is actually used, so this is framing-only and clearly subordinate to payments_card.\n\nLabels NOT chosen: aml_mules \u2014 \"chain transfers\" / \"black and gray market groups\" appear only as motivating rhetoric in the intro/conclusion; there is no laundering typology, no mule-network evaluation, no AML dataset. identity_kyc \u2014 identity fields are used only as node attributes/edge keys (\"'identity' focuses on identity features related to the network environment and device\"), not as an identity-fraud or ATO task. crypto_web3, insurance, telecom, market_accounting_fraud, scams_social_engineering \u2014 absent entirely. ecommerce_platform_abuse \u2014 the transactions are online purchases, but the task is payment-instrument fraud on the transaction, not marketplace/merchant/review/promotion abuse.\n\nMethod/eval scope: 3-layer GNN message passing over a transaction graph, weighted BCE for class imbalance plus edge-smoothing structural regularization, evaluated on Accuracy/Precision/Recall/F1/AUROC/AUPRC/ECE/Brier against GNN fraud-detection baselines (Dou et al. CARE-GNN, Liu et al. PC-GNN, ASA-GNN, etc.)."
+  },
+  {
+   "id": "2605.17891",
+   "abstract_level": [
+    "scams_social_engineering"
+   ],
+   "full_text": [
+    "scams_social_engineering"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Deciding sentence (Abstract): \"This paper examines the efficiency of different machine learning algorithms in phishing detection on heterogeneous phishing datasets that include a publicly available UCI dataset, our generated datasets using tools such as EvilGinx and Zphisher, and AI generated datasets.\" The paper is squarely about phishing/social-engineering detection and nothing else. Everything it evaluates is phishing-URL classification: the four datasets are UCI Phishing Websites, OpenPhish, EvilGinx/Zphisher tool-generated phishing URLs, and DeepSeek-generated synthetic phishing URLs (Table 1), each labeled \"0: Legitimate / 1: Phishing\". All results tables (classical, ensemble, neural, transformer models; SHAP/LIME/Information Gain; the MCP-server CIS/APF/MRE/CSI metrics) report binary phishing-vs-legitimate detection over lexical/URL/webpage features (having_IP_Address, Prefix_Suffix, SSLfinal_State, having_Sub_Domain, etc.). The framing is explicitly social engineering: \"the Social Engineering techniques such as Phishing have become a major concern for the users and the organizations. Phishing attacks involve deceptive techniques to trick users into revealing confidential information.\" No financial-transaction, card, banking, AML, crypto, or identity/KYC data is used or modeled \u2014 the only mentions of \"financial loss\" are motivational framing in the intro. It is also not cross_domain_general: the heterogeneity is across multiple phishing data sources, not across fraud domains (\"this work evaluates ... across heterogeneous phishing datasets, including publicly available datasets, tool generated phishing URLs, and AI-generated phishing URLs\"). Conclusion confirms the single scope: \"This work presented an explainable phishing detection framework evaluated across heterogeneous datasets.\""
+  },
+  {
+   "id": "2605.21164",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Q-SYNTH is a hybrid quantum-classical GAN for synthesizing minority-class fraudulent card transactions to fix class imbalance, evaluated end-to-end on the ULB credit-card transaction dataset.\n\nDecisive sentence (Sec. III-A Data Preprocessing): \"The preprocessing pipeline transforms the raw transaction records from the Credit Card Fraud Detection dataset [50] into a bounded continuous representation that defines the empirical real-data distribution pdata used for adversarial training and evaluation.\" Reference [50] is \"M. L. G. - ULB (2018) Credit card fraud detection\" \u2014 the canonical anonymized European card-transaction dataset (PCA features V1..V28), and it is the only dataset used in the paper.\n\nFraming is card-specific throughout, not generic financial fraud: abstract opens \"Credit card fraud detection is fundamentally challenged by extreme class imbalance, where fraudulent transactions are rare yet operationally critical\"; Sec. II-A is titled \"Fraud detection and the class-imbalance bottleneck\" and states \"Credit card fraud detection remains a core challenge for payment systems because fraudulent transactions incur significant losses while occurring rarely compared to legitimate activity.\"\n\nAll evaluation is on that one card dataset: fidelity metrics (KS, Wasserstein, real-vs-synthetic AUC in Table III), downstream fraud-class precision/recall/F1 across QNN, ANN, LogReg, RF, XGB (Table IV), and a synthetic-injection scaling study (Table V, \"balanced dataset (984 fraud + 984 non-fraud)\").\n\nNot cross_domain_general: there is no multi-dataset or multi-domain benchmark \u2014 a single card-transaction dataset with a fixed PCA-to-4-dimensions pipeline sized for a 4-qubit generator. Not banking_transactions: the transactions are explicitly card payments, not general bank-account activity. The introduction's passing mentions of scams, vishing, romance scams, and BEC (citing BioCatch/AFP/UK Finance industry reports) are motivational framing only \u2014 nothing in the method or experiments touches scams or social engineering, so scams_social_engineering is excluded. Likewise \"financial fraud\" QML citations in Sec. I are related work, not evaluation targets."
+  },
+  {
+   "id": "2605.21490",
+   "abstract_level": [
+    "banking_transactions"
+   ],
+   "full_text": [
+    "banking_transactions",
+    "aml_mules"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Primary = banking_transactions. The paper (NICE Actimize, \"Temporal Contrastive Transformer for Financial Crime Detection\") learns self-supervised embeddings of per-party transaction sequences and evaluates them as XGBoost features for entity-level fraud scoring. The deciding sentence is Section 4.1: \"Experiments are conducted on a real-world retail payments dataset comprising wire-transfer and electronic transactions associated with business entities.\" This is bank transaction/account fraud, not card fraud \u2014 no card-present/CNP, PAN, merchant, or issuer/acquirer content anywhere; the only card reference is a cited baseline paper [24]. The conclusion restates the evaluation scope: \"Empirical evaluation on a commercial payment fraud dataset shows that the learned embeddings encode meaningful signal (AUC 0.8644 in isolation).\" Features are behavioral bank-transaction aggregates (\"transaction frequency, recency, novelty of counterparties and devices, and channel-specific activity patterns\"), labels are fraudulent entities, metric AUC-ROC (0.9245 baseline vs 0.9205 combined).\n\nSecondary = aml_mules, and it is a genuine structural claim rather than a passing mention, though it is never evaluated. AML appears in the keywords (\"anti-money laundering\"), frames the introduction (\"Financial institutions operate under a dual mandate in transaction monitoring: detecting payment fraud ... and identify patterns indicative of money laundering, where seemingly legitimate transaction flows conceal illicit activity\"), gets its own related-work subsection (\"sequence-based models have been explored for identifying structuring and layering behaviors\"), and a dedicated discussion section 6.1 \"Generality: Fraud and Anti-Money Laundering\": \"The TCT framework is conceptually applicable across financial sequence analysis tasks... In AML settings, the availability of labeled data is particularly limited. Suspicious activity reports (SARs) are sparse...\" The word \"conceptually\" is doing the work: there is no AML dataset, no SAR labels, and no laundering/mule experiment \u2014 the AML case is argued only as motivation for self-supervision under label scarcity.\n\nRuled out: payments_card (wire/electronic transfers, no card instrument); crypto_web3 (Elliptic and the Bitcoin-laundering paper appear only as cited prior work in Sections 2.1/2.4, no on-chain data); cross_domain_general (single proprietary dataset, single downstream task \u2014 not a multi-domain benchmark, and the \"generality\" claim is untested); identity_kyc (static/entity features are deliberately excluded from the encoder to avoid shortcut signals)."
+  },
+  {
+   "id": "2605.31257",
+   "abstract_level": [
+    "payments_card"
+   ],
+   "full_text": [
+    "payments_card"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "Title: \"Fraud Type Decomposition and the Observation-Mechanism Taxonomy: Class-Specific Detection Limits in Payment Networks.\" The decisive framing sentence (Sec. 1.1): \"Every supervised fraud detection model in payment networks trains on labels derived from the chargeback process. A cardholder disputes a transaction, the issuing bank files a chargeback, and the resulting record serves as a 'fraud' label in the training data.\" The entire theoretical apparatus is card-network specific: the estimand is the fraud rate under a three-gate authorization/reporting/delay censorship pipeline made of card authorizations, cardholder disputes, and chargeback maturation; Assumption 17 is justified by \"Chargeback reason codes: Mastercard and Visa assign reason codes (e.g., '4837 - no cardholder authorization' ...)\" and \"Network monitoring programs ... (e.g., Mastercard's MATCH list, Visa's VMAS)\". The paper's central claim (Theorem 38) is that \"the industry's 30+ fraud types collapse into exactly five observation-mechanism classes\" \u2014 where the industry in question is explicitly the card payment industry (TC40/SAFE taxonomies, CNP, counterfeit, lost/stolen, friendly fraud/chargeback abuse, bust-out, transaction laundering/phantom merchants, APP scams). The only quantitative evaluation is Example 49, \"Jensen penalty for a typical payment network,\" a numerical illustration over classes labeled Card theft / Friendly / Bust-out / Merchant / Scams yielding \"approximately 36% efficiency waste.\" Conclusion: \"this paper completes the theoretical foundation for fraud detection in payment networks.\" Companion references are [1] \"On the fundamental limits of fraud detection in card payment networks\" and [2] \"Causal label recovery in payment networks.\" I considered a second label \u2014 Class 5 covers \"authorized push payment fraud, romance scams, investment scams\" (scams_social_engineering), Class 3 covers synthetic identity (identity_kyc), Class 4 covers merchant/transaction laundering (ecommerce_platform_abuse) \u2014 but each is one sub-class of a taxonomy defined entirely by the card-network chargeback/acquirer labeling pipeline, not a domain the paper independently evaluates on. cross_domain_general does not apply either: the method is deliberately payment-network specific rather than domain-general, and the five \"classes\" are label-pipeline strata within payments, not multiple fraud domains or a multi-domain benchmark."
+  },
+  {
+   "id": "2606.08146",
+   "abstract_level": [
+    "cross_domain_general"
+   ],
+   "full_text": [
+    "cross_domain_general"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "SAGE (arXiv:2606.08146) is a deliberately domain-general LLM multi-agent framework for building classifiers on *any* individual-level tabular fraud dataset, and it is evaluated on a multi-domain benchmark suite rather than one vertical.\n\nDeciding sentence (Section 5.1.1, Datasets): \"We evaluated SAGE using five tabular fraud detection datasets. Four of these datasets are publicly available and widely used fraud benchmark datasets from the Kaggle platform; the fifth dataset, named TeleGuard, is a non-public dataset provided by a telecommunications operator we are collaborating with.\" Followed immediately by: \"The five datasets together span a wide spectrum of fraud detection scenarios.\"\n\nTable 3 makes the multi-domain spread explicit, with a \"Domain\" column: Credit Card (Credit-card), PaySim (Mobile-payment), IEEE-CIS (E-commerce), Elliptic (Bitcoin), TeleGuard (Telecom). No single vertical is privileged \u2014 the win-rate claim is aggregated across all five (\"SAGE wins 96.00% of method-dataset comparisons\").\n\nSupporting evidence that domain-generality is the claimed contribution, not incidental:\n- Abstract: \"Fraud detection in payment, e-commerce, and telecommunications systems requires accuracy at the individual level...\" and \"the first end-to-end LLM-driven multi-agent framework for fraud detection.\"\n- Section 4.1.1 on the Data Diagnostic Tree: \"The same structure remains stable across datasets of vastly different scale, so prompt templates downstream of A1 do not need to be rewritten for each new fraud domain.\"\n- Section 3.1 formalizes the problem generically: \"Let each instance be a feature vector x in X subset of R^p describing a single transaction or account, together with a binary label y in {0,1}\" \u2014 no domain-specific features or semantics.\n- Conclusion: \"To our knowledge, SAGE is the first end-to-end LLM-driven agent framework specifically built for tabular fraud detection... We assess SAGE on multiple authoritative fraud datasets and across multiple LLM backbones.\"\n\nConsidered and rejected as second labels: telecom (TeleGuard is one of five datasets, included explicitly \"not to expand the public benchmark suite, but to verify that SAGE remains effective on a real industrial dataset\" \u2014 i.e., as a generalization check, not the target domain); payments_card and ecommerce_platform_abuse (Credit Card / PaySim / IEEE-CIS are each just one benchmark among five; the deepest case study happens to be IEEE-CIS but only to illustrate the interpretability of the optimization loop, not to solve e-commerce fraud specifically); crypto_web3 (Elliptic is likewise one of five, used as tabular features, and the paper explicitly forgoes graph/on-chain structure)."
+  },
+  {
+   "id": "2606.08345",
+   "abstract_level": [
+    "market_accounting_fraud"
+   ],
+   "full_text": [
+    "market_accounting_fraud"
+   ],
+   "primary_match": true,
+   "any_overlap": true,
+   "confidence": "high",
+   "evidence": "AuditFraudBench evaluates LLMs on financial-statement/disclosure fraud in SEC-registered issuers' filings, built from 10-K/10-Q originals, restatements (10-K/A), MD&A, and SEC Accounting and Auditing Enforcement Releases. Deciding sentence (Sec. 2.3): \"Each case is derived from authentic company disclosures and regulatory evidence, including original 10-K filings, restated financial statements (Form 10-K/A), MD&A passages, and SEC Accounting and Auditing Enforcement Releases (AAERs).\" Reinforced by the task/label set (Eq. 3): \"C={Revenue Timing, Accounting Estimate, Earnings Smoothing, Expense Deferral, Narrative Distortion}\" and the abstract's framing \"identify fraudulent financial misinformation in audited corporate reporting.\" Evaluation is entirely on 84 companies / 84 AAER cases (Table 1) with tasks Profit Source Attribution, Misleading Narrative Detection, Fraud Pattern Classification \u2014 i.e., securities-disclosure and accounting manipulation, with the Task 3 prompt casting the model as \"a forensic accounting analyst.\" No card, bank-transaction, AML, crypto, or consumer-scam data appears anywhere; the only bank-adjacent case (Premier Financial Bancorp) is an accounting/reserve-concealment restatement, not transaction fraud. It is not cross_domain_general: it is deliberately confined to SEC enforcement-grounded corporate reporting, and the Limitations note \"the benchmark is primarily based on SEC filings and AAERs, which may limit its generalizability to other jurisdictions, regulatory regimes, and reporting standards.\""
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+[
+ {
+  "wave": "P",
+  "id": "2509.18719",
+  "field": "deployment_status",
+  "a": "in_production",
+  "b": "unclear",
+  "kept": "unclear",
+  "evidence_a": "\"In production, it achieves inference latencies of less than 50 milliseconds using standard CPU infrastructure, making it suitable for real-time fraud detection at scale.\"; \"we validate policies on extended test periods (6+ months) demonstrating consistent performance before production deployment.\"; \"These evaluations highlight our LLM-enhanced RL framework's durability and effectiveness in real-world applications, supporting continuous deployment without frequent retraining.\" \u2014 Caveat: the only production-specific fact reported is CPU inference latency; every accuracy number comes from offline out-of-time replay, and the paper never reports live blocking decisions or a production before/after.",
+  "evidence_b": "Evidence pulls both ways. For live use: \"In production, it achieves inference latencies of less than 50 milliseconds using standard CPU infrastructure\". Against: the same section hedges with capability language \u2014 \"the model supports efficient deployment across both transaction stages ... making it suitable for real-time fraud detection at scale\" \u2014 and the methodology frames the six-month test as validation performed \"before production deployment\". The conclusion says only that \"The lightweight architecture, is practical for industrial adoption\" and lists \"exploring online RL\" as future work. Every reported detection result is offline out-of-time; the paper never states that the RL policy is serving block/pass decisions on live traffic."
+ },
+ {
+  "wave": "P",
+  "id": "2510.12652",
+  "field": "latency_constraint",
+  "a": "not_stated \u2014 no latency or throughput number is given; the system runs as a daily batch (model trained offline on the previous 7 days, detection re-run each day), so it is not a per-transaction real-time scorer. The only speed claim is qualitative.",
+  "b": null,
+  "kept": "not_stated \u2014 no latency or throughput number is given; the system runs as a daily batch (model trained offline on the previous 7 days, detection re-run each day), so it is not a per-transaction real-time scorer. The only speed claim is qualitative."
+ },
+ {
+  "wave": "P",
+  "id": "2605.02502",
+  "field": "evaluation_mode",
+  "a": "live_deployment_report",
+  "b": "offline_on_production_data",
+  "kept": "offline_on_production_data",
+  "evidence_a": null,
+  "evidence_b": null
+ },
+ {
+  "wave": "P",
+  "id": "2605.02502",
+  "field": "business_metric",
+  "a": null,
+  "b": "null \u2014 no operationally denominated outcome is measured. Only classification metrics (overall F1 0.890, recall 0.905, AUC-ROC 0.927), corpus prevalence statistics, and a purely hypothetical economic figure are reported. No alerts reduced, no losses averted, no investigator hours, no capture rate at a review budget.",
+  "kept": "null \u2014 no operationally denominated outcome is measured. Only classification metrics (overall F1 0.890, recall 0.905, AUC-ROC 0.927), corpus prevalence statistics, and a purely hypothetical economic figure are reported. No alerts reduced, no losses averted, no investigator hours, no capture rate at a review budget."
+ },
+ {
+  "wave": "L",
+  "id": "2512.06555",
+  "field": "role",
+  "a": "classifier",
+  "b": "analyst_narrator",
+  "evidence_a": "\"A single large language model is fine-tuned using parameter-efficient learning to perform joint multi-label classification across both psychological and tactical dimensions while simultaneously generating human-interpretable explanations.\" The fine-tuned Mistral itself emits the label decisions: \"Generating Yes/No decisions for 14 cyber attack stages\" and \"Generating Yes/No decisions for 6 behavioral manipulation categories\" \u2014 note the labels are cybercrime tactic/psych-mechanism labels on an already-reported incident narrative, not a fraud/not-fraud verdict on a live event.",
+  "evidence_b": "\"A single large language model is fine-tuned using parameter-efficient learning to perform joint multi-label classification across both psychological and tactical dimensions while simultaneously generating human-interpretable explanations.\" ... \"The proposed system enables automated decomposition of unstructured victim narratives into structured behavioral and operational intelligence, supporting improved cybercrime investigation, case linkage, and proactive scam detection.\" ... \"The system is directly useful for police and cybercrime investigation units. It can automatically break down a case into psychological levers and operational stages, helping officers quickly understand how a scam progressed, identify high-risk behaviors, and triage cases more efficiently.\" (Labels are 14 TTP stages + 6 psychological manipulation categories with per-label rationales, not a fraud/not-fraud decision on an event.)"
+ },
+ {
+  "wave": "L",
+  "id": "2512.06555",
+  "field": "deployment",
+  "a": "no",
+  "b": "unclear",
+  "evidence_a": "Research prototype evaluated on a 144-narrative held-out set; operational use is future work: \"A full user-centered evaluation involving cybercrime investigators and law-enforcement analysts is planned as future work to assess practical trust, usability, and decision-support value in real investigative settings.\" Deployment is discussed only prospectively: \"Any real-world deployment must be governed by strict access control, audit logging, and role-based authorization.\" (One hyperparameter line does mention \"T=0.01 is used for production deployment\", but no live/production system is described.)",
+  "evidence_b": "Ambiguous: an inference config is labelled production (\"Temperature | 0.1 (evaluation) / 0.01 (production)\"), but no operational deployment is described and real use is framed as future: \"A full user-centered evaluation involving cybercrime investigators and law-enforcement analysts is planned as future work to assess practical trust, usability, and decision-support value in real investigative settings.\" and \"Any real-world deployment must be governed by strict access control, audit logging, and role-based authorization.\""
+ },
+ {
+  "wave": "L",
+  "id": "2601.22949",
+  "field": "deployment",
+  "a": "unclear",
+  "b": "no",
+  "evidence_a": "\"We further include one proprietary industrial dataset, referred to as PromotionAbuse, which is a real-world graph sampled from our industry partner, ByteDance.\" \u2014 industrial data and ByteDance affiliation, but no statement that the system runs in production.",
+  "evidence_b": "Offline benchmark evaluation only, including a sampled proprietary graph: \"We further include one proprietary industrial dataset, referred to as PromotionAbuse, which is a real-world graph sampled from our industry partner, ByteDance.\" Experiments run on a single research machine (\"one NVIDIA A100 GPU (80GB)\"); the strongest claim made is \"demonstrating real-world applicability\" \u2014 no production deployment, serving, or A/B test is described."
+ },
+ {
+  "wave": "L",
+  "id": "2606.08146",
+  "field": "deployment",
+  "a": "no",
+  "b": "unclear",
+  "evidence_a": "Only offline experiments are reported, including on the industrial dataset: \"TeleGuard is included not to expand the public benchmark suite, but to verify that SAGE remains effective on a real industrial dataset whose distribution and feature semantics differ substantially from those of public benchmarks.\" Hardware is a research server: \"All experiments are run on a server with dual AMD EPYC 7543 CPUs (128 cores), 1 TB RAM, and 8\u00d7NVIDIA A40 GPUs\"; the on-premise backbone is framed as a capability check, \"it verifies that SAGE can run entirely within a private network for confidential settings\", not as a live deployment.",
+  "evidence_b": "Only offline evaluation on an industrial dataset is described, not production deployment: \"TeleGuard is a non-public dataset provided by our industrial collaborator, a telecom operator... TeleGuard is included not to expand the public benchmark suite, but to verify that SAGE remains effective on a real industrial dataset\". The local-LLM setup is likewise framed as a capability check: \"it verifies that SAGE can run entirely within a private network for confidential settings\"."
+ },
+ {
+  "wave": "L",
+  "id": "2606.28002",
+  "field": "role",
+  "a": "data_generator",
+  "b": "classifier",
+  "evidence_a": "\"These inputs are passed to a GPT-2 transformer model, which generates diverse and coherent synthetic transcripts.\" \u2014 and the abstract: \"We introduce a synthetic multimodal framework that replicates FNOL conditions. It generates agent\u2013customer dialogue transcripts and two-speaker audios\". GPT-2 is the only generative LM in the system and it fabricates the balanced fraudulent/legitimate FNOL dialogue corpus: \"GPT-2 (GPT2LMHeadModel), paired with its tokeniser, generates balanced legitimate and fraudulent dialogues with realistic lexical variety.\"",
+  "evidence_b": "\"BERT is fine-tuned for binary classification, using 2e-5 learning rate, batch size of 4, and 0.01 weight decay\"; \"BERT is fine-tuned for binary fraud classification, leveraging contextual embeddings beyond keyword heuristics.\"; \"The BERT-RAG module retrieves similar transcripts from the historical database indexed with FAISS. A claim is flagged as suspicious if a retrieved transcript has >90% similarity (context) and the model's confidence score exceeds 0.9.\""
+ },
+ {
+  "wave": "L",
+  "id": "2608.17355",
+  "field": "deployment",
+  "a": "no",
+  "b": "unclear",
+  "evidence_a": "Research prototype evaluated offline on collected datasets: \"All experiments were run on Python 3.13.12, 1 NVIDIA RTX 4090 with 46GB RAM. We use a 6:2:2 train/validation/test split for each dataset\"; the framework is described as suited \"for post-event investigation\", with no production/live system described.",
+  "evidence_b": "Only offline research evaluation is described: \"All experiments were run on Python 3.13.12, 1 NVIDIA RTX 4090 with 46GB RAM\" and \"We evaluate FlowShield on BybitML and two public laundering datasets\"; no production or institutional deployment is claimed."
+ },
+ {
+  "wave": "V",
+  "id": "2509.12262",
+  "field": "fraud_domain",
+  "a": [
+   "cross_domain_general"
+  ],
+  "b": [
+   "banking_transactions",
+   "identity_kyc"
+  ],
+  "evidence_b": "Full text read at <cache>/pdf_fallback/2509.12262.txt (LaTeXML HTML absent; fulltext_txt absent). The paper is an NUS B.Comp dissertation, \"Explainable Fraud Detection with GNNExplainer and Shapley Values\": an xFraud/HGT-style heterogeneous GNN detector plus a composite explainer (GNNExplainer subgraph + node-feature Shapley + edge-missingness Shapley).\n\nDECIDING SENTENCE (target fraud type): \"This project will focus on detecting and explaining ATO frauds.\" Reinforced in the conclusion: \"This project focus on ATO fraud, but there are a myriad of fraud scenarios with varying complexity that are not captured by the synthetic J.P.Morgan dataset.\"\n\nDECIDING SENTENCE (what it evaluates on): \"We obtain the synthetic payment data for fraud detection from J.P.Morgan.\" \u2014 tabular bank transaction data with \"1,467,358 non-fraudulent transactions and 30,819 fraudulent transactions\", fields Sender_Account, Bene_Account, USD Amount, timestamp, engineered dAmount/dTime; graph node types are \"{Transaction, Account, User, Country}\" with edge types Sent_To/Sent_By/Transferred_By/Received_By/Executed_In. Case studies are bank transaction instances: WITHDRAWAL-975088, QUICK-PAYMENT-158942, WITHDRAWAL-1007467.\n\nPrimary label banking_transactions: the evaluation is account-to-account bank transfers and withdrawals in a bank payment simulator \u2014 there are no card entities, no merchant/PAN/CNP features, and no AML/laundering-typology labels. Secondary label identity_kyc: account takeover is explicitly the fraud type being detected and explained (\"Unauthorized fraud occurs when the account holder does not give consent and a criminal completes the transaction... usually referred to as account takeover fraud (ATO)\"), and the explanations are validated against ATO typology: \"This behaviour is consistent with the ATO... pattern, where the fraudster quickly makes instant payments from the victim's account to another account and withdraw from there afterwards.\"\n\nRejected: payments_card \u2014 the keyword list says \"Payment Fraud\" and the background makes one passing reference to \"using the victim's card information\", but nothing card-specific is modelled or evaluated. aml_mules \u2014 money laundering appears only in the related-work sweep (Weber et al. Elliptic citation), not in the data or task. cross_domain_general \u2014 the method is applied to one dataset and one fraud type, not offered as a multi-domain benchmark. ecommerce_platform_abuse \u2014 eBay/xFraud is cited as prior work only; the evaluation is bank data."
+ },
+ {
+  "wave": "V",
+  "id": "2605.12782",
+  "field": "fraud_domain",
+  "a": [
+   "cross_domain_general"
+  ],
+  "b": [
+   "payments_card",
+   "banking_transactions"
+  ],
+  "evidence_b": "Paper: \"Graph-Based Financial Fraud Detection with Calibrated Risk Scoring and Structural Regularization\" (arXiv 2605.12782). Full text read at <cache>/pdf_fallback/2605.12782.txt.\n\nDECIDING SENTENCE (Sec. 3.1 Dataset): \"The experiment utilizes the IEEE CIS Fraud Detection open-source dataset, publicly released by Kaggle. This dataset is designed for large-scale online transaction fraud detection tasks... The dataset contains approximately 590,000 transactions, including a mixture of continuous and discrete features, and covers multi-dimensional signals such as device information, email domains, payment, and product-related features.\"\n\nSupporting: the graph is built from card-payment identifiers \u2014 \"shared attributes such as card number, address, device information, and email domain name can be used to construct the connection edges between transactions\" (Sec. 3.1), and Sec. 3.2 repeats \"consistent connections of payment-related identifiers, addresses, and device environments\". IEEE-CIS is a card-not-present e-commerce payment dataset (Vesta), and it is the SOLE evaluation corpus \u2014 a single dataset, no multi-domain benchmark, so cross_domain_general does not apply despite generic \"financial fraud\" phrasing.\n\nSecondary label rationale (banking_transactions): the paper consistently frames its claim one level above cards, as generic account/transaction fraud rather than card fraud specifically \u2014 Abstract: \"This paper proposes a graph neural network representation learning and risk discrimination framework for financial transaction fraud prevention\"; Intro: fraudsters \"evade rule interception through multi-account collaboration, chain-like fund transfers, and cross-scenario masquerading\"; Conclusion targets \"payment security, digital banking, cross-border settlement, and internet platform transaction governance.\" No bank-transfer dataset is actually used, so this is framing-only and clearly subordinate to payments_card.\n\nLabels NOT chosen: aml_mules \u2014 \"chain transfers\" / \"black and gray market groups\" appear only as motivating rhetoric in the intro/conclusion; there is no laundering typology, no mule-network evaluation, no AML dataset. identity_kyc \u2014 identity fields are used only as node attributes/edge keys (\"'identity' focuses on identity features related to the network environment and device\"), not as an identity-fraud or ATO task. crypto_web3, insurance, telecom, market_accounting_fraud, scams_social_engineering \u2014 absent entirely. ecommerce_platform_abuse \u2014 the transactions are online purchases, but the task is payment-instrument fraud on the transaction, not marketplace/merchant/review/promotion abuse.\n\nMethod/eval scope: 3-layer GNN message passing over a transaction graph, weighted BCE for class imbalance plus edge-smoothing structural regularization, evaluated on Accuracy/Precision/Recall/F1/AUROC/AUPRC/ECE/Brier against GNN fraud-detection baselines (Dou et al. CARE-GNN, Liu et al. PC-GNN, ASA-GNN, etc.)."
+ }
+]

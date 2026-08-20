@@ -1,0 +1,1786 @@
+{
+ "https://figshare.com/articles/dataset/Face_Research_Lab_London_Set/5047666": {
+  "http": "202",
+  "papers": [
+   "2605.25442"
+  ]
+ },
+ "https://figshare.com/articles/online_resource/Supplemental_Material_for_Integrating_Log-Based_Security_Analytics_in_Agile_Workflows_A_Real-World_Experience_Report_/31441105": {
+  "http": "202",
+  "papers": [
+   "2605.00352"
+  ]
+ },
+ "https://figshare.com/s/e01b691346bb352701e5": {
+  "http": "202",
+  "papers": [
+   "2607.18869"
+  ]
+ },
+ "https://github.com/10Ring/LAA-Net": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/125jx/SeqLLM": {
+  "http": "200",
+  "papers": [
+   "2608.03063"
+  ]
+ },
+ "https://github.com/1inch/limit-order-protocol": {
+  "http": "200",
+  "papers": [
+   "2603.26290"
+  ]
+ },
+ "https://github.com/350234/CausalTAD": {
+  "http": "200",
+  "papers": [
+   "2602.07798"
+  ]
+ },
+ "https://github.com/AI4Risk/antifraud": {
+  "http": "200",
+  "papers": [
+   "2601.11073"
+  ]
+ },
+ "https://github.com/AIS-SNU/GraNNDis_Artifact": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/AdiaLumadjeng/ecsel": {
+  "http": "200",
+  "papers": [
+   "2601.21789"
+  ]
+ },
+ "https://github.com/AdrienNguyenHuu/research-projects": {
+  "http": "200",
+  "papers": [
+   "2603.07213"
+  ]
+ },
+ "https://github.com/BUPT-Reasoning-Lab/THEMIS": {
+  "http": "200",
+  "papers": [
+   "2603.25089"
+  ]
+ },
+ "https://github.com/Blockstream/esplora": {
+  "http": "200",
+  "papers": [
+   "2602.24223"
+  ]
+ },
+ "https://github.com/CUAI/Non-Homophily-Large-Scale": {
+  "http": "200",
+  "papers": [
+   "2603.09195"
+  ]
+ },
+ "https://github.com/CampanulaBells/CAMERA": {
+  "http": "200",
+  "papers": [
+   "2605.20032"
+  ]
+ },
+ "https://github.com/Cloudy1225/PyAGC": {
+  "http": "200",
+  "papers": [
+   "2602.08519"
+  ]
+ },
+ "https://github.com/EleutherAI/lm-evaluation-harness": {
+  "http": "200",
+  "papers": [
+   "2601.21365",
+   "2608.03063"
+  ]
+ },
+ "https://github.com/EpameinondasDouros/QFL-Fraud-Detection": {
+  "http": "200",
+  "papers": [
+   "2607.21449"
+  ]
+ },
+ "https://github.com/FabrizioDeSantis/NeSy-PPM": {
+  "http": "200",
+  "papers": [
+   "2603.26944"
+  ]
+ },
+ "https://github.com/GeoffreyWang1117/fraud-detection-chain": {
+  "http": "404",
+  "papers": [
+   "2604.22096"
+  ]
+ },
+ "https://github.com/Heedou/policingai": {
+  "http": "200",
+  "papers": [
+   "2601.13581"
+  ]
+ },
+ "https://github.com/IBM/AML-Data": {
+  "http": "200",
+  "papers": [
+   "2605.11232"
+  ]
+ },
+ "https://github.com/IBM/AMLSim": {
+  "http": "200",
+  "papers": [
+   "2601.21446",
+   "2603.01863",
+   "2607.10131"
+  ]
+ },
+ "https://github.com/ISCS-ZJU/LeapGNN-AE": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/Kuaishou-OneRec/OpenOneRec": {
+  "http": "200",
+  "papers": [
+   "2608.03063"
+  ]
+ },
+ "https://github.com/LLaVA-VL/LLaVA-NeXT": {
+  "http": "200",
+  "papers": [
+   "2605.25442"
+  ]
+ },
+ "https://github.com/MarekKowalski/FaceSwap": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/OUC-VAS/ForensicsAdapter": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/OaxKnud/BAED": {
+  "http": "200",
+  "papers": [
+   "2602.05232"
+  ]
+ },
+ "https://github.com/On-Point-RND/EBES": {
+  "http": "200",
+  "papers": [
+   "2606.21356"
+  ]
+ },
+ "https://github.com/PetarV-/GAT": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/Phishing-Database/Phishing.Database": {
+  "http": "200",
+  "papers": [
+   "2603.01874"
+  ]
+ },
+ "https://github.com/Picard1701ent/ProtoCP": {
+  "http": "200",
+  "papers": [
+   "2608.15768"
+  ]
+ },
+ "https://github.com/PortSwigger/oauth-scan": {
+  "http": "200",
+  "papers": [
+   "2605.22333"
+  ]
+ },
+ "https://github.com/PrajwalSuryaPrakash/Insurance-Claims-Fraud-Detection-Model": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/RMIT-BDSL/Blockchain-Anomaly-Detection": {
+  "http": "200",
+  "papers": [
+   "2602.23599"
+  ]
+ },
+ "https://github.com/RocmFang/DistGER": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/RocmFang/FeLoG": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/Romain-Amigon/nas-torch": {
+  "http": "200",
+  "papers": [
+   "2607.11826"
+  ]
+ },
+ "https://github.com/Significant-Gravitas/AutoGPT": {
+  "http": "200",
+  "papers": [
+   "2605.01143"
+  ]
+ },
+ "https://github.com/SimonQS/AdaptCS": {
+  "http": "200",
+  "papers": [
+   "2601.01703"
+  ]
+ },
+ "https://github.com/SitaoLuan/ACM-GNN": {
+  "http": "200",
+  "papers": [
+   "2603.09195"
+  ]
+ },
+ "https://github.com/Tencent/AI-Infra-Guard": {
+  "http": "200",
+  "papers": [
+   "2601.22485"
+  ]
+ },
+ "https://github.com/TrustAIRLab/HarmfulSkillBench": {
+  "http": "200",
+  "papers": [
+   "2604.15415"
+  ]
+ },
+ "https://github.com/Trusted-AI/adversarial-robustness-toolbox": {
+  "http": "200",
+  "papers": [
+   "2601.10848"
+  ]
+ },
+ "https://github.com/VISION-SJTU/RECCE": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/VincentGranville/Experimental-Math-Number-Theory": {
+  "http": "200",
+  "papers": [
+   "2607.04166"
+  ]
+ },
+ "https://github.com/WaguyMz/Financial-Statements-Fraud": {
+  "http": "404",
+  "papers": [
+   "2607.19259"
+  ]
+ },
+ "https://github.com/Xtra-Computing/RUSH": {
+  "http": "200",
+  "papers": [
+   "2602.15773"
+  ]
+ },
+ "https://github.com/YingtongDou/CARE-GNN": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/Yunicorn228/A-Low-Latency-Fraud-Detection": {
+  "http": "200",
+  "papers": [
+   "2605.01143"
+  ]
+ },
+ "https://github.com/[anonymized-for-review": {
+  "http": "",
+  "papers": [
+   "2601.01522"
+  ]
+ },
+ "https://github.com/aibert2/N2NSC": {
+  "http": "200",
+  "papers": [
+   "2606.30009"
+  ]
+ },
+ "https://github.com/ankitmaloo/fasteval": {
+  "http": "200",
+  "papers": [
+   "2604.15760"
+  ]
+ },
+ "https://github.com/ankushshah89/python-docx2txt": {
+  "http": "200",
+  "papers": [
+   "2604.23538"
+  ]
+ },
+ "https://github.com/anthropic-experimental/agentic-misalignment": {
+  "http": "200",
+  "papers": [
+   "2604.02500"
+  ]
+ },
+ "https://github.com/arXiv/html_feedback": {
+  "http": "200",
+  "papers": [
+   "2601.00588",
+   "2601.01392",
+   "2601.01522",
+   "2601.01649",
+   "2601.01703",
+   "2601.03664",
+   "2601.05293",
+   "2601.05578",
+   "2601.05711",
+   "2601.05974",
+   "2601.06774",
+   "2601.07276",
+   "2601.10848",
+   "2601.11073",
+   "2601.12839",
+   "2601.13581",
+   "2601.14947",
+   "2601.17935",
+   "2601.21365",
+   "2601.21446",
+   "2601.21517",
+   "2601.21789",
+   "2601.22426",
+   "2601.22485",
+   "2601.22579",
+   "2601.22949",
+   "2602.00182",
+   "2602.02641",
+   "2602.03641",
+   "2602.05232",
+   "2602.06172",
+   "2602.06955",
+   "2602.07798",
+   "2602.08128",
+   "2602.08519",
+   "2602.09572",
+   "2602.10266",
+   "2602.14009",
+   "2602.15773",
+   "2602.17842",
+   "2602.18772",
+   "2602.21831",
+   "2602.23223",
+   "2602.23599",
+   "2602.24223",
+   "2603.01863",
+   "2603.01874",
+   "2603.03106",
+   "2603.03804",
+   "2603.04209",
+   "2603.06473",
+   "2603.06540",
+   "2603.06632",
+   "2603.06671",
+   "2603.07213",
+   "2603.07286",
+   "2603.08377",
+   "2603.08853",
+   "2603.09195",
+   "2603.11358",
+   "2603.13014",
+   "2603.13237",
+   "2603.13290",
+   "2603.13566",
+   "2603.13617",
+   "2603.13998",
+   "2603.14592",
+   "2603.16080",
+   "2603.19314",
+   "2603.23584",
+   "2603.25089",
+   "2603.25255",
+   "2603.26290",
+   "2603.26944",
+   "2604.01315",
+   "2604.01651",
+   "2604.01930",
+   "2604.02034",
+   "2604.02500",
+   "2604.02899",
+   "2604.06148",
+   "2604.07952",
+   "2604.08649",
+   "2604.12241",
+   "2604.12329",
+   "2604.13125",
+   "2604.14235",
+   "2604.15415",
+   "2604.15461",
+   "2604.15760",
+   "2604.17420",
+   "2604.19219",
+   "2604.19514",
+   "2604.21093",
+   "2604.21789",
+   "2604.22096",
+   "2604.22662",
+   "2604.23437",
+   "2604.23494",
+   "2604.23538",
+   "2604.27782",
+   "2604.28166",
+   "2605.00352",
+   "2605.01143",
+   "2605.01207",
+   "2605.01892",
+   "2605.02502",
+   "2605.03289",
+   "2605.05215",
+   "2605.07133",
+   "2605.07383",
+   "2605.10522",
+   "2605.10536",
+   "2605.11232",
+   "2605.12243",
+   "2605.13109",
+   "2605.14467",
+   "2605.16268",
+   "2605.17039",
+   "2605.17891",
+   "2605.18858",
+   "2605.18893",
+   "2605.20032",
+   "2605.20157",
+   "2605.21164",
+   "2605.22333",
+   "2605.23955",
+   "2605.25442",
+   "2605.26040",
+   "2605.26135",
+   "2605.26243",
+   "2605.26404",
+   "2605.27557",
+   "2605.28524",
+   "2605.29272",
+   "2605.31257",
+   "2606.00672",
+   "2606.05257",
+   "2606.06265",
+   "2606.07589",
+   "2606.08146",
+   "2606.08270",
+   "2606.08345",
+   "2606.10393",
+   "2606.12483",
+   "2606.14533",
+   "2606.16659",
+   "2606.17555",
+   "2606.18181",
+   "2606.19184",
+   "2606.21356",
+   "2606.22180",
+   "2606.24509",
+   "2606.24523",
+   "2606.25007",
+   "2606.25375",
+   "2606.26337",
+   "2606.26350",
+   "2606.27202",
+   "2606.27505",
+   "2606.28002",
+   "2606.28048",
+   "2606.28134",
+   "2606.28386",
+   "2606.30009",
+   "2607.00477",
+   "2607.01257",
+   "2607.01998",
+   "2607.04166",
+   "2607.04184",
+   "2607.04503",
+   "2607.05101",
+   "2607.07419",
+   "2607.07751",
+   "2607.09528",
+   "2607.09641",
+   "2607.09704",
+   "2607.09816",
+   "2607.10131",
+   "2607.10317",
+   "2607.10455",
+   "2607.11107",
+   "2607.11212",
+   "2607.11707",
+   "2607.11826",
+   "2607.11952",
+   "2607.12845",
+   "2607.13078",
+   "2607.13564",
+   "2607.14335",
+   "2607.14686",
+   "2607.17353",
+   "2607.17441",
+   "2607.17586",
+   "2607.18412",
+   "2607.18869",
+   "2607.19259",
+   "2607.19266",
+   "2607.19350",
+   "2607.21449",
+   "2607.21636",
+   "2607.21647",
+   "2607.23075",
+   "2607.27143",
+   "2608.02168",
+   "2608.02664",
+   "2608.03063",
+   "2608.04613",
+   "2608.09249",
+   "2608.15177",
+   "2608.15447",
+   "2608.15559",
+   "2608.15718",
+   "2608.15768",
+   "2608.15893",
+   "2608.16147",
+   "2608.17355",
+   "2608.17532"
+  ]
+ },
+ "https://github.com/bhavana3/synthetic-data-experiments": {
+  "http": "200",
+  "papers": [
+   "2604.13125"
+  ]
+ },
+ "https://github.com/bhavana3/travel-fraud-graphs": {
+  "http": "200",
+  "papers": [
+   "2604.21093"
+  ]
+ },
+ "https://github.com/bluedream02/FraudShield": {
+  "http": "200",
+  "papers": [
+   "2601.22485"
+  ]
+ },
+ "https://github.com/brain-research/mpnn": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/brucemiller/LaTeXML": {
+  "http": "200",
+  "papers": [
+   "2601.00588",
+   "2601.01392",
+   "2601.01522",
+   "2601.01649",
+   "2601.01703",
+   "2601.03664",
+   "2601.05293",
+   "2601.05578",
+   "2601.05711",
+   "2601.05974",
+   "2601.06774",
+   "2601.07276",
+   "2601.10848",
+   "2601.11073",
+   "2601.12839",
+   "2601.13581",
+   "2601.14947",
+   "2601.17935",
+   "2601.21365",
+   "2601.21446",
+   "2601.21517",
+   "2601.21789",
+   "2601.22426",
+   "2601.22485",
+   "2601.22579",
+   "2601.22949",
+   "2602.00182",
+   "2602.02641",
+   "2602.03641",
+   "2602.05232",
+   "2602.06172",
+   "2602.06955",
+   "2602.07798",
+   "2602.08128",
+   "2602.08519",
+   "2602.09572",
+   "2602.10266",
+   "2602.14009",
+   "2602.15773",
+   "2602.17842",
+   "2602.18772",
+   "2602.21831",
+   "2602.23223",
+   "2602.23599",
+   "2602.24223",
+   "2603.01863",
+   "2603.01874",
+   "2603.03106",
+   "2603.03804",
+   "2603.04209",
+   "2603.06473",
+   "2603.06540",
+   "2603.06632",
+   "2603.06671",
+   "2603.07213",
+   "2603.07286",
+   "2603.08377",
+   "2603.08853",
+   "2603.09195",
+   "2603.11358",
+   "2603.13014",
+   "2603.13237",
+   "2603.13290",
+   "2603.13566",
+   "2603.13617",
+   "2603.13998",
+   "2603.14592",
+   "2603.16080",
+   "2603.19314",
+   "2603.23584",
+   "2603.25089",
+   "2603.25255",
+   "2603.26290",
+   "2603.26944",
+   "2604.01315",
+   "2604.01651",
+   "2604.01930",
+   "2604.02034",
+   "2604.02500",
+   "2604.02899",
+   "2604.06148",
+   "2604.07952",
+   "2604.08649",
+   "2604.12241",
+   "2604.12329",
+   "2604.13125",
+   "2604.14235",
+   "2604.15415",
+   "2604.15461",
+   "2604.15760",
+   "2604.17420",
+   "2604.19219",
+   "2604.19514",
+   "2604.21093",
+   "2604.21789",
+   "2604.22096",
+   "2604.22662",
+   "2604.23437",
+   "2604.23494",
+   "2604.23538",
+   "2604.27782",
+   "2604.28166",
+   "2605.00352",
+   "2605.01143",
+   "2605.01207",
+   "2605.01892",
+   "2605.02502",
+   "2605.03289",
+   "2605.05215",
+   "2605.07133",
+   "2605.07383",
+   "2605.10522",
+   "2605.10536",
+   "2605.11232",
+   "2605.12243",
+   "2605.13109",
+   "2605.14467",
+   "2605.16268",
+   "2605.17039",
+   "2605.17891",
+   "2605.18858",
+   "2605.18893",
+   "2605.20032",
+   "2605.20157",
+   "2605.21164",
+   "2605.22333",
+   "2605.23955",
+   "2605.25442",
+   "2605.26040",
+   "2605.26135",
+   "2605.26243",
+   "2605.26404",
+   "2605.27557",
+   "2605.28524",
+   "2605.29272",
+   "2605.31257",
+   "2606.00672",
+   "2606.05257",
+   "2606.06265",
+   "2606.07589",
+   "2606.08146",
+   "2606.08270",
+   "2606.08345",
+   "2606.10393",
+   "2606.12483",
+   "2606.14533",
+   "2606.16659",
+   "2606.17555",
+   "2606.18181",
+   "2606.19184",
+   "2606.21356",
+   "2606.22180",
+   "2606.24509",
+   "2606.24523",
+   "2606.25007",
+   "2606.25375",
+   "2606.26337",
+   "2606.26350",
+   "2606.27202",
+   "2606.27505",
+   "2606.28002",
+   "2606.28048",
+   "2606.28134",
+   "2606.28386",
+   "2606.30009",
+   "2607.00477",
+   "2607.01257",
+   "2607.01998",
+   "2607.04166",
+   "2607.04184",
+   "2607.04503",
+   "2607.05101",
+   "2607.07419",
+   "2607.07751",
+   "2607.09528",
+   "2607.09641",
+   "2607.09704",
+   "2607.09816",
+   "2607.10131",
+   "2607.10317",
+   "2607.10455",
+   "2607.11107",
+   "2607.11212",
+   "2607.11707",
+   "2607.11826",
+   "2607.11952",
+   "2607.12845",
+   "2607.13078",
+   "2607.13564",
+   "2607.14335",
+   "2607.14686",
+   "2607.17353",
+   "2607.17441",
+   "2607.17586",
+   "2607.18412",
+   "2607.18869",
+   "2607.19259",
+   "2607.19266",
+   "2607.19350",
+   "2607.21449",
+   "2607.21636",
+   "2607.21647",
+   "2607.23075",
+   "2607.27143",
+   "2608.02168",
+   "2608.02664",
+   "2608.03063",
+   "2608.04613",
+   "2608.09249",
+   "2608.15177",
+   "2608.15447",
+   "2608.15559",
+   "2608.15718",
+   "2608.15768",
+   "2608.15893",
+   "2608.16147",
+   "2608.17355",
+   "2608.17532"
+  ]
+ },
+ "https://github.com/cemtopcuoglu/genai_scam_detection": {
+  "http": "200",
+  "papers": [
+   "2607.17353"
+  ]
+ },
+ "https://github.com/chaos-max/TransXion": {
+  "http": "200",
+  "papers": [
+   "2604.17420"
+  ]
+ },
+ "https://github.com/cleverhans-lab/cleverhans": {
+  "http": "200",
+  "papers": [
+   "2601.10848"
+  ]
+ },
+ "https://github.com/coqui-ai/TTS": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/deepfakes/faceswap": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/deepseek-ai/DeepSeek-V3": {
+  "http": "200",
+  "papers": [
+   "2607.11707"
+  ]
+ },
+ "https://github.com/dmlc/dgl": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/docling-project/docling": {
+  "http": "200",
+  "papers": [
+   "2607.11707"
+  ]
+ },
+ "https://github.com/elawh1/FastAlign": {
+  "http": "200",
+  "papers": [
+   "2607.11952"
+  ]
+ },
+ "https://github.com/facebookresearch/PyTorch-BigGraph": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/feedzai/SHAP-Value-Function-Evaluation": {
+  "http": "200",
+  "papers": [
+   "2604.22662"
+  ]
+ },
+ "https://github.com/fgrivet/ucf-scalable-ad-in-any-dimension": {
+  "http": "200",
+  "papers": [
+   "2606.12483"
+  ]
+ },
+ "https://github.com/finos-labs/dtcch-2025-OpenAML": {
+  "http": "200",
+  "papers": [
+   "2602.17842"
+  ]
+ },
+ "https://github.com/garified/anchor": {
+  "http": "200",
+  "papers": [
+   "2607.10455"
+  ]
+ },
+ "https://github.com/git-disl/EllipticPlusPlus": {
+  "http": "200",
+  "papers": [
+   "2604.23494"
+  ]
+ },
+ "https://github.com/gmuric/hil_sim": {
+  "http": "200",
+  "papers": [
+   "2601.05974"
+  ]
+ },
+ "https://github.com/graph-eval/graph-eval-protocol": {
+  "http": "200",
+  "papers": [
+   "2603.13998"
+  ]
+ },
+ "https://github.com/harbor-framework/harbor": {
+  "http": "200",
+  "papers": [
+   "2606.26350"
+  ]
+ },
+ "https://github.com/huggingface/accelerate": {
+  "http": "200",
+  "papers": [
+   "2605.25442"
+  ]
+ },
+ "https://github.com/huggingface/diffusers": {
+  "http": "200",
+  "papers": [
+   "2601.21517",
+   "2605.25442"
+  ]
+ },
+ "https://github.com/iDC-NEU/NeutronTP": {
+  "http": "200",
+  "papers": [
+   "2606.22180"
+  ]
+ },
+ "https://github.com/idea-iitd/Graph-Condensation-Position-paper": {
+  "http": "200",
+  "papers": [
+   "2605.18893"
+  ]
+ },
+ "https://github.com/idsia-papers/2026-ecaf": {
+  "http": "200",
+  "papers": [
+   "2607.05101"
+  ]
+ },
+ "https://github.com/inekka-esi/Explainable-StrGNN": {
+  "http": "200",
+  "papers": [
+   "2608.15559"
+  ]
+ },
+ "https://github.com/jamesrawlins1000/Telecom-CDR-Dataset": {
+  "http": "404",
+  "papers": [
+   "2605.17245"
+  ]
+ },
+ "https://github.com/jdonadio/FSFraud": {
+  "http": "404",
+  "papers": [
+   "2607.19259"
+  ]
+ },
+ "https://github.com/jsvine/pdfplumber": {
+  "http": "200",
+  "papers": [
+   "2604.23538"
+  ]
+ },
+ "https://github.com/junjie-xu/HP-GMN": {
+  "http": "200",
+  "papers": [
+   "2603.09195"
+  ]
+ },
+ "https://github.com/langchain-ai/langchain": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/langchain-ai/langgraph": {
+  "http": "200",
+  "papers": [
+   "2605.01892"
+  ]
+ },
+ "https://github.com/liangchen527/SLADD": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/liyaguang/DCRNN": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/llmllmllm/ADC-GNN": {
+  "http": "200",
+  "papers": [
+   "2606.28134"
+  ]
+ },
+ "https://github.com/mapooon/SelfBlendedImages": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/megvii-research/CADDM": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/mhaseebtariq/exstraqt": {
+  "http": "200",
+  "papers": [
+   "2604.02899"
+  ]
+ },
+ "https://github.com/mhaseebtariq/redirect": {
+  "http": "200",
+  "papers": [
+   "2604.01315"
+  ]
+ },
+ "https://github.com/microsoft/LightGBM": {
+  "http": "200",
+  "papers": [
+   "2605.01207"
+  ]
+ },
+ "https://github.com/mntijn/Tide": {
+  "http": "200",
+  "papers": [
+   "2603.01863"
+  ]
+ },
+ "https://github.com/mntijn/tide-model-comparison": {
+  "http": "200",
+  "papers": [
+   "2603.01863"
+  ]
+ },
+ "https://github.com/modelscope/ms-swift": {
+  "http": "200",
+  "papers": [
+   "2601.01392"
+  ]
+ },
+ "https://github.com/msy0513/UniDetect": {
+  "http": "200",
+  "papers": [
+   "2604.12329"
+  ]
+ },
+ "https://github.com/muf148/quantum-kmeans-fraud": {
+  "http": "200",
+  "papers": [
+   "2608.15718"
+  ]
+ },
+ "https://github.com/namebrandon/Sparkov": {
+  "http": "200",
+  "papers": [
+   "2601.11073"
+  ]
+ },
+ "https://github.com/namebrandon/Sparkov_Data_Generation": {
+  "http": "200",
+  "papers": [
+   "2605.26135"
+  ]
+ },
+ "https://github.com/nasiruddinstudents-ctrl/SCAFDS-Fraud-Detection": {
+  "http": "200",
+  "papers": [
+   "2605.18913"
+  ]
+ },
+ "https://github.com/nasiruddinstudents-ctrl/zk-sr117-": {
+  "http": "200",
+  "papers": [
+   "2608.02664"
+  ]
+ },
+ "https://github.com/nasiruddinstudentsctrl/SCAFDS-Fraud-Detection": {
+  "http": "404",
+  "papers": [
+   "2605.18913"
+  ]
+ },
+ "https://github.com/nirab25/Insurance-Claim-Fraud-Detection": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/npowdthavee/ai.financial.advisor": {
+  "http": "200",
+  "papers": [
+   "2604.20652"
+  ]
+ },
+ "https://github.com/ondyari/FaceForensics": {
+  "http": "200",
+  "papers": [
+   "2606.19184"
+  ]
+ },
+ "https://github.com/openai/codex": {
+  "http": "200",
+  "papers": [
+   "2604.15415"
+  ]
+ },
+ "https://github.com/openclaw/openclaw": {
+  "http": "200",
+  "papers": [
+   "2605.01143",
+   "2607.10455"
+  ]
+ },
+ "https://github.com/openclaw/skills": {
+  "http": "404",
+  "papers": [
+   "2604.15415"
+  ]
+ },
+ "https://github.com/pboulieris/FraudNLP": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/physics-vibes15/cost-sensitive-conformal": {
+  "http": "200",
+  "papers": [
+   "2607.27143"
+  ]
+ },
+ "https://github.com/privacy-scaling-explorations/perpetualpowersoftau": {
+  "http": "200",
+  "papers": [
+   "2608.02664"
+  ]
+ },
+ "https://github.com/psorus/reproduce": {
+  "http": "200",
+  "papers": [
+   "2608.04613"
+  ]
+ },
+ "https://github.com/qwibitai/nanoclaw": {
+  "http": "200",
+  "papers": [
+   "2604.15415"
+  ]
+ },
+ "https://github.com/rahil1303/auditable-fraud-investigation": {
+  "http": "200",
+  "papers": [
+   "2607.19266"
+  ]
+ },
+ "https://github.com/resemble-ai/Resemblyzer": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/runi-cyber-ai/LSABRE": {
+  "http": "200",
+  "papers": [
+   "2608.15893"
+  ]
+ },
+ "https://github.com/samholt/DeepGenerativeSymbolicRegression": {
+  "http": "200",
+  "papers": [
+   "2601.21789"
+  ]
+ },
+ "https://github.com/schrodinket/QCIVET": {
+  "http": "200",
+  "papers": [
+   "2605.13109"
+  ]
+ },
+ "https://github.com/shap": {
+  "http": "200",
+  "papers": [
+   "2602.17842"
+  ]
+ },
+ "https://github.com/sprintml/DataProvenanceIAR": {
+  "http": "200",
+  "papers": [
+   "2606.28386"
+  ]
+ },
+ "https://github.com/tatsu-lab/stanford_alpaca": {
+  "http": "200",
+  "papers": [
+   "2603.07286"
+  ]
+ },
+ "https://github.com/tkipf/gcn": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/triton-lang/triton": {
+  "http": "200",
+  "papers": [
+   "2602.08519"
+  ]
+ },
+ "https://github.com/tsai-unb/MetaFraud": {
+  "http": "200",
+  "papers": [
+   "2607.09528"
+  ]
+ },
+ "https://github.com/txie-93/cgcnn": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/venkat15vk/silif-anomaly-detection": {
+  "http": "200",
+  "papers": [
+   "2605.26135"
+  ]
+ },
+ "https://github.com/vidahee": {
+  "http": "200",
+  "papers": [
+   "2604.14235"
+  ]
+ },
+ "https://github.com/vidahee/DPF-GFD": {
+  "http": "404",
+  "papers": [
+   "2604.14235"
+  ]
+ },
+ "https://github.com/weihua916/powerful-gnns": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/williamleif/GraphSAGE": {
+  "http": "200",
+  "papers": [
+   "2606.27202"
+  ]
+ },
+ "https://github.com/yandex-research/gnn-fair-evaluation": {
+  "http": "200",
+  "papers": [
+   "2606.24509"
+  ]
+ },
+ "https://github.com/yichenC1c/SAGE": {
+  "http": "404",
+  "papers": [
+   "2606.08146"
+  ]
+ },
+ "https://github.com/yingcheuk/fraud-detector": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://github.com/yzhao062/pyod": {
+  "http": "200",
+  "papers": [
+   "2606.12483"
+  ]
+ },
+ "https://huggingface.co/BothBosu": {
+  "http": "200",
+  "papers": [
+   "2601.19684"
+  ]
+ },
+ "https://huggingface.co/Jean-Baptiste/roberta-large-ner-english": {
+  "http": "200",
+  "papers": [
+   "2606.28002",
+   "2606.28048"
+  ]
+ },
+ "https://huggingface.co/OpenGVLab/InternVL3_5-8B": {
+  "http": "200",
+  "papers": [
+   "2603.25089"
+  ]
+ },
+ "https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct": {
+  "http": "200",
+  "papers": [
+   "2607.11707"
+  ]
+ },
+ "https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B": {
+  "http": "200",
+  "papers": [
+   "2606.18181"
+  ]
+ },
+ "https://huggingface.co/blog/mlabonne/abliteration": {
+  "http": "200",
+  "papers": [
+   "2602.21831"
+  ]
+ },
+ "https://huggingface.co/datasets/AIxBlock/92k-real-world-call-center-scripts-english": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://huggingface.co/datasets/BUPT-Reasoning-Lab/THEMIS": {
+  "http": "200",
+  "papers": [
+   "2603.25089"
+  ]
+ },
+ "https://huggingface.co/datasets/OpenOneRec/OpenOneRec-General-SFT": {
+  "http": "200",
+  "papers": [
+   "2608.03063"
+  ]
+ },
+ "https://huggingface.co/datasets/OpenOneRec/OpenOneRec-RecIF": {
+  "http": "200",
+  "papers": [
+   "2608.03063"
+  ]
+ },
+ "https://huggingface.co/datasets/Yaesir06/CSSBench": {
+  "http": "200",
+  "papers": [
+   "2601.00588"
+  ]
+ },
+ "https://huggingface.co/datasets/bsajja7/travel-fraud-graphs": {
+  "http": "200",
+  "papers": [
+   "2604.21093"
+  ]
+ },
+ "https://huggingface.co/datasets/clio-ai/kwbench": {
+  "http": "200",
+  "papers": [
+   "2604.15760"
+  ]
+ },
+ "https://huggingface.co/datasets/emunah/authentication": {
+  "http": "200",
+  "papers": [
+   "2601.19684"
+  ]
+ },
+ "https://huggingface.co/emunah/datasets": {
+  "http": "200",
+  "papers": [
+   "2601.19684"
+  ]
+ },
+ "https://huggingface.co/llava-hf/llava-interleave-qwen-7b-dpo-hf": {
+  "http": "200",
+  "papers": [
+   "2603.25089"
+  ]
+ },
+ "https://huggingface.co/llava-hf/llava-v1.6-34b-hf": {
+  "http": "200",
+  "papers": [
+   "2603.25089"
+  ]
+ },
+ "https://huggingface.co/nitishshukla/demorphing_model_weights": {
+  "http": "200",
+  "papers": [
+   "2605.25442"
+  ]
+ },
+ "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2": {
+  "http": "200",
+  "papers": [
+   "2606.28002"
+  ]
+ },
+ "https://huggingface.co/tencent/Hunyuan-7B-Instruct": {
+  "http": "200",
+  "papers": [
+   "2601.00588"
+  ]
+ },
+ "https://kaggle.com/c/ieee-fraud-detection": {
+  "http": "200",
+  "papers": [
+   "2604.13125",
+   "2605.10536",
+   "2605.18913",
+   "2605.26135",
+   "2606.08146"
+  ]
+ },
+ "https://kaggle.com/c/ieee-frauddetection": {
+  "http": "404",
+  "papers": [
+   "2605.04076"
+  ]
+ },
+ "https://kaggle.com/c/ieeefraud-detection": {
+  "http": "404",
+  "papers": [
+   "2604.14231",
+   "2605.18913"
+  ]
+ },
+ "https://kaggle.com/c/porto-seguro-safe-driver-prediction": {
+  "http": "200",
+  "papers": [
+   "2603.14592"
+  ]
+ },
+ "https://kaggle.com/code/janiobachmann/credit-fraud-dealing-withimbalanced-datasets": {
+  "http": "404",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/competitions/ieee-fraud-detection": {
+  "http": "200",
+  "papers": [
+   "2607.00477",
+   "2607.09816",
+   "2607.14686"
+  ]
+ },
+ "https://kaggle.com/competitions/santander-customer-transaction-prediction": {
+  "http": "200",
+  "papers": [
+   "2607.09816"
+  ]
+ },
+ "https://kaggle.com/datasets/aryan208/financial-transactions-dataset-for-fraud-detection": {
+  "http": "200",
+  "papers": [
+   "2608.15768"
+  ]
+ },
+ "https://kaggle.com/datasets/berkanoztas/synthetic-transaction-monitoring-dataset-aml": {
+  "http": "200",
+  "papers": [
+   "2605.11232",
+   "2608.15447"
+  ]
+ },
+ "https://kaggle.com/datasets/blastchar/telco-customer-churn": {
+  "http": "200",
+  "papers": [
+   "2606.14533"
+  ]
+ },
+ "https://kaggle.com/datasets/computingvictor/transactions-fraud-datasets": {
+  "http": "200",
+  "papers": [
+   "2608.15177"
+  ]
+ },
+ "https://kaggle.com/datasets/dhanushnarayananr/credit-card-fraud": {
+  "http": "200",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/datasets/dhanushnarayananr/credit-cardfraud/discussion/335338": {
+  "http": "404",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/datasets/ealaxi/banksim1": {
+  "http": "200",
+  "papers": [
+   "2601.05711"
+  ]
+ },
+ "https://kaggle.com/datasets/ealaxi/paysim1": {
+  "http": "200",
+  "papers": [
+   "2601.21789",
+   "2603.14592",
+   "2606.08146",
+   "2607.21449"
+  ]
+ },
+ "https://kaggle.com/datasets/ealtman2019/credit-card-transactions": {
+  "http": "200",
+  "papers": [
+   "2604.15461"
+  ]
+ },
+ "https://kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml": {
+  "http": "200",
+  "papers": [
+   "2604.21789"
+  ]
+ },
+ "https://kaggle.com/datasets/ellipticco": {
+  "http": "404",
+  "papers": [
+   "2606.08146"
+  ]
+ },
+ "https://kaggle.com/datasets/faizaniftikharjanjua/metaverse-financial-transactions-dataset": {
+  "http": "200",
+  "papers": [
+   "2607.09528"
+  ]
+ },
+ "https://kaggle.com/datasets/kartik2112/fraud-detection": {
+  "http": "200",
+  "papers": [
+   "2605.26135",
+   "2607.14686",
+   "2608.15177"
+  ]
+ },
+ "https://kaggle.com/datasets/mlg-ulb/creditcardfraud": {
+  "http": "200",
+  "papers": [
+   "2603.06473",
+   "2604.22096",
+   "2604.23437",
+   "2605.21164",
+   "2606.08146",
+   "2606.14533"
+  ]
+ },
+ "https://kaggle.com/datasets/mlg-ulb/creditcardfraud/code": {
+  "http": "200",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/datasets/mlgulb/creditcardfraud": {
+  "http": "404",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/datasets/pranabr0y/celebdf-v2image-dataset": {
+  "http": "200",
+  "papers": [
+   "2607.17441"
+  ]
+ },
+ "https://kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset": {
+  "http": "200",
+  "papers": [
+   "2601.12839"
+  ]
+ },
+ "https://kaggle.com/datasets/shivamb/vehicle-claim-fraud-detection": {
+  "http": "200",
+  "papers": [
+   "2606.14533"
+  ]
+ },
+ "https://kaggle.com/datasets/tatheerabbas/synthetic-industrial-metal-surface-defects": {
+  "http": "200",
+  "papers": [
+   "2606.14533"
+  ]
+ },
+ "https://kaggle.com/datasets/thecoderenroute/instagram-posts-dataset": {
+  "http": "404",
+  "papers": [
+   "2604.02034"
+  ]
+ },
+ "https://kaggle.com/datasets/vagifa/ethereum-frauddetection-dataset": {
+  "http": "200",
+  "papers": [
+   "2601.17935"
+  ]
+ },
+ "https://kaggle.com/datasets/vbinh002/fraud-ecommerce": {
+  "http": "200",
+  "papers": [
+   "2604.13125"
+  ]
+ },
+ "https://kaggle.com/datasets/wordsforthewise/lending-club": {
+  "http": "200",
+  "papers": [
+   "2606.14533"
+  ]
+ },
+ "https://kaggle.com/datasets/xblock/ethereum-phishing-transaction-network": {
+  "http": "200",
+  "papers": [
+   "2603.23584",
+   "2604.02899"
+  ]
+ },
+ "https://kaggle.com/datasets/yashpaloswal/fraud-detection-credit-card": {
+  "http": "200",
+  "papers": [
+   "2608.07471"
+  ]
+ },
+ "https://kaggle.com/mlg-ulb/creditcardfraud": {
+  "http": "200",
+  "papers": [
+   "2604.14231",
+   "2605.04076",
+   "2607.09816",
+   "2607.14335"
+  ]
+ },
+ "https://osf.io/9s3j2/overview": {
+  "http": "200",
+  "papers": [
+   "2608.17355"
+  ]
+ },
+ "https://osf.io/nx7aj/overview": {
+  "http": "200",
+  "papers": [
+   "2608.17355"
+  ]
+ },
+ "https://osf.io/p8rjb/overview": {
+  "http": "200",
+  "papers": [
+   "2603.08853"
+  ]
+ },
+ "https://osf.io/wznvj/overview": {
+  "http": "200",
+  "papers": [
+   "2604.20652"
+  ]
+ },
+ "https://zenodo.org/records/18804069": {
+  "http": "200",
+  "papers": [
+   "2603.01863"
+  ]
+ },
+ "https://anonymous.4open.science/r/SAFE-QAQ": {
+  "http": "401",
+  "papers": [
+   "2601.01392"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://anonymous.4open.science/r/ScriptMind-8D48": {
+  "http": "401",
+  "papers": [
+   "2601.13581"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://anonymous.4open.science/r/CONAN-IMPL-34CE": {
+  "http": "401",
+  "papers": [
+   "2602.15773"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://anonymous.4open.science/r/PhishEye-3CEE": {
+  "http": "401",
+  "papers": [
+   "2605.01207"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://anonymous.4open.science/w/FraudMessageWalker-Bench": {
+  "http": "401",
+  "papers": [
+   "2606.16659"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://anonymous.4open.science/r/FinFraudBench-B002": {
+  "http": "401",
+  "papers": [
+   "2608.15177"
+  ],
+  "note": "anonymous.4open.science: {'error':'not_connected'}"
+ },
+ "https://github.com/boabangf/Efficient-Focal-Loss-Function-for-Insurance-Fraud-Prediction": {
+  "http": "200",
+  "papers": [
+   "2508.02283"
+  ]
+ },
+ "https://anonymous.4open.science/r/KGBERT4ETH-0BB5": {
+  "http": "401",
+  "papers": [
+   "2509.03860"
+  ],
+  "note": "anonymous.4open.science not_connected"
+ },
+ "https://github.com/lmae4eth/LMAE4Eth": {
+  "http": "200",
+  "papers": [
+   "2509.03939"
+  ]
+ },
+ "https://github.com/knamdar/IMI_BigData_AI_Hub_Competition_2023_2024": {
+  "http": "200",
+  "papers": [
+   "2509.09127"
+  ]
+ },
+ "https://github.com/MarazMia/Theme-Threat-Research-101": {
+  "http": "200",
+  "papers": [
+   "2509.25410"
+  ]
+ },
+ "https://github.com/VerbekeLab/GBDT_Graphs": {
+  "http": "200",
+  "papers": [
+   "2510.05676"
+  ]
+ },
+ "https://github.com/Anastasiou-Andreas/TenSeg": {
+  "http": "200",
+  "papers": [
+   "2510.06211"
+  ]
+ },
+ "https://github.com/WeChatPay-Pretraining/PANTHER": {
+  "http": "200",
+  "papers": [
+   "2510.10102"
+  ]
+ },
+ "https://github.com/Connector-Tool/RiskTagger": {
+  "http": "200",
+  "papers": [
+   "2510.17848"
+  ]
+ },
+ "https://github.com/0xllssFF/PromoGuardian": {
+  "http": "200",
+  "papers": [
+   "2510.12652"
+  ]
+ },
+ "https://github.com/sbaresearch/benchmarking-SLMs": {
+  "http": "200",
+  "papers": [
+   "2511.15434"
+  ]
+ },
+ "https://anonymous.4open.science/r/scam-analyzer-B754": {
+  "http": "401",
+  "papers": [
+   "2512.06555"
+  ],
+  "note": "anonymous.4open.science not_connected"
+ }
+}

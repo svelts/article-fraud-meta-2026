@@ -1,0 +1,195 @@
+% LinkedIn carousel: 10 square slides, 6in x 6in.
+% Executive deck, not a mini-paper: one idea per slide, big type, short captions.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=6in,paperheight=6in,margin=0.42in,bottom=0.55in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+
+\definecolor{surface}{HTML}{FCFCFB}
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{muted}{HTML}{898781}
+\definecolor{accent}{HTML}{2A78D6}
+\definecolor{accent2}{HTML}{EB6834}
+\definecolor{hairline}{HTML}{E1E0D9}
+\definecolor{tint}{HTML}{F1F0EA}
+
+\pagecolor{surface}
+\color{ink}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}Fraud ML on arXiv, Aug 2025 -- Aug 2026}
+\fancyfoot[R]{\footnotesize\color{muted}\thepage\,/\,10}
+
+\newcommand{\kicker}[1]{{\footnotesize\color{accent}\textbf{\MakeUppercase{#1}}}\par\vspace{7pt}}
+\newcommand{\slidetitle}[1]{{\fontsize{25}{28}\selectfont\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{{\large\color{ink2}\raggedright\begin{spacing}{1.22}#1\end{spacing}}}
+\newcommand{\bignum}[1]{{\fontsize{40}{42}\selectfont\bfseries\color{accent}#1}}
+\newcommand{\midnum}[1]{{\fontsize{27}{29}\selectfont\bfseries\color{accent}#1}}
+\newcommand{\lab}[1]{{\footnotesize\color{ink2}\raggedright\begin{spacing}{1.1}#1\end{spacing}}}
+\newcommand{\rulebreak}{\vspace{9pt}{\color{hairline}\hrule height 0.7pt}\vspace{11pt}}
+
+% one row of the due-diligence checklist: number, question, what the corpus does
+\newcommand{\checkrow}[3]{%
+  \noindent\begin{minipage}[t]{0.20\linewidth}\vspace{0pt}\midnum{#1}\end{minipage}%
+  \begin{minipage}[t]{0.78\linewidth}\vspace{2pt}%
+  {\large\bfseries\color{ink}#2}\par\vspace{1pt}{\small\color{ink2}#3}%
+  \end{minipage}\par\vspace{11pt}}
+
+% one card of the deployed-papers slide
+\newcommand{\card}[2]{%
+  \begin{minipage}[t]{0.47\linewidth}\vspace{0pt}%
+  \colorbox{tint}{\begin{minipage}[t][3.7\baselineskip][t]{\dimexpr\linewidth-2\fboxsep}%
+  \vspace{5pt}\midnum{#1}\par\vspace{2pt}\lab{#2}\end{minipage}}%
+  \end{minipage}}
+
+\begin{document}
+
+% ---------- 1 · hook ----------
+\vspace*{0.42in}
+\kicker{a year of fraud-ML research, measured}
+{\fontsize{29}{33}\selectfont\bfseries The clearest gap in fraud ML\\[3pt] is not model capability.\\[3pt] It is {\color{accent}evaluation discipline}.\par}
+\vfill
+{\color{hairline}\hrule height 0.7pt}
+\vspace{11pt}
+\sub{385 arXiv papers. 202 full-text coded.\\509 comparisons checked. 55 artifacts audited.}
+\vspace{9pt}
+{\small\color{muted}Sergey Velts \,\textperiodcentered\, AI/ML researcher \,\textperiodcentered\, former fintech CTO}
+\vspace{4pt}
+\newpage
+
+% ---------- 2 · the checklist ----------
+\kicker{The due-diligence checklist}
+\slidetitle{Before funding a new fraud\\AI model, ask four questions.}
+\rulebreak
+\checkrow{65\%}{Did it beat a tuned conventional baseline?}{give no usable comparison against a tuned conventional baseline}
+\checkrow{24\%}{Was it tested on data from the future?}{test on later data than they train on}
+\checkrow{37\%}{Was the fraud rate the real one?}{keep a realistic fraud rate at test time}
+\checkrow{26\%}{Is the result denominated in money or capacity?}{report any cost- or budget-denominated number}
+\vfill
+\sub{\textbf{44\%} of evaluations do none of the last three.}
+\vspace{4pt}
+\newpage
+
+% ---------- 3 · mentioned vs used ----------
+\kicker{Research attention $\neq$ practice}
+\slidetitle{Mentioned by 61\%.\\Proposed by {\color{accent}17\%}.}
+\begin{center}
+\includegraphics[width=0.98\linewidth]{figures/slide_mentions.pdf}
+\end{center}
+\vspace{-2pt}
+\sub{Keyword counts can badly overstate actual use. This study coded what papers actually run.}
+\vfill
+\newpage
+
+% ---------- 4 · the boring baseline ----------
+\kicker{The comparison that decides it}
+\slidetitle{Novel models often win.\\65\% give no usable\\boring-baseline comparison.}
+\vspace{8pt}
+\begin{center}
+\includegraphics[width=0.99\linewidth]{figures/slide_baseline.pdf}
+\end{center}
+\vspace{2pt}
+\sub{Of 170 papers that propose and evaluate a model, 110 provide no extractable comparison against a conventional baseline. Where one exists, the new model wins \textbf{77\%} of the time.}
+\vfill
+\newpage
+
+% ---------- 5 · evaluation realism ----------
+\kicker{Evaluation practice}
+{\fontsize{22}{25}\selectfont\bfseries\color{ink} Fraud drifts, is rare, and costs money.\\Most evaluations miss at least one.\par}\vspace{4pt}
+\rulebreak
+\vspace{10pt}
+\noindent\begin{minipage}[t]{0.31\linewidth}\bignum{24\%}\par\vspace{4pt}\lab{test on data from the future}\end{minipage}\hfill
+\begin{minipage}[t]{0.31\linewidth}\bignum{37\%}\par\vspace{4pt}\lab{keep a realistic fraud rate}\end{minipage}\hfill
+\begin{minipage}[t]{0.31\linewidth}\bignum{26\%}\par\vspace{4pt}\lab{report a cost metric}\end{minipage}
+\vfill
+{\color{hairline}\hrule height 0.7pt}
+\vspace{11pt}
+\sub{\textbf{44\%} do none of the three. Only \textbf{8\%} do all three --- and the three habits travel together, so the exemplars can be copied whole.}
+\vspace{4pt}
+\newpage
+
+% ---------- 6 · structure picks the model ----------
+\kicker{Choosing an architecture}
+\slidetitle{Let the structure of the fraud\\pick the model.}
+\begin{center}
+\includegraphics[width=0.94\linewidth]{figures/slide_domain.pdf}
+\end{center}
+\vspace{2pt}
+{\fontsize{15}{20}\selectfont\color{ink}%
+Graphs $\rightarrow$ networks \& rings\\
+LLMs $\rightarrow$ language \& investigation\\
+Trees $\rightarrow$ tabular payment decisions\par}
+\vfill
+\newpage
+
+% ---------- 7 · attention is not evidence ----------
+\kicker{The operational frontier}
+\slidetitle{Attention is not\\deployment evidence.}
+\begin{center}
+\includegraphics[width=0.88\linewidth]{figures/slide_attention.pdf}
+\end{center}
+\vspace{-2pt}
+\sub{Architecture popularity tells you surprisingly little about what has survived production.}
+\vspace{4pt}
+{\small\color{muted}37 papers propose LLM systems; 14\% carry production or pilot evidence, and only 8\% test on later data.}
+\vfill
+\newpage
+
+% ---------- 8 · what deployed papers report ----------
+\kicker{What ``deployed'' actually means}
+\slidetitle{The operational frontier reports\\what the literature leaves out.}
+\rulebreak
+\noindent\card{21/21}{name the incumbent system they were measured against}\hfill
+\card{17/21}{report an operational result --- alerts, analyst time, blocked GMV}\par
+\vspace{10pt}
+\noindent\card{16/21}{state a latency or throughput constraint}\hfill
+\card{14/21}{took their numbers from live traffic, not a replay}\par
+\vfill
+\sub{Across the whole corpus, \textbf{26\%} report any cost-denominated number.}
+\vspace{6pt}
+{\small\color{muted}WeChat Pay \,\textperiodcentered\, Amazon \,\textperiodcentered\, Grab \,\textperiodcentered\, OCBC \,\textperiodcentered\, eBay \,\textperiodcentered\, ByteDance \,\textperiodcentered\, Meituan \,\textperiodcentered\, JD.com}
+\vspace{4pt}
+\newpage
+
+% ---------- 9 · artifacts ----------
+\kicker{``Code available'', audited}
+\slidetitle{A GitHub link is not\\reproducibility.}
+\begin{center}
+\includegraphics[width=0.96\linewidth]{figures/slide_ladder.pdf}
+\end{center}
+\vspace{-1pt}
+\sub{Only \textbf{11 of 202} papers ship enough to attempt reproduction. \textbf{29\%} of advertised artifacts lead nowhere.}
+\vfill
+\newpage
+
+% ---------- 10 · CTA ----------
+\vspace*{0.3in}
+\kicker{What to do with this}
+\slidetitle{Ask your team these four\\questions this quarter.}
+\rulebreak
+\sub{%
+1.\; Did it beat a tuned conventional baseline?\\[7pt]
+2.\; Was it tested on data from the future?\\[7pt]
+3.\; Was the fraud rate the one we actually see?\\[7pt]
+4.\; Is the result denominated in money or review capacity?}
+\vfill
+{\color{hairline}\hrule height 0.7pt}
+\vspace{11pt}
+\sub{If you run or review a fraud ML stack and want to pressure-test it against this checklist, DM me.\\[7pt]
+Which of the four does your stack fail most often? Comments open.}
+\vspace{9pt}
+{\small\color{muted}Full study, all coding data and scripts --- Zenodo link in the post.\\
+Sergey Velts \,\textperiodcentered\, AI/ML researcher \,\textperiodcentered\, former fintech CTO}
+\vspace{6pt}
+
+\end{document}

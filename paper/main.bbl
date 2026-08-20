@@ -1,0 +1,1419 @@
+\begin{thebibliography}{215}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abbou et~al.(2025)Abbou, Bouhadda, Bouanane, Kettani, Abdi, and
+  Abid]{a250925245}
+Fouad~Mohammed Abbou, Mohamed Bouhadda, Lamiae Bouanane, Mouna Kettani, Farid
+  Abdi, and Abdelouahab Abid.
+\newblock {Comprehensive Analysis of VQC for Financial Fraud Detection: A
+  Comparative Study of Quantum Encoding Techniques and Architectural
+  Optimizations}.
+\newblock \emph{arXiv preprint arXiv:2509.25245}, 2025.
+
+\bibitem[Adeyemi and Ojogbede(2026)]{a260701257}
+Timothy~Oluwapelumi Adeyemi and Abigail~Omotola Ojogbede.
+\newblock {Artificial Intelligence-Enabled Accounting Information Systems and
+  Fraud Detection in Nigeria's Financial Services Sector: The Moderating Role
+  of Natural Language Processing}.
+\newblock \emph{arXiv preprint arXiv:2607.01257}, 2026.
+
+\bibitem[Adnan et~al.(2026)Adnan, Manjunath, and Khare]{a260711707}
+Ahmed Omar~Salim Adnan, Yogananda Manjunath, and Shivanjali Khare.
+\newblock {An Explainable Agentic System for Detection of Conversational Scams
+  with Summary-Based Memory}.
+\newblock \emph{arXiv preprint arXiv:2607.11707}, 2026.
+
+\bibitem[Akram et~al.(2026{\natexlab{a}})Akram, Htait, Sadka, Meisingseth, and
+  Jaitly]{a260628002}
+Muhammad~Shakeel Akram, Amal Htait, Abdul~Hamid Sadka, Emma Meisingseth, and
+  Karishma Jaitly.
+\newblock {Dialogue to Detection: A Multimodal Hybrid NLP Pipeline for
+  Insurance Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.28002}, 2026{\natexlab{a}}.
+
+\bibitem[Akram et~al.(2026{\natexlab{b}})Akram, Htait, Sadka, Meisingseth, and
+  Jaitly]{a260628048}
+Muhammad~Shakeel Akram, Amal Htait, Abdul~Hamid Sadka, Emma Meisingseth, and
+  Karishma Jaitly.
+\newblock {DG\textasciicircum{}VoiC: Speaker Clustering for Fraud Investigation
+  under Real Call-Centre Conditions}.
+\newblock \emph{arXiv preprint arXiv:2606.28048}, 2026{\natexlab{b}}.
+
+\bibitem[Akter et~al.(2026)Akter, Amin, Hossain, Gunupudi, and
+  Quader]{a260600672}
+Farzana Akter, Lisan~Al Amin, Rakib Hossain, Chaitanya Gunupudi, and Faisal
+  Quader.
+\newblock {Medication-Aware Financial Exploitation Detection for Alzheimer's
+  Patients Using Edge-Aware Interaction Risk Modeling}.
+\newblock \emph{arXiv preprint arXiv:2606.00672}, 2026.
+
+\bibitem[Alami et~al.(2025)Alami, Innan, Innan, Shafique, and
+  Bennai]{a251212689}
+Mansour~El Alami, Adam Innan, Nouhaila Innan, Muhammad Shafique, and Mohamed
+  Bennai.
+\newblock {FiD-QAE: A Fidelity-Driven Quantum Autoencoder for Credit Card Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2512.12689}, 2025.
+
+\bibitem[Ali(2026)]{a260719350}
+Mariam Zakaria~Moussa Ali.
+\newblock {Hybrid LSTM-Graph Neural Framework for Robust Financial Fraud
+  Detection and Adversarial Resilience}.
+\newblock \emph{arXiv preprint arXiv:2607.19350}, 2026.
+
+\bibitem[Aminian et~al.(2025)Aminian, Elliott, Li, Wong, Dehon, Szpruch, Maple,
+  Read, Brown, Reinert, and Mamouei]{a250923712}
+Gholamali Aminian, Andrew Elliott, Tiger Li, Timothy Cheuk~Hin Wong,
+  Victor~Claude Dehon, Lukasz Szpruch, Carsten Maple, Christopher Read, Martin
+  Brown, Gesine Reinert, and Mo~Mamouei.
+\newblock {FraudTransformer: Time-Aware GPT for Transaction Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.23712}, 2025.
+
+\bibitem[Anastasiou and Cribben(2025)]{a251006211}
+Andreas Anastasiou and Ivor Cribben.
+\newblock {Tensor time series change-point detection in cryptocurrency network
+  data}.
+\newblock \emph{arXiv preprint arXiv:2510.06211}, 2025.
+
+\bibitem[Atreya et~al.(2026)Atreya, Wanger, Batra, Hankache, Iglesias,
+  Sinclair, Pelosio, McMillan, Cowan, and Khraishi]{a260516268}
+Alankar Atreya, Stefan~Sylvius Wanger, Devesh Batra, Robert Hankache, Cristovao
+  Iglesias, Patrick Sinclair, Giulio Pelosio, Michael McMillan, Greig~A. Cowan,
+  and Raad Khraishi.
+\newblock {Helping Customers in Distress: An LLM-powered Agent that Converses,
+  Probes, and Routes}.
+\newblock \emph{arXiv preprint arXiv:2605.16268}, 2026.
+
+\bibitem[Bahi(2026)]{a260627202}
+Abderaouf Bahi.
+\newblock {Graph Neural Networks Applications Across Domains: All Insights You
+  Need}.
+\newblock \emph{arXiv preprint arXiv:2606.27202}, 2026.
+
+\bibitem[Bai et~al.(2025)Bai, Wu, Zhang, Wu, Zheng, Yuan, Wu, and
+  Li]{a251000156}
+Songran Bai, Bingzhe Wu, Yiwei Zhang, Chengke Wu, Xiaolong Zheng, Yaze Yuan,
+  Ke~Wu, and Jianqiang Li.
+\newblock {AuditAgent: Expert-Guided Multi-Agent Reasoning for Cross-Document
+  Fraudulent Evidence Discovery}.
+\newblock \emph{arXiv preprint arXiv:2510.00156}, 2025.
+
+\bibitem[Bansimba and Babindamana(2026)]{a260502502}
+Gilda~Rech Bansimba and Regis~Freguin Babindamana.
+\newblock {GuardSec: A Multi-Modal Web Platform for Real-Time Digital Fraud
+  Detection, Entity Verification, and Connection Security Analysis in the
+  African Context}.
+\newblock \emph{arXiv preprint arXiv:2605.02502}, 2026.
+
+\bibitem[Batsyas and Yaduwanshi(2026)]{a260407952}
+Ranya Batsyas and Ritesh Yaduwanshi.
+\newblock {Fraud Detection System for Banking Transactions}.
+\newblock \emph{arXiv preprint arXiv:2604.07952}, 2026.
+
+\bibitem[Biao(2025)]{a251223124}
+Paulo~Fernandes Biao.
+\newblock {SecureBank: A Financially-Aware Zero Trust Architecture for
+  High-Assurance Banking Systems}.
+\newblock \emph{arXiv preprint arXiv:2512.23124}, 2025.
+
+\bibitem[Boabang and Gyamerah(2025)]{a250802283}
+Francis Boabang and Samuel~Asante Gyamerah.
+\newblock {An Enhanced Focal Loss Function to Mitigate Class Imbalance in Auto
+  Insurance Fraud Detection with Explainable AI}.
+\newblock \emph{arXiv preprint arXiv:2508.02283}, 2025.
+
+\bibitem[Bonato and Szava(2025)]{a250910715}
+Anthony Bonato and Adam Szava.
+\newblock {Network Embedding Analysis for Anti-Money Laundering Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.10715}, 2025.
+
+\bibitem[BS et~al.(2026)BS, Kumar, Hoque, Muraqab, Moonesar, Braendle, and
+  Rao]{a260718616}
+Prashanth BS, Manoj Kumar, Ariful Hoque, Nasser~Al Muraqab, Immanuel~Azaad
+  Moonesar, Udo~Christian Braendle, and Ananth Rao.
+\newblock {Prediction of bank transaction fraud using TabNet an adaptive deep
+  learning architecture}.
+\newblock \emph{arXiv preprint arXiv:2607.18616}, 2026.
+
+\bibitem[Butler et~al.(2026)Butler, Fan, and Faloutsos]{a260313014}
+Matthew Butler, Yi~Fan, and Christos Faloutsos.
+\newblock {FraudFox: Adaptable Fraud Detection in the Real World}.
+\newblock \emph{arXiv preprint arXiv:2603.13014}, 2026.
+
+\bibitem[Butvinik et~al.(2026)Butvinik, Marcus, Tal, and Azoulay]{a260521490}
+Danny Butvinik, Yonit Marcus, Nitzan Tal, and Gabrielle Azoulay.
+\newblock {Temporal Contrastive Transformer for Financial Crime Detection:
+  Self-Supervised Sequence Embeddings via Predictive Contrastive Coding}.
+\newblock \emph{arXiv preprint arXiv:2605.21490}, 2026.
+
+\bibitem[Cao et~al.(2026)Cao, Cheng, and Liu]{a260326290}
+Yixin Cao, Xianfeng Cheng, and Yijie Liu.
+\newblock {PEB Separation and State Migration: Unmasking the New Frontiers of
+  DeFi AML Evasion}.
+\newblock \emph{arXiv preprint arXiv:2603.26290}, 2026.
+
+\bibitem[Chan and Chan(2026)]{a260119684}
+Emunah S-S. Chan and Aldar C-F. Chan.
+\newblock {LLM-Assisted Authentication and Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.19684}, 2026.
+
+\bibitem[Chang et~al.(2025)Chang, Sarkar, Salemi, Kim, Mitra, Purohit, Zhang,
+  Hong, Cho, and Lu]{a251101746}
+Chen-Wei Chang, Shailik Sarkar, Hossein Salemi, Hyungmin Kim, Shutonu Mitra,
+  Hemant Purohit, Fengxiu Zhang, Michin Hong, Jin-Hee Cho, and Chang-Tien Lu.
+\newblock {Scam Shield: Multi-Model Voting and Fine-Tuned LLMs Against
+  Adversarial Attacks}.
+\newblock \emph{arXiv preprint arXiv:2511.01746}, 2025.
+
+\bibitem[Chaves et~al.(2026)Chaves, Kumar, Chagas, Linerud, Sorem, Mancilla,
+  and Bell]{a260306473}
+Rodrigo Chaves, Kunal Kumar, Bruno Chagas, Rory Linerud, Brannen Sorem, Javier
+  Mancilla, and Bryn Bell.
+\newblock {A Mixture-of-Experts Framework for Practical Hybrid-Quantum Models
+  in Credit Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2603.06473}, 2026.
+
+\bibitem[Chen et~al.(2026{\natexlab{a}})Chen, Jiang, Zhao, Li, Chen, Luo, Li,
+  Liu, Jing, Ye, Wu, and Chai]{a260417420}
+Keyang Chen, Mingxuan Jiang, Yongsheng Zhao, Zeping Li, Zaiyuan Chen, Weiqi
+  Luo, Zhixin Li, Sen Liu, Yinan Jing, Guangnan Ye, Xihong Wu, and Hongfeng
+  Chai.
+\newblock {TransXion: A High-Fidelity Graph Benchmark for Realistic Anti-Money
+  Laundering}.
+\newblock \emph{arXiv preprint arXiv:2604.17420}, 2026{\natexlab{a}}.
+
+\bibitem[Chen et~al.(2026{\natexlab{b}})Chen, Huang, Zhang, and
+  Wang]{a260517039}
+Xiaolu Chen, Chenghao Huang, Yanru Zhang, and Hao Wang.
+\newblock {Privacy-Preserving Generation Fraud Detection for Distributed
+  Photovoltaic Systems: A Solar Irradiance-Fused Federated Learning Framework}.
+\newblock \emph{arXiv preprint arXiv:2605.17039}, 2026{\natexlab{b}}.
+
+\bibitem[Chen et~al.(2026{\natexlab{c}})Chen, Gong, Cheng, and Jin]{a260815768}
+Xudong Chen, Shengbo Gong, Lu~Cheng, and Wei Jin.
+\newblock {Temporal Graph Prototype-conditioned Conformal Prediction for Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2608.15768}, 2026{\natexlab{c}}.
+
+\bibitem[Chen et~al.(2026{\natexlab{d}})Chen, Li, Liang, Wang, and
+  Liu]{a260608146}
+Yichen Chen, Siying Li, Yuhang Liang, Lijun Wang, and Renyang Liu.
+\newblock {SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.08146}, 2026{\natexlab{d}}.
+
+\bibitem[Chen et~al.(2026{\natexlab{e}})Chen, Zhan, Sheng, Han, Chen, Zhang,
+  Tan, and Xia]{a260815177}
+Yixuan Chen, Hongyu Zhan, Jie Sheng, Weiyu Han, Shuai Chen, Tianyi Zhang, Xiao
+  Tan, and Jun Xia.
+\newblock {FinFraudBench: A Heterogeneous Graph Benchmark for Financial Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2608.15177}, 2026{\natexlab{e}}.
+
+\bibitem[Chung et~al.(2025)Chung, Sharma, Siponen, Vadodaria, and
+  Smith]{a250918499}
+Rachel Chung, Pratyush~Nidhi Sharma, Mikko Siponen, Rohit Vadodaria, and Luke
+  Smith.
+\newblock {Hybrid Data can Enhance the Utility of Synthetic Data for Training
+  Anti-Money Laundering Models}.
+\newblock \emph{arXiv preprint arXiv:2509.18499}, 2025.
+
+\bibitem[Commey et~al.(2026)Commey, Nkoom, Alsenani, Hounsinou, and
+  Crosby]{a260117935}
+Daniel Commey, Matilda Nkoom, Yousef Alsenani, Sena~G. Hounsinou, and Garth~V.
+  Crosby.
+\newblock {FedGraph-VASP: Privacy-Preserving Federated Graph Learning with
+  Post-Quantum Security for Cross-Institutional Anti-Money Laundering}.
+\newblock \emph{arXiv preprint arXiv:2601.17935}, 2026.
+
+\bibitem[Cordeiro et~al.(2025)Cordeiro, Lee, and Faloutsos]{a250915493}
+Robson L.~F. Cordeiro, Meng-Chieh Lee, and Christos Faloutsos.
+\newblock {FRAUDGUESS: Spotting and Explaining New Types of Fraud in
+  Million-Scale Financial Data}.
+\newblock \emph{arXiv preprint arXiv:2509.15493}, 2025.
+
+\bibitem[Cui et~al.(2026)Cui, Zhang, Zhu, and Zhang]{a260111073}
+Rongkun Cui, Nana Zhang, Kun Zhu, and Qi~Zhang.
+\newblock {Bridging Cognitive Neuroscience and Graph Intelligence:
+  Hippocampus-Inspired Multi-View Hypergraph Learning for Web Finance Fraud}.
+\newblock \emph{arXiv preprint arXiv:2601.11073}, 2026.
+
+\bibitem[Dal~Pozzolo et~al.(2015)Dal~Pozzolo, Caelen, Johnson, and
+  Bontempi]{dalpozzolo2015calibrating}
+Andrea Dal~Pozzolo, Olivier Caelen, Reid~A. Johnson, and Gianluca Bontempi.
+\newblock {Calibrating Probability with Undersampling for Unbalanced
+  Classification}.
+\newblock In \emph{IEEE Symposium Series on Computational Intelligence}, 2015.
+
+\bibitem[D'Amico et~al.(2025)D'Amico, Rosso, Dixit, de~Padua, Palmer, Mugel,
+  Orús, Eble, and Abedi]{a250809237}
+Luigi D'Amico, Daniel~De Rosso, Ninad Dixit, Raul~Salles de~Padua, Samuel
+  Palmer, Samuel Mugel, Román Orús, Holger Eble, and Ali Abedi.
+\newblock {Blockchain Network Analysis using Quantum Inspired Graph Neural
+  Networks \& Ensemble Models}.
+\newblock \emph{arXiv preprint arXiv:2508.09237}, 2025.
+
+\bibitem[Dao(2025)]{a250912262}
+Ngoc~Hieu Dao.
+\newblock {Explainable Fraud Detection with GNNExplainer and Shapley Values}.
+\newblock \emph{arXiv preprint arXiv:2509.12262}, 2025.
+
+\bibitem[de~Albuquerque~Neto et~al.(2025)de~Albuquerque~Neto, do~Amaral, and
+  Temporão]{a251217660}
+João Marcos~Cavalcanti de~Albuquerque~Neto, Gustavo~Castro do~Amaral, and
+  Guilherme~Penello Temporão.
+\newblock {Fraud detection in credit card transactions using Quantum-Assisted
+  Restricted Boltzmann Machines}.
+\newblock \emph{arXiv preprint arXiv:2512.17660}, 2025.
+
+\bibitem[de~Vries et~al.(2026)de~Vries, Radha, and de~Jong]{a260621356}
+Kees~Jan de~Vries, Mustafa Radha, and Mathijs de~Jong.
+\newblock {SOHET: Sequence Of Heterogeneous Events Transformer with
+  Self-Supervised Pre-Training}.
+\newblock \emph{arXiv preprint arXiv:2606.21356}, 2026.
+
+\bibitem[Dhama(2026{\natexlab{a}})]{a260527557}
+Gaurav Dhama.
+\newblock {The Fundamental Limits of Fraud Detection in Card Payment Networks}.
+\newblock \emph{arXiv preprint arXiv:2605.27557}, 2026{\natexlab{a}}.
+
+\bibitem[Dhama(2026{\natexlab{b}})]{a260529272}
+Gaurav Dhama.
+\newblock {Causal Label Recovery in Payment Networks}.
+\newblock \emph{arXiv preprint arXiv:2605.29272}, 2026{\natexlab{b}}.
+
+\bibitem[Dhama(2026{\natexlab{c}})]{a260531257}
+Gaurav Dhama.
+\newblock {Fraud Type Decomposition and the Observation-Mechanism
+  Taxonomy:Class-Specific Detection Limits in Payment Networks}.
+\newblock \emph{arXiv preprint arXiv:2605.31257}, 2026{\natexlab{c}}.
+
+\bibitem[do~Val~Lopes and da~Silva(2026)]{a260709641}
+Cláudio~Lúcio do~Val~Lopes and Lucca~Machado da~Silva.
+\newblock {Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning
+  Framework for Financial Anomaly Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.09641}, 2026.
+
+\bibitem[Doost and Manthouri(2025)]{a251203696}
+Mohammad Doost and Mohammad Manthouri.
+\newblock {Quantum Topological Graph Neural Networks for Detecting Complex
+  Fraud Patterns}.
+\newblock \emph{arXiv preprint arXiv:2512.03696}, 2025.
+
+\bibitem[Dora et~al.(2026)Dora, Tetarave, Sahay, Singh, and Li]{a260517891}
+Nikhil~Kumar Dora, Sumit~Kumar Tetarave, Rishikesh Sahay, Madhusudan Singh, and
+  Xiaoqing Li.
+\newblock {Explainable Machine Learning for Phishing Detection on Heterogeneous
+  Datasets with MCP-Enabled Deployment}.
+\newblock \emph{arXiv preprint arXiv:2605.17891}, 2026.
+
+\bibitem[Douros et~al.(2026)Douros, Dalampekis, Innan, Theodonis, and
+  Shafique]{a260721449}
+Epameinondas Douros, Konstantinos Dalampekis, Nouhaila Innan, Ioannis
+  Theodonis, and Muhammad Shafique.
+\newblock {QuantumChain: Blockchain-Backed Quantum Federated Learning for
+  Financial Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.21449}, 2026.
+
+\bibitem[Duy et~al.(2026)Duy, Chien, Dev, and Nijsse]{a260223599}
+Dang~Sy Duy, Nguyen~Duy Chien, Kapil Dev, and Jeff Nijsse.
+\newblock {Normalisation and Initialisation Strategies for Graph Neural
+  Networks in Blockchain Anomaly Detection}.
+\newblock \emph{arXiv preprint arXiv:2602.23599}, 2026.
+
+\bibitem[Dzuyo et~al.(2026)Dzuyo, Guibon, Cerisara, and
+  Belmar-Letelier]{a260719259}
+Guy Stephane~Waffo Dzuyo, Gaël Guibon, Christophe Cerisara, and Luis
+  Belmar-Letelier.
+\newblock {Benchmarking Generalization in Financial Statement Fraud Detection:
+  robust evaluation and novel tasks}.
+\newblock \emph{arXiv preprint arXiv:2607.19259}, 2026.
+
+\bibitem[Emaan(2025)]{a250919032}
+Kashaf~Ul Emaan.
+\newblock {Improving Credit Card Fraud Detection through Transformer-Enhanced
+  GAN Oversampling}.
+\newblock \emph{arXiv preprint arXiv:2509.19032}, 2025.
+
+\bibitem[Eren et~al.(2026)Eren, Cheung, Zhang, Ngai, and Fu]{a260624523}
+Arda Eren, Micheal Cheung, Youqian Zhang, Grace Ngai, and Eugene~Yujun Fu.
+\newblock {Poster: Exploring the Limits of Audio-Based Detection of Turkish
+  Phone Call Scams}.
+\newblock \emph{arXiv preprint arXiv:2606.24523}, 2026.
+
+\bibitem[Esteves et~al.(2026)Esteves, Costa, Fallon, and Bizarro]{a260510522}
+Salomé Esteves, Rita Costa, Louise Fallon, and Pedro Bizarro.
+\newblock {The Balance between Nuance and Clarity: Decluttering Tabular
+  Sequential Graphs to Counter Money Laundering}.
+\newblock \emph{arXiv preprint arXiv:2605.10522}, 2026.
+
+\bibitem[Faisal(2025)]{a251206925}
+Aseer~Al Faisal.
+\newblock {Deep Reinforcement Learning for Phishing Detection with
+  Transformer-Based Semantic Features}.
+\newblock \emph{arXiv preprint arXiv:2512.06925}, 2025.
+
+\bibitem[Faryad(2026)]{a260815718}
+Muhammad Faryad.
+\newblock {Quantum Kernel k-Means for Credit-Card Fraud Detection:A Controlled
+  Benchmark on Real Transaction Data}.
+\newblock \emph{arXiv preprint arXiv:2608.15718}, 2026.
+
+\bibitem[Fazel et~al.(2026)Fazel, Bakhtiary, and Bigdeli]{a260206955}
+Reza~E. Fazel, Arash Bakhtiary, and Siavash~A. Bigdeli.
+\newblock {Improving Credit Card Fraud Detection with an Optimized Explainable
+  Boosting Machine}.
+\newblock \emph{arXiv preprint arXiv:2602.06955}, 2026.
+
+\bibitem[Fok et~al.(2025)Fok, Zeng, Chen, Fawkes, and Chen]{a250814699}
+Jan~Lum Fok, Qingwen Zeng, Shiping Chen, Oscar Fawkes, and Huaming Chen.
+\newblock {Foe for Fraud: Transferable Adversarial Attacks in Credit Card Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2508.14699}, 2025.
+
+\bibitem[Fu et~al.(2026)Fu, Deppeler, Liu, Liu, Pan, Wang, Wang, and
+  Yuen]{a260817355}
+Qishuang Fu, Andreas Deppeler, Joseph~K. Liu, Yixin Liu, Shirui Pan, Qin Wang,
+  Weiqing Wang, and Tsz~Hon Yuen.
+\newblock {FlowShield: cryptocurrency anti-money laundering with transaction
+  semantics parsing and fund flow tracking}.
+\newblock \emph{arXiv preprint arXiv:2608.17355}, 2026.
+
+\bibitem[Gabani(2026)]{a260713078}
+Keyur Gabani.
+\newblock {Operational Evidence Gaps for LLMs in Fraud Detection and
+  Trust-and-Safety Workflows}.
+\newblock \emph{arXiv preprint arXiv:2607.13078}, 2026.
+
+\bibitem[Gabrielsson(2026)]{a260605257}
+Rickard~Brüel Gabrielsson.
+\newblock {Scaling Laws for Behavioral Foundation Models over User Event
+  Sequences}.
+\newblock \emph{arXiv preprint arXiv:2606.05257}, 2026.
+
+\bibitem[George et~al.(2025)George, Alam, and Hasan]{a251005167}
+Md~Zahin~Hossain George, Md~Khorshed Alam, and Md~Tarek Hasan.
+\newblock {Machine learning for fraud detection in digital banking: a
+  systematic literature review REVIEW}.
+\newblock \emph{arXiv preprint arXiv:2510.05167}, 2025.
+
+\bibitem[Ghimire et~al.(2026)Ghimire, Murad, and Rahimi]{a260316080}
+Ankit Ghimire, Saydul~Akbar Murad, and Nick Rahimi.
+\newblock {A Depth-Aware Comparative Study of Euclidean and Hyperbolic Graph
+  Neural Networks on Bitcoin Transaction Systems}.
+\newblock \emph{arXiv preprint arXiv:2603.16080}, 2026.
+
+\bibitem[Goldar et~al.(2026)Goldar, Sandve, and Jullum]{a260616663}
+Dara Goldar, Geir Kjetil~Ferkingstad Sandve, and Martin Jullum.
+\newblock {Beyond Defensive Reporting: Machine Learning for Active Anti-Money
+  Laundering Control in Insurance}.
+\newblock \emph{arXiv preprint arXiv:2606.16663}, 2026.
+
+\bibitem[Goldenits et~al.(2025)Goldenits, Koenig, Raubitzek, and
+  Ekelhart]{a251115434}
+Georg Goldenits, Philip Koenig, Sebastian Raubitzek, and Andreas Ekelhart.
+\newblock {Small Language Models for Phishing Website Detection: Cost,
+  Performance, and Privacy Trade-Offs}.
+\newblock \emph{arXiv preprint arXiv:2511.15434}, 2025.
+
+\bibitem[Gopalakrishnan(2026)]{a260526135}
+Venkatakrishnan Gopalakrishnan.
+\newblock {SilIF: Silhouette-Augmented Isolation Forest for Unsupervised
+  Transaction Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.26135}, 2026.
+
+\bibitem[Guo et~al.(2026)Guo, Weng, Liu, Qiao, and Li]{a260526040}
+Jinsheng Guo, Zhenhao Weng, Yibo Liu, Yan Qiao, and Meng Li.
+\newblock {L2IR: Revealing Latent Intent in Graph Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.26040}, 2026.
+
+\bibitem[Haider et~al.(2025)Haider, Noreen, and Salman]{a250923101}
+M.~Z. Haider, Tayyaba Noreen, and M.~Salman.
+\newblock {Towards Quantum-Ready Blockchain Fraud Detection via Ensemble Graph
+  Neural Networks}.
+\newblock \emph{arXiv preprint arXiv:2509.23101}, 2025.
+
+\bibitem[Halder et~al.(2025)Halder, Tong, and Wu]{a250918405}
+Sourav Halder, Jinjun Tong, and Xinyu Wu.
+\newblock {Check Field Detection Agent (CFD-Agent) using Multimodal Large
+  Language and Vision Language Models}.
+\newblock \emph{arXiv preprint arXiv:2509.18405}, 2025.
+
+\bibitem[Han and Wu(2026)]{a260610393}
+Xiao Han and Chenyu Wu.
+\newblock {Validation-Stage Combinatorial Fusion Analysis for Imbalanced
+  Credit-Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.10393}, 2026.
+
+\bibitem[Han et~al.(2026)Han, Liu, Zheng, Zhang, and Wu]{a260700477}
+Xiao Han, Jingjing Liu, Moxuan Zheng, Zhen Zhang, and Chenyu Wu.
+\newblock {Interpretable vs Learned Encoders for High-Cardinality Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.00477}, 2026.
+
+\bibitem[Haque et~al.(2026)Haque, Rahman, and Sarker]{a260122800}
+Md~Zahurul Haque, Md.~Hafizur Rahman, and Yeahyea Sarker.
+\newblock {Trackly: A Unified SaaS Platform for User Behavior Analytics and
+  Real Time Rule Based Anomaly Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.22800}, 2026.
+
+\bibitem[Harras and Salahddine(2025)]{a251115764}
+Mariam~El Harras and My~Abdelouhab Salahddine.
+\newblock {Tracking financial crime through code and law: a review of regtech
+  applications in anti-money laundering and terrorism financing}.
+\newblock \emph{arXiv preprint arXiv:2511.15764}, 2025.
+
+\bibitem[Hasan and BusiReddyGari(2026)]{a260202641}
+Najmul Hasan and Prashanth BusiReddyGari.
+\newblock {Benchmarking Large Language Models for Zero-shot and Few-shot
+  Phishing URL Detection}.
+\newblock \emph{arXiv preprint arXiv:2602.02641}, 2026.
+
+\bibitem[He and Loh(2026)]{a260507383}
+Meng He and Jia~Long Loh.
+\newblock {Combating Organized Platform Abuse: Amplifying Weak Risk Signals
+  with Structural Information}.
+\newblock \emph{arXiv preprint arXiv:2605.07383}, 2026.
+
+\bibitem[He et~al.(2026)He, Gan, and Yu]{a260414235}
+Wei He, Wensheng Gan, and Philip~S. Yu.
+\newblock {Graph-Based Fraud Detection with Dual-Path Graph Filtering}.
+\newblock \emph{arXiv preprint arXiv:2604.14235}, 2026.
+
+\bibitem[Hegde and Shah(2026)]{a260517245}
+Praveen Hegde and Mishal Shah.
+\newblock {An Efficient Machine Learning-based Framework for Detection and
+  Prevention of Frauds in Telecom Networks}.
+\newblock \emph{arXiv preprint arXiv:2605.17245}, 2026.
+
+\bibitem[Hemel et~al.(2026)Hemel, Hallaji, and Razavi-Far]{a260709528}
+Refat~Ishrak Hemel, Ehsan Hallaji, and Roozbeh Razavi-Far.
+\newblock {TSAI-MetaFraud: A Benchmark Dataset for Financial Fraud Transaction
+  and Behavioral Risk Detection in Metaverse Ecosystems}.
+\newblock \emph{arXiv preprint arXiv:2607.09528}, 2026.
+
+\bibitem[Hever and Orr(2025)]{a251019957}
+Amir Hever and Itai Orr.
+\newblock {A new wave of vehicle insurance fraud fueled by generative AI}.
+\newblock \emph{arXiv preprint arXiv:2510.19957}, 2025.
+
+\bibitem[Hewageegana et~al.(2025)Hewageegana, Harischandra, Senanayake,
+  Danansuriya, Hapuarachchi, and Illangarathne]{a251223777}
+Kanishka Hewageegana, Janani Harischandra, Nipuna Senanayake, Gihan
+  Danansuriya, Kavindu Hapuarachchi, and Pooja Illangarathne.
+\newblock {A Survey on Graph Neural Networks for Fraud Detection in Ride
+  Hailing Platforms}.
+\newblock \emph{arXiv preprint arXiv:2512.23777}, 2025.
+
+\bibitem[Hirnschall(2025)]{a250900931}
+David Hirnschall.
+\newblock {Semi-Supervised Bayesian GANs with Log-Signatures for
+  Uncertainty-Aware Credit Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.00931}, 2025.
+
+\bibitem[Hoffman et~al.(2026)Hoffman, Peng, Kamal, You, and
+  Venkatagiri]{a260122426}
+Owen Hoffman, Kangze Peng, Sajid Kamal, Zehua You, and Sukrit Venkatagiri.
+\newblock {ScamPilot: Simulating Conversations with LLMs to Protect Against
+  Online Scams}.
+\newblock \emph{arXiv preprint arXiv:2601.22426}, 2026.
+
+\bibitem[Hollmann et~al.(2025)Hollmann, M{\"u}ller, Purucker, Krishnakumar,
+  K{\"o}rfer, Hoo, Schirrmeister, and Hutter]{hollmann2025tabpfn}
+Noah Hollmann, Samuel M{\"u}ller, Lennart Purucker, Arjun Krishnakumar, Max
+  K{\"o}rfer, Shi~Bin Hoo, Robin~Tibor Schirrmeister, and Frank Hutter.
+\newblock {Accurate Predictions on Small Data with a Tabular Foundation Model}.
+\newblock \emph{Nature}, 637:\penalty0 319--326, 2025.
+
+\bibitem[Hossain et~al.(2025)Hossain, Puppala, Alam, and Talukder]{a250905362}
+Ismail Hossain, Sai Puppala, Md~Jahangir Alam, and Sajedul Talukder.
+\newblock {AI-in-the-Loop: Privacy Preserving Real-Time Scam Detection and
+  Conversational Scambaiting by Leveraging LLMs and Federated Learning}.
+\newblock \emph{arXiv preprint arXiv:2509.05362}, 2025.
+
+\bibitem[Huda et~al.(2025)Huda, Foo, Jadidi, Newton, and Sattar]{a250911595}
+Sabin Huda, Ernest Foo, Zahra Jadidi, MA~Hakim Newton, and Abdul Sattar.
+\newblock {AMLNet: A Knowledge-Based Multi-Agent Framework to Generate and
+  Detect Realistic Money Laundering Transactions}.
+\newblock \emph{arXiv preprint arXiv:2509.11595}, 2025.
+
+\bibitem[Innan et~al.(2026)Innan, Alami, Innan, Shafique, and
+  Bennai]{a260521164}
+Adam Innan, Mansour~El Alami, Nouhaila Innan, Muhammad Shafique, and Mohamed
+  Bennai.
+\newblock {Q-SYNTH: Hybrid Quantum-Classical Adversarial Augmentation for
+  Imbalanced Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.21164}, 2026.
+
+\bibitem[Innan et~al.(2025)Innan, Singh, and Shafique]{a250821366}
+Nouhaila Innan, Akshat Singh, and Muhammad Shafique.
+\newblock {CircuitHunt: Automated Quantum Circuit Screening for Superior
+  Credit-Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2508.21366}, 2025.
+
+\bibitem[Ismail and Karaarslan(2026)]{a260313237}
+Nasim~Abdirahman Ismail and Enis Karaarslan.
+\newblock {A Dual-Path Generative Framework for Zero-Day Fraud Detection in
+  Banking Systems}.
+\newblock \emph{arXiv preprint arXiv:2603.13237}, 2026.
+
+\bibitem[Jain et~al.(2025)Jain, Kulkarni, and Lin]{a251216037}
+Ayush Jain, Rahul Kulkarni, and Siyi Lin.
+\newblock {Explainable AI in Big Data Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2512.16037}, 2025.
+
+\bibitem[Jia et~al.(2025{\natexlab{a}})Jia, Tian, Zhang, Wang, Sun, and
+  Song]{a250903860}
+Yifan Jia, Ye~Tian, Liguo Zhang, Yanbin Wang, Jianguo Sun, and Liangliang Song.
+\newblock {KGBERT4Eth: A Feature-Complete Transformer Powered by Knowledge
+  Graph for Multi-Task Ethereum Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.03860}, 2025{\natexlab{a}}.
+
+\bibitem[Jia et~al.(2025{\natexlab{b}})Jia, Wang, Sun, Tian, and
+  Qian]{a250903939}
+Yifan Jia, Yanbin Wang, Jianguo Sun, Ye~Tian, and Peng Qian.
+\newblock {LMAE4Eth: Generalizable and Robust Ethereum Fraud Detection by
+  Exploring Transaction Semantics and Masked Graph Embedding}.
+\newblock \emph{arXiv preprint arXiv:2509.03939}, 2025{\natexlab{b}}.
+
+\bibitem[Jiang et~al.(2026)Jiang, Zhao, Xu, Choi, He, Sun, and
+  Chen]{a260215773}
+Jiaxin Jiang, Yunxiang Zhao, Lyu Xu, Byron Choi, Bingsheng He, Shixuan Sun, and
+  Jia Chen.
+\newblock {Efficient Densest Flow Queries in Transaction Flow Networks
+  (Complete Version)}.
+\newblock \emph{arXiv preprint arXiv:2602.15773}, 2026.
+
+\bibitem[Juvinski et~al.(2026)Juvinski, Li, and Brini]{a260217842}
+Luciano Juvinski, Haochen Li, and Alessio Brini.
+\newblock {StableAML: Machine Learning for Behavioral Wallet Detection in
+  Stablecoin Anti-Money Laundering on Ethereum}.
+\newblock \emph{arXiv preprint arXiv:2602.17842}, 2026.
+
+\bibitem[Kadir et~al.(2025)Kadir, Vasu, Nair, and Sonntag]{a251202726}
+Md~Abdul Kadir, Sai Suresh~Macharla Vasu, Sidharth~S. Nair, and Daniel Sonntag.
+\newblock {AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry
+  Bookkeeping}.
+\newblock \emph{arXiv preprint arXiv:2512.02726}, 2025.
+
+\bibitem[Kanagavelu et~al.(2026)Kanagavelu, Nepal, Peiyan, Kangning, Jiming,
+  Gao, Liu, Rick, and Wei]{a260319314}
+Renuga Kanagavelu, Manjil Nepal, Ning Peiyan, Cai Kangning, Xu~Jiming, Fei Gao,
+  Yong Liu, Goh Siow~Mong Rick, and Qingsong Wei.
+\newblock {DPxFin: Adaptive Differential Privacy for Anti-Money Laundering
+  Detection via Reputation-Weighted Federated Learning}.
+\newblock \emph{arXiv preprint arXiv:2603.19314}, 2026.
+
+\bibitem[Kennedy et~al.(2025)Kennedy, Hilal, and Momeni]{a251014991}
+Cade~Houston Kennedy, Amr Hilal, and Morteza Momeni.
+\newblock {The Role of Federated Learning in Improving Financial Security: A
+  Survey}.
+\newblock \emph{arXiv preprint arXiv:2510.14991}, 2025.
+
+\bibitem[Kerdabadi et~al.(2025)Kerdabadi, Byron, Sun, and
+  Iranitalab]{a250920339}
+Mohsen~Nayebi Kerdabadi, William~Andrew Byron, Xin Sun, and Amirfarrokh
+  Iranitalab.
+\newblock {Spatio-Temporal Directed Graph Learning for Account Takeover Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.20339}, 2025.
+
+\bibitem[Khaleghpour and McKinney(2026)]{a260306632}
+Hamideh Khaleghpour and Brett McKinney.
+\newblock {Leakage Safe Graph Features for Interpretable Fraud Detection in
+  Temporal Transaction Networks}.
+\newblock \emph{arXiv preprint arXiv:2603.06632}, 2026.
+
+\bibitem[Khekare et~al.(2025)Khekare, Sunda, and Bothra]{a250917176}
+Ganesh Khekare, Shivam Sunda, and Yash Bothra.
+\newblock {A Comprehensive Performance Comparison of Traditional and Ensemble
+  Machine Learning Models for Online Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.17176}, 2025.
+
+\bibitem[Kim et~al.(2026)Kim, Kim, Shin, and Kang]{a260113581}
+Heedou Kim, Changsik Kim, Sanghwa Shin, and Jaewoo Kang.
+\newblock {SCRIPTMIND: Crime Script Inference and Cognitive Evaluation for
+  LLM-based Social Engineering Scam Detection System}.
+\newblock \emph{arXiv preprint arXiv:2601.13581}, 2026.
+
+\bibitem[Kubam(2026)]{a260106241}
+Chandra~Sekhar Kubam.
+\newblock {Agentic AI Microservice Framework for Deepfake and Document Fraud
+  Detection in KYC Pipelines}.
+\newblock \emph{arXiv preprint arXiv:2601.06241}, 2026.
+
+\bibitem[Kulkarni and Chandra(2025)]{a251100047}
+Omkar Kulkarni and Rohitash Chandra.
+\newblock {DynBERG: Dynamic BERT-based Graph neural network for financial fraud
+  detection}.
+\newblock \emph{arXiv preprint arXiv:2511.00047}, 2025.
+
+\bibitem[Kuo and Motsch(2026)]{a260313566}
+En-Ya Kuo and Sebastien Motsch.
+\newblock {EmDT: Embedding Diffusion Transformer for Tabular Data Generation in
+  Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2603.13566}, 2026.
+
+\bibitem[Lei et~al.(2026)Lei, Shen, and Song]{a260314592}
+Yiming Lei, Qiannan Shen, and Junhao Song.
+\newblock {A Multi-Scale Graph Learning Framework with Temporal Consistency
+  Constraints for Financial Fraud Detection in Transaction Networks under
+  Non-Stationary Conditions}.
+\newblock \emph{arXiv preprint arXiv:2603.14592}, 2026.
+
+\bibitem[Li et~al.(2025{\natexlab{a}})Li, Sun, Zhou, and Wu]{a251202534}
+Guang Li, Litong Sun, Jieying Zhou, and Weigang Wu.
+\newblock {Detection of Crowdsourcing Cryptocurrency Laundering via Multi-Task
+  Collaboration}.
+\newblock \emph{arXiv preprint arXiv:2512.02534}, 2025{\natexlab{a}}.
+
+\bibitem[Li et~al.(2025{\natexlab{b}})Li, Zhang, Chen, Li, Wang, Kong, Wang,
+  Huang, and Tan]{a251010102}
+Guilin Li, Yun Zhang, Xiuyuan Chen, Chengqi Li, Bo~Wang, Linghe Kong, Wenjia
+  Wang, Weiran Huang, and Matthias Hwai~Yong Tan.
+\newblock {PANTHER: Generative Pretraining Beyond Language for Sequential User
+  Behavior Modeling}.
+\newblock \emph{arXiv preprint arXiv:2510.10102}, 2025{\natexlab{b}}.
+
+\bibitem[Li et~al.(2026{\natexlab{a}})Li, Zhang, Tan, Wang, and
+  Huang]{a260803063}
+Guilin Li, Jiaxing Zhang, Matthias Hwai~Yong Tan, Bo~Wang, and Weiran Huang.
+\newblock {SeqLLM: Augmenting LLMs with Behavioral-Sequence Modeling for
+  High-Stakes Decisions at WeChat Pay}.
+\newblock \emph{arXiv preprint arXiv:2608.03063}, 2026{\natexlab{a}}.
+
+\bibitem[Li et~al.(2026{\natexlab{b}})Li, Ren, Chang, Pan, and
+  George]{a260505215}
+Jinxing Li, Nicholas Ren, Cathy Chang, Hongkai Pan, and Daniel George.
+\newblock {Layout-Aware Representation Learning for Open-Set ID Fraud
+  Discovery}.
+\newblock \emph{arXiv preprint arXiv:2605.05215}, 2026{\natexlab{b}}.
+
+\bibitem[Li et~al.(2025{\natexlab{c}})Li, Han, Zhang, Hua, Gao, Liang, Guo,
+  Chen, and Li]{a251012652}
+Shaofei Li, Xiao Han, Ziqi Zhang, Minyao Hua, Shuli Gao, Zhenkai Liang, Yao
+  Guo, Xiangqun Chen, and Ding Li.
+\newblock {PromoGuardian: Detecting Promotion Abuse Fraud with Multi-Relation
+  Fused Graph Neural Networks}.
+\newblock \emph{arXiv preprint arXiv:2510.12652}, 2025{\natexlab{c}}.
+
+\bibitem[Li(2025)]{a251206648}
+Xiao Li.
+\newblock {Financial Fraud Identification and Interpretability Study for Listed
+  Companies Based on Convolutional Neural Network}.
+\newblock \emph{arXiv preprint arXiv:2512.06648}, 2025.
+
+\bibitem[Li et~al.(2026{\natexlab{c}})Li, Hu, Hooi, He, and Chen]{a260122949}
+Yuan Li, Jun Hu, Bryan Hooi, Bingsheng He, and Cheng Chen.
+\newblock {Autonomous Chain-of-Thought Distillation for Graph-Based Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.22949}, 2026{\natexlab{c}}.
+
+\bibitem[Liang et~al.(2025)Liang, Zewde, Singh, Patil, Chen, Xue, Yao, Chen,
+  Liu, and Ren]{a250811021}
+Zisheng Liang, Kidus Zewde, Rudra~Pratap Singh, Disha Patil, Zexi Chen, Jiayu
+  Xue, Yao Yao, Yifei Chen, Qinzhe Liu, and Simiao Ren.
+\newblock {Can Multi-modal (reasoning) LLMs detect document manipulation?}
+\newblock \emph{arXiv preprint arXiv:2508.11021}, 2025.
+
+\bibitem[Lin et~al.(2026)Lin, Zhang, Ran, Xue, Fan, Xu, Wan, Han, Guo, and
+  Song]{a260105578}
+Cooper Lin, Yanting Zhang, Maohao Ran, Wei Xue, Hongwei Fan, Yibo Xu, Zhenglin
+  Wan, Sirui Han, Yike Guo, and Jun Song.
+\newblock {Reinforcement Learning of Large Language Models for Interpretable
+  Credit Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.05578}, 2026.
+
+\bibitem[Lin et~al.(2025)Lin, Ding, Zou, Wu, Wu, Chen, Luo, and
+  Zheng]{a251017848}
+Dan Lin, Yanli Ding, Weipeng Zou, Jiajing Wu, Zhiyin Wu, Jiachi Chen, Xiapu
+  Luo, and Zibin Zheng.
+\newblock {RISKTAGGER: Evidence-Guided LLM Agent for Post-Incident Forensic
+  Analysis of Money Laundering in Web3}.
+\newblock \emph{arXiv preprint arXiv:2510.17848}, 2025.
+
+\bibitem[Liu(2025)]{a251219061}
+Chi Liu.
+\newblock {Fraud Detection Through Large-Scale Graph Clustering with
+  Heterogeneous Link Transformation}.
+\newblock \emph{arXiv preprint arXiv:2512.19061}, 2025.
+
+\bibitem[Liu et~al.(2026{\natexlab{a}})Liu, Hu, Lu, Ge, Li, and
+  Shi]{a260628134}
+Liming Liu, Chao Hu, Mingfei Lu, Yiwei Ge, Xingle Li, and Heyuan Shi.
+\newblock {Beyond Sparse Supervision: Diffusion-Guided Learning for Few-Shot
+  Graph Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.28134}, 2026{\natexlab{a}}.
+
+\bibitem[Liu et~al.(2026{\natexlab{b}})Liu, Hu, Lu, Ge, Li, and
+  Shi]{a260711212}
+Liming Liu, Chao Hu, Mingfei Lu, Yiwei Ge, Xingle Li, and Heyuan Shi.
+\newblock {PREF-Gate: Provenance-Constrained Relational Evidence Fusion with
+  Validation-Gated Selection for Graph Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.11212}, 2026{\natexlab{b}}.
+
+\bibitem[Liu et~al.(2026{\natexlab{c}})Liu, Xiao, and Su]{a260518844}
+Rong Liu, Xiaojun Xiao, and Zhanqing Su.
+\newblock {Graph-Driven Cross-Industry Real-Time Monitoring Framework for
+  Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain
+  Networks}.
+\newblock \emph{arXiv preprint arXiv:2605.18844}, 2026{\natexlab{c}}.
+
+\bibitem[Liu et~al.(2026{\natexlab{d}})Liu, Chen, Wu, Zong, Zhou, and
+  Cheng]{a260802168}
+Xin Liu, Xiyuan Chen, Chenglong Wu, Xuan Zong, Jun Zhou, and Dawei Cheng.
+\newblock {Empowering Credit Risk Detection in Weixin Pay with Billion-Scale
+  Deep Graph Learning}.
+\newblock \emph{arXiv preprint arXiv:2608.02168}, 2026{\natexlab{d}}.
+
+\bibitem[Liu et~al.(2026{\natexlab{e}})Liu, He, Ou, Zhu, Guo, Peng, and
+  Ananiadou]{a260608345}
+Zhiwei Liu, Yueru He, Qing Ou, Tianlei Zhu, Xiaorui Guo, Xueqing Peng, and
+  Sophia Ananiadou.
+\newblock {AuditFraudBench: Benchmarking Audit Judgment in Detecting Fraudulent
+  Misstatements}.
+\newblock \emph{arXiv preprint arXiv:2606.08345}, 2026{\natexlab{e}}.
+
+\bibitem[Lopez-Rojas et~al.(2016)Lopez-Rojas, Elmir, and
+  Axelsson]{lopezrojas2016paysim}
+Edgar~Alonso Lopez-Rojas, Ahmad Elmir, and Stefan Axelsson.
+\newblock {PaySim: A Financial Mobile Money Simulator for Fraud Detection}.
+\newblock In \emph{28th European Modeling and Simulation Symposium}, 2016.
+
+\bibitem[Losavio et~al.(2026{\natexlab{a}})Losavio, Persia, Sathe, and
+  Pasadakis]{a260424590}
+Lidia Losavio, Luca Persia, Madan Sathe, and Dimosthenis Pasadakis.
+\newblock {Fraud Detection in Cryptocurrency Markets with Spatio-Temporal Graph
+  Neural Networks}.
+\newblock \emph{arXiv preprint arXiv:2604.24590}, 2026{\natexlab{a}}.
+
+\bibitem[Losavio et~al.(2026{\natexlab{b}})Losavio, Sovrano, Fenoglio,
+  Gjoreski, and Langheinrich]{a260710131}
+Lidia Losavio, Francesco Sovrano, Dario Fenoglio, Martin Gjoreski, and Marc
+  Langheinrich.
+\newblock {SALT-GNN: Handling Dense Neighborhoods in Anti-Money Laundering
+  Graphs via Statistics-Aware Attention}.
+\newblock \emph{arXiv preprint arXiv:2607.10131}, 2026{\natexlab{b}}.
+
+\bibitem[Lu et~al.(2025)Lu, Hu, Fang, Liu, Dong, Wang, Lin, and Xu]{a251008948}
+Nan Lu, Yurong Hu, Jiaquan Fang, Yan Liu, Rui Dong, Yiming Wang, Rui Lin, and
+  Shaoyi Xu.
+\newblock {SHERLOCK: Towards Dynamic Knowledge Adaptation in LLM-enhanced
+  E-commerce Risk Management}.
+\newblock \emph{arXiv preprint arXiv:2510.08948}, 2025.
+
+\bibitem[Luo et~al.(2025)Luo, Wang, and Zhu]{a250909928}
+RuiHan Luo, Nanxi Wang, and Xiaotong Zhu.
+\newblock {Fraud detection and risk assessment of online payment transactions
+  on e-commerce platforms based on LLM and GCN frameworks}.
+\newblock \emph{arXiv preprint arXiv:2509.09928}, 2025.
+
+\bibitem[Lv et~al.(2026)Lv, Du, Zhang, Han, and Li]{a260303106}
+Jiaqi Lv, Qingfeng Du, Yu~Zhang, Yongqi Han, and Sheng Li.
+\newblock {Multi-Scale Adaptive Neighborhood Awareness Transformer For Graph
+  Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2603.03106}, 2026.
+
+\bibitem[Maganti(2026)]{a260419514}
+Saket Maganti.
+\newblock {When Graph Structure Becomes a Liability: A Critical Re-Evaluation
+  of Graph Neural Networks for Bitcoin Fraud Detection under Temporal
+  Distribution Shift}.
+\newblock \emph{arXiv preprint arXiv:2604.19514}, 2026.
+
+\bibitem[Mai et~al.(2026)Mai, Gausen, Dubois, Murad, O'Dell, Staes-Polet,
+  Summerfield, and Strait]{a260221831}
+Kimberly~T. Mai, Anna Gausen, Magda Dubois, Mona Murad, Bessie O'Dell, Nadine
+  Staes-Polet, Christopher Summerfield, and Andrew Strait.
+\newblock {A Multi-Turn Framework for Evaluating AI Misuse in Fraud and
+  Cybercrime Scenarios}.
+\newblock \emph{arXiv preprint arXiv:2602.21831}, 2026.
+
+\bibitem[Malik(2026)]{a260423494}
+Ankur Malik.
+\newblock {Do Transaction-Level and Actor-Level AML Queues Agree? An Empirical
+  Evaluation of Granularity Effects on the Elliptic++ Graph}.
+\newblock \emph{arXiv preprint arXiv:2604.23494}, 2026.
+
+\bibitem[Mao et~al.(2025)Mao, Wang, Liu, Zhu, Chen, and Yan]{a251224888}
+Qian'ang Mao, Jiaxin Wang, Ya~Liu, Li~Zhu, Jiaman Chen, and Jiaqi Yan.
+\newblock {SoK: Web3 RegTech for Cryptocurrency VASP AML/CFT Compliance}.
+\newblock \emph{arXiv preprint arXiv:2512.24888}, 2025.
+
+\bibitem[Mia et~al.(2025)Mia, Pritom, Islam, and Xu]{a250925410}
+Maraz Mia, Mir Mehedi~A. Pritom, Tariqul Islam, and Shouhuai Xu.
+\newblock {Characterizing Event-themed Malicious Web Campaigns: A Case Study on
+  War-themed Websites}.
+\newblock \emph{arXiv preprint arXiv:2509.25410}, 2025.
+
+\bibitem[Miao et~al.(2026)Miao, Qiu, Zhuo, Shen, Lin, Yu, Tat-Seng, and
+  Zheng]{a260412329}
+Shuyi Miao, Wangjie Qiu, Shengda Zhuo, Fei Shen, Dan Lin, Xingtong Yu, Chua
+  Tat-Seng, and Zhiming Zheng.
+\newblock {UniDetect: LLM-Driven Universal Fraud Detection across Heterogeneous
+  Blockchains}.
+\newblock \emph{arXiv preprint arXiv:2604.12329}, 2026.
+
+\bibitem[Mishra(2026)]{a260306671}
+Sanjay Mishra.
+\newblock {ERP-RiskBench: Leakage-Safe Ensemble Learning for Financial Risk}.
+\newblock \emph{arXiv preprint arXiv:2603.06671}, 2026.
+
+\bibitem[Moghaddam and Sciarrilli(2026)]{a260625007}
+Mohammadamin~Dashti Moghaddam and Nick Sciarrilli.
+\newblock {Multi-Stream Temporal Fusion for Financial Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.25007}, 2026.
+
+\bibitem[Moradi et~al.(2025)Moradi, Tarif, and Homaei]{a250806574}
+Fatemeh Moradi, Mehran Tarif, and Mohammadhossein Homaei.
+\newblock {Semi-Supervised Supply Chain Fraud Detection with Unsupervised
+  Pre-Filtering}.
+\newblock \emph{arXiv preprint arXiv:2508.06574}, 2025.
+
+\bibitem[Mozafari et~al.(2025)Mozafari, Hashemi, Shafagh, Motamedi, Tayebi, and
+  Tayebi]{a251013205}
+Amirhossein Mozafari, Kourosh Hashemi, Erfan Shafagh, Soroush Motamedi,
+  Azar~Taheri Tayebi, and Mohammad~A. Tayebi.
+\newblock {CleverCatch: A Knowledge-Guided Weak Supervision Model for Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2510.13205}, 2025.
+
+\bibitem[Mytnyk et~al.(2026)Mytnyk, Tkachyk, Shakhovska, Fedushko, and
+  Syerov]{a260807471}
+Bohdan Mytnyk, Oleksandr Tkachyk, Nataliya Shakhovska, Solomiia Fedushko, and
+  Yuriy Syerov.
+\newblock {Application of Artificial Intelligence for Fraudulent Banking
+  Operations Recognition}.
+\newblock \emph{arXiv preprint arXiv:2608.07471}, 2026.
+
+\bibitem[Na et~al.(2026)Na, Park, Kim, Shin, and Chai]{a260112839}
+Gyuyeon Na, Minjung Park, Soyoun Kim, Jungbin Shin, and Sangmi Chai.
+\newblock {Knowledge-Integrated Representation Learning for Crypto Anomaly
+  Detection under Extreme Label Scarcity; Relational Domain-Logic Integration
+  with Retrieval-Grounded Context and Path-Level Explanations}.
+\newblock \emph{arXiv preprint arXiv:2601.12839}, 2026.
+
+\bibitem[Nahimana and Gaba(2026)]{a260815447}
+Emmanuel Nahimana and Yaé~Ulrich Gaba.
+\newblock {Detecting Money Laundering in Rwandan Mobile Money: A Machine
+  Learning Framework}.
+\newblock \emph{arXiv preprint arXiv:2608.15447}, 2026.
+
+\bibitem[Naik et~al.(2025)Naik, Dintakurthi, Hu, Wang, and Qiu]{a250908380}
+Prathamesh~Vasudeo Naik, Naresh~Kumar Dintakurthi, Zhanghao Hu, Yue Wang, and
+  Robby Qiu.
+\newblock {Co-Investigator AI: The Rise of Agentic AI for Smarter, Trustworthy
+  AML Compliance Narratives}.
+\newblock \emph{arXiv preprint arXiv:2509.08380}, 2025.
+
+\bibitem[Naik et~al.(2026)Naik, Dintakurthi, and Wang]{a260511232}
+Prathamesh~Vasudeo Naik, Naresh Dintakurthi, and Yue Wang.
+\newblock {Rethinking LLMOps for Fraud and AML: Building a Compliance-Grade LLM
+  Serving Stack}.
+\newblock \emph{arXiv preprint arXiv:2605.11232}, 2026.
+
+\bibitem[Namdar et~al.(2025)Namdar, Wang, Raju, Zheng, Li, and
+  Khan]{a250909127}
+Khashayar Namdar, Pin-Chien Wang, Tushar Raju, Steven Zheng, Fiona Li, and
+  Safwat~Tahmin Khan.
+\newblock {Anti-Money Laundering Machine Learning Pipelines; A Technical
+  Analysis on Identifying High-risk Bank Clients with Supervised Learning}.
+\newblock \emph{arXiv preprint arXiv:2509.09127}, 2025.
+
+\bibitem[Nasif et~al.(2025)Nasif, Jahin, and Mridha]{a250816915}
+Sadman~Mohammad Nasif, Md~Abrar Jahin, and M.~F. Mridha.
+\newblock {Reinforcement-Guided Hyper-Heuristic Hyperparameter Optimization for
+  Fair and Explainable Spiking Neural Network-Based Financial Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2508.16915}, 2025.
+
+\bibitem[Ni et~al.(2026)Ni, Zheng, and Birge]{a260421789}
+Jian Ni, Lecheng Zheng, and John~R Birge.
+\newblock {Mechanism Design for Decentralized Risk Detection: Strict Propriety,
+  Network Coalitions, and the Backfiring Mandat}.
+\newblock \emph{arXiv preprint arXiv:2604.21789}, 2026.
+
+\bibitem[Nie et~al.(2025)Nie, Liu, and Wang]{a251206240}
+Chuanhao Nie, Yunbo Liu, and Chao Wang.
+\newblock {AI Application in Anti-Money Laundering for Sustainable and
+  Transparent Financial Systems}.
+\newblock \emph{arXiv preprint arXiv:2512.06240}, 2025.
+
+\bibitem[Nie et~al.(2026)Nie, Wang, Yan, Wang, Ma, and Wu]{a260512782}
+Yunfei Nie, Jiawei Wang, Ruobing Yan, Yuhan Wang, Zouxiaowei Ma, and Yilun Wu.
+\newblock {Graph-Based Financial Fraud Detection with Calibrated Risk Scoring
+  and Structural Regularization}.
+\newblock \emph{arXiv preprint arXiv:2605.12782}, 2026.
+
+\bibitem[Ostroukhov et~al.(2026)Ostroukhov, Mikhailov, Iashin, Sokolov,
+  Akshonov, Protasov, Beloborodov, Mullin, Enzmann, Kolovos, Renders, Nesterov,
+  and Repushko]{a260408649}
+Maxim Ostroukhov, Ruslan Mikhailov, Vladimir Iashin, Artem Sokolov, Andrei
+  Akshonov, Vitaly Protasov, Dmitrii Beloborodov, Vince Mullin, Roman~Yokunda
+  Enzmann, Georgios Kolovos, Jason Renders, Pavel Nesterov, and Anton Repushko.
+\newblock {PRAGMA: Revolut Foundation Model}.
+\newblock \emph{arXiv preprint arXiv:2604.08649}, 2026.
+
+\bibitem[Page et~al.(2021)Page, McKenzie, Bossuyt, et~al.]{page2021prisma}
+Matthew~J. Page, Joanne~E. McKenzie, Patrick~M. Bossuyt, et~al.
+\newblock {The PRISMA 2020 Statement: An Updated Guideline for Reporting
+  Systematic Reviews}.
+\newblock \emph{BMJ}, 372, 2021.
+
+\bibitem[Pan et~al.(2026)Pan, Liu, Zheng, Chi, Liew, and Pan]{a260520032}
+Junjun Pan, Yixin Liu, Yu~Zheng, Lianhua Chi, Alan Wee-Chung Liew, and Shirui
+  Pan.
+\newblock {CAMERA: Adapting to Semantic Camouflage in Unsupervised
+  Text-Attributed Graph Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.20032}, 2026.
+
+\bibitem[Panth and Nigam(2026)]{a260423437}
+Prajwal Panth and Nishant Nigam.
+\newblock {Scalable and Verifiable Federated Learning for Cross-Institution
+  Financial Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2604.23437}, 2026.
+
+\bibitem[Park et~al.(2025)Park, Na, Kim, Moon, Cha, and Chai]{a250903260}
+Minjung Park, Gyuyeon Na, Soyoun Kim, Sunyoung Moon, HyeonJeong Cha, and Sangmi
+  Chai.
+\newblock {HyPV-LEAD: Proactive Early-Warning of Cryptocurrency Anomalies
+  through Data-Driven Structural-Temporal Modeling}.
+\newblock \emph{arXiv preprint arXiv:2509.03260}, 2025.
+
+\bibitem[Pitumpe and Rahmati(2026)]{a260224223}
+Abisheka Pitumpe and Amir Rahmati.
+\newblock {Anansi: Scalable Characterization of Message-Based Job Scams}.
+\newblock \emph{arXiv preprint arXiv:2602.24223}, 2026.
+
+\bibitem[Poon et~al.(2026)Poon, Kwok, Chow, and Choi]{a260323584}
+Chung-Hoo Poon, James Kwok, Calvin Chow, and Jang-Hyeon Choi.
+\newblock {LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View
+  Graph Neural Networks}.
+\newblock \emph{arXiv preprint arXiv:2603.23584}, 2026.
+
+\bibitem[Popova and Gardi(2025)]{a250915044}
+Iva Popova and Hamza A.~A. Gardi.
+\newblock {Credit Card Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.15044}, 2025.
+
+\bibitem[Powdthavee(2026)]{a260420652}
+Nattavudh Powdthavee.
+\newblock {Large Language Models Outperform Humans in Fraud Detection and
+  Resistance to Motivated Investor Pressure}.
+\newblock \emph{arXiv preprint arXiv:2604.20652}, 2026.
+
+\bibitem[Qi et~al.(2025)Qi, Wang, Li, Zhu, and Chen]{a251212174}
+Minfeng Qi, Qin Wang, Ruiqiang Li, Tianqing Zhu, and Shiping Chen.
+\newblock {EIP-7702 Phishing Attack}.
+\newblock \emph{arXiv preprint arXiv:2512.12174}, 2025.
+
+\bibitem[Qian et~al.(2025)Qian, Neumann, Huang, Hardoon, Gao, Liu, and
+  Goh]{a251221866}
+Yiming Qian, Thorsten Neumann, Xueyining Huang, David Hardoon, Fei Gao, Yong
+  Liu, and Siow Mong~Rick Goh.
+\newblock {Secure and Explainable Fraud Detection in Finance via Hierarchical
+  Multi-source Dataset Distillation}.
+\newblock \emph{arXiv preprint arXiv:2512.21866}, 2025.
+
+\bibitem[Qu et~al.(2025)Qu, Wang, Yagi, Xu, Zhao, Shan, and
+  Zahradnik]{a250918719}
+Bo~Qu, Zhurong Wang, Daisuke Yagi, Zhen Xu, Yang Zhao, Yinan Shan, and Frank
+  Zahradnik.
+\newblock {LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step
+  E-Commerce Payment Fraud Risk Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.18719}, 2025.
+
+\bibitem[R. et~al.(2026)R., S., S., and Sangeetha]{a260107276}
+Karthikeyan~V. R., Premnath S., Kavinraaj S., and J.~Sangeetha.
+\newblock {A High-Recall Cost-Sensitive Machine Learning Framework for
+  Real-Time Online Banking Transaction Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.07276}, 2026.
+
+\bibitem[Ramli(2025)]{a251214410}
+Muhammad Sukri~Bin Ramli.
+\newblock {Pattern Recognition of Aluminium Arbitrage in Global Trade Data}.
+\newblock \emph{arXiv preprint arXiv:2512.14410}, 2025.
+
+\bibitem[Revelas et~al.(2025)Revelas, Boldea, and Werker]{a250918739}
+Christos Revelas, Otilia Boldea, and Bas J.~M. Werker.
+\newblock {Consistency of Selection Strategies for Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2509.18739}, 2025.
+
+\bibitem[Rivasseau(2026)]{a260402500}
+Thomas Rivasseau.
+\newblock {I must delete the evidence: AI Agents Explicitly Cover up Fraud and
+  Violent Crime}.
+\newblock \emph{arXiv preprint arXiv:2604.02500}, 2026.
+
+\bibitem[Roth et~al.(2026)Roth, Tickoo, Kumar, Yang, Liu, Varshney, Kundu,
+  Vintila, Madsgaard, Milcak, Chen, Cheng, Feng, Savio, Singh, Stancill, Wan,
+  Powell, Haq, Upadhyay, and Lee]{a260313617}
+Holger~R. Roth, Sarthak Tickoo, Mayank Kumar, Isaac Yang, Andrew Liu, Amit
+  Varshney, Sayani Kundu, Iustina Vintila, Peter Madsgaard, Juraj Milcak,
+  Chester Chen, Yan Cheng, Andrew Feng, Jeff Savio, Vikram Singh, Craig
+  Stancill, Gloria Wan, Evan Powell, Anwar~Ul Haq, Sudhir Upadhyay, and Jisoo
+  Lee.
+\newblock {Privacy-Preserving Federated Fraud Detection in Payment Transactions
+  with NVIDIA FLARE}.
+\newblock \emph{arXiv preprint arXiv:2603.13617}, 2026.
+
+\bibitem[Sachdeva et~al.(2025)Sachdeva, Saravanan, Sarkar, Vemuri, and
+  Shukla]{a251206555}
+Arush Sachdeva, Rajendraprasad Saravanan, Gargi Sarkar, Kavita Vemuri, and
+  Sandeep~Kumar Shukla.
+\newblock {BEACON: A Unified Behavioral-Tactical Framework for Explainable
+  Cybercrime Analysis with Large Language Models}.
+\newblock \emph{arXiv preprint arXiv:2512.06555}, 2025.
+
+\bibitem[Said(2026)]{a260710317}
+Muhammad~Abdullahi Said.
+\newblock {Neutralizing Structural Inequality in the Nigerian FinTech Sector}.
+\newblock \emph{arXiv preprint arXiv:2607.10317}, 2026.
+
+\bibitem[Sajja(2026{\natexlab{a}})]{a260413125}
+Bhavana Sajja.
+\newblock {Synthetic Tabular Generators Fail to Preserve Behavioral Fraud
+  Patterns: A Benchmark on Temporal, Velocity, and Multi-Account Signals}.
+\newblock \emph{arXiv preprint arXiv:2604.13125}, 2026{\natexlab{a}}.
+
+\bibitem[Sajja(2026{\natexlab{b}})]{a260421093}
+Bhavana Sajja.
+\newblock {TRAVELFRAUDBENCH: A Configurable Evaluation Framework for GNN Fraud
+  Ring Detection in Travel Networks}.
+\newblock \emph{arXiv preprint arXiv:2604.21093}, 2026{\natexlab{b}}.
+
+\bibitem[Samadi et~al.(2025)Samadi, Dong, and Xia]{a250812641}
+Yasaman Samadi, Hai Dong, and Xiaoyu Xia.
+\newblock {MPOCryptoML: Multi-Pattern based Off-Chain Crypto Money Laundering
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2508.12641}, 2025.
+
+\bibitem[Sarkhosh et~al.(2025)Sarkhosh, Maroof, and Barradas]{a250921831}
+Hesam Sarkhosh, Uzma Maroof, and Diogo Barradas.
+\newblock {The Dark Art of Financial Disguise in Web3: Money Laundering Schemes
+  and Countermeasures}.
+\newblock \emph{arXiv preprint arXiv:2509.21831}, 2025.
+
+\bibitem[Sharma(2026)]{a260719266}
+Rahil Sharma.
+\newblock {Toward Auditable Fraud Detection: Combining Graph Features, Model
+  Explanations, and Agentic Case Investigation}.
+\newblock \emph{arXiv preprint arXiv:2607.19266}, 2026.
+
+\bibitem[Shukla and Ross(2026)]{a260525442}
+Nitish Shukla and Arun Ross.
+\newblock {Enhancing Single-Image Facial Demorphing using Multimodal Large
+  Language Models}.
+\newblock \emph{arXiv preprint arXiv:2605.25442}, 2026.
+
+\bibitem[Siadati et~al.(2025)Siadati, Jafarian, and Jafarikhah]{a250908493}
+Hossein Siadati, Haadi Jafarian, and Sima Jafarikhah.
+\newblock {Send to which account? Evaluation of an LLM-based Scambaiting
+  System}.
+\newblock \emph{arXiv preprint arXiv:2509.08493}, 2025.
+
+\bibitem[Sidiq and Wondaferew(2025)]{a250919359}
+Mashkhal~Abdalwahid Sidiq and Yimamu~Kirubel Wondaferew.
+\newblock {Anti-Money Laundering Systems Using Deep Learning}.
+\newblock \emph{arXiv preprint arXiv:2509.19359}, 2025.
+
+\bibitem[Singh et~al.(2026)Singh, Srikantha, and Lakhanpal]{a260727143}
+Manpreet Singh, Akshatha Srikantha, and Shyamal Lakhanpal.
+\newblock {Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention
+  for Imbalanced High-Stakes Decision Support: A Multi-Domain Benchmark}.
+\newblock \emph{arXiv preprint arXiv:2607.27143}, 2026.
+
+\bibitem[Song et~al.(2026)Song, Casas, and Meo]{a260301874}
+Tailai Song, Pedro Casas, and Michela Meo.
+\newblock {Phishing the Phishers with SpecularNet: Hierarchical Graph
+  Autoencoding for Reference-Free Web Phishing Detection}.
+\newblock \emph{arXiv preprint arXiv:2603.01874}, 2026.
+
+\bibitem[Sun et~al.(2026)Sun, Ma, Li, Ma, Wang, Nelson, Xiao, and
+  Ye]{a260512243}
+Weixiang Sun, Shang Ma, Yiyang Li, Tianyi Ma, Zehong Wang, Colby Nelson,
+  Xusheng Xiao, and Yanfang Ye.
+\newblock {PreScam: A Benchmark for Predicting Scam Progression from Early
+  Conversations}.
+\newblock \emph{arXiv preprint arXiv:2605.12243}, 2026.
+
+\bibitem[Tan et~al.(2025)Tan, Ma, and Zhang]{a251213040}
+Xuwei Tan, Yao Ma, and Xueru Zhang.
+\newblock {Understanding Structured Financial Data with LLMs: A Case Study on
+  Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2512.13040}, 2025.
+
+\bibitem[Tare et~al.(2025)Tare, Rattasits, Wu, and Wielewski]{a250912255}
+Mihir Tare, Clemens Rattasits, Yiming Wu, and Euan Wielewski.
+\newblock {Representation Learning on Large Non-Bipartite Transaction Networks
+  using GraphSAGE}.
+\newblock \emph{arXiv preprint arXiv:2509.12255}, 2025.
+
+\bibitem[Tariq and Hassani(2026)]{a260402899}
+Haseeb Tariq and Marwan Hassani.
+\newblock {Extracting Money Laundering Transactions from Quasi-Temporal Graph
+  Representation}.
+\newblock \emph{arXiv preprint arXiv:2604.02899}, 2026.
+
+\bibitem[Tariq et~al.(2026)Tariq, Kaja, and Hassani]{a260401315}
+Haseeb Tariq, Alen Kaja, and Marwan Hassani.
+\newblock {Detecting Complex Money Laundering Patterns with Incremental and
+  Distributed Graph Modeling}.
+\newblock \emph{arXiv preprint arXiv:2604.01315}, 2026.
+
+\bibitem[Tewari et~al.(2026)Tewari, Shilpi, Chhibber, Parmar, Khemka, and
+  Ranjan]{a260618444}
+Rohit Tewari, Shubhankar Shilpi, Navin Chhibber, Devendra~Singh Parmar, Sunil
+  Khemka, and Piyush Ranjan.
+\newblock {TMR-GGNN: Credit Card Fraud Detection based on Time-Aware
+  Multi-Relational Guided Graph Neural Network}.
+\newblock \emph{arXiv preprint arXiv:2606.18444}, 2026.
+
+\bibitem[Tonekaboni and Yamauchi(2026)]{a260709704}
+Behnam Tonekaboni and Hiroshi Yamauchi.
+\newblock {Quantum-Inspired Contextual Learning for Sparse-Ring Fraud Detection
+  in Dynamic Transaction Graphs}.
+\newblock \emph{arXiv preprint arXiv:2607.09704}, 2026.
+
+\bibitem[Topcuoglu et~al.(2026)Topcuoglu, Akhavani, Berger, Afroz, Pachilakis,
+  Sehgal, Bilge, and Kirda]{a260717353}
+Cem Topcuoglu, Seyed~Ali Akhavani, Harel Berger, Sadia Afroz, Michalis
+  Pachilakis, Vibhor Sehgal, Leyla Bilge, and Engin Kirda.
+\newblock {Measuring and Evaluating the Performance of Generative AI Models for
+  Scam Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.17353}, 2026.
+
+\bibitem[Torres et~al.(2026)Torres, Cheng, and Hu]{a260419755}
+Dorothy Torres, Wei Cheng, and Ke~Hu.
+\newblock {Explainable AML Triage with LLMs: Evidence Retrieval and
+  Counterfactual Checks}.
+\newblock \emph{arXiv preprint arXiv:2604.19755}, 2026.
+
+\bibitem[Trieu(2026)]{a260106800}
+Hoang~Hiep Trieu.
+\newblock {Graph Neural Network with One-side Edge Sampling for Fraud
+  Detection}.
+\newblock \emph{arXiv preprint arXiv:2601.06800}, 2026.
+
+\bibitem[Tubati and Goyal(2026)]{a260520157}
+Sudheer Tubati and Amit Goyal.
+\newblock {SAGE: Scalable Automatic Gating Ensemble for Confident Negative
+  Harvesting in Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.20157}, 2026.
+
+\bibitem[Uddin(2026)]{a260518913}
+Mohammad~Nasir Uddin.
+\newblock {SCAFDS: Edge-Feature Graph Attention for Interbank Fraud Detection
+  with Attribution-Grounded SAR Generation}.
+\newblock \emph{arXiv preprint arXiv:2605.18913}, 2026.
+
+\bibitem[Uddin and Aziz(2026)]{a260414231}
+Mohammad~Nasir Uddin and Md~Munna Aziz.
+\newblock {Shapley Value-Guided Adaptive Ensemble Learning for Explainable
+  Financial Fraud Detection with U.S. Regulatory Compliance Validation}.
+\newblock \emph{arXiv preprint arXiv:2604.14231}, 2026.
+
+\bibitem[Uddin et~al.(2026)Uddin, Amin, Ema, Uddin, Ahmed, and
+  Zidan]{a260311358}
+Mohammad~Shihab Uddin, Md~Hasibul Amin, Nusrat~Jahan Ema, Bushra Uddin, Tanvir
+  Ahmed, and Arif~Hassan Zidan.
+\newblock {Multilingual Financial Fraud Detection Using Machine Learning and
+  Transformer Models: A Bangla-English Study}.
+\newblock \emph{arXiv preprint arXiv:2603.11358}, 2026.
+
+\bibitem[van~den Beukel et~al.(2026)van~den Beukel, Rožanec, and
+  Varbanescu]{a260301863}
+Montijn van~den Beukel, Jože~Martin Rožanec, and Ana-Lucia Varbanescu.
+\newblock {Tide: A Customisable Dataset Generator for Anti-Money Laundering
+  Research}.
+\newblock \emph{arXiv preprint arXiv:2603.01863}, 2026.
+
+\bibitem[Vandervorst et~al.(2025)Vandervorst, Deprez, Verbeke, and
+  Verdonck]{a251005676}
+Félix Vandervorst, Bruno Deprez, Wouter Verbeke, and Tim Verdonck.
+\newblock {Inductive inference of gradient-boosted decision trees on graphs for
+  insurance fraud detection}.
+\newblock \emph{arXiv preprint arXiv:2510.05676}, 2025.
+
+\bibitem[Walusimbi and Ssentongo(2026)]{a260617555}
+Joseph Walusimbi and Joshua~Benjamin Ssentongo.
+\newblock {An AI Security Agent for Banking: Multi-Vector Fraud and AML
+  Detection Across Retail and Corporate Accounts}.
+\newblock \emph{arXiv preprint arXiv:2606.17555}, 2026.
+
+\bibitem[Wang and Cao(2026)]{a260626189}
+Boyang Wang and Jianing Cao.
+\newblock {Clue-Guided Money Laundering Group Discovery}.
+\newblock \emph{arXiv preprint arXiv:2606.26189}, 2026.
+
+\bibitem[Wang et~al.(2025)Wang, Shen, Zhang, Cheung, Luo, Ngai, and
+  Fu]{a251018493}
+Kangzhong Wang, Zitong Shen, Youqian Zhang, Michael~MK Cheung, Xiapu Luo, Grace
+  Ngai, and Eugene~Yujun Fu.
+\newblock {One Size Fits All? A Modular Adaptive Sanitization Kit (MASK) for
+  Customizable Privacy-Preserving Phone Scam Detection}.
+\newblock \emph{arXiv preprint arXiv:2510.18493}, 2025.
+
+\bibitem[Wang et~al.(2026)Wang, Ma, Dai, Liu, Feng, Yang, Hu, Wang, Pan, Yuan,
+  and Wang]{a260101392}
+Peidong Wang, Zhiming Ma, Xin Dai, Yongkang Liu, Shi Feng, Xiaocui Yang,
+  Wenxing Hu, Zhihao Wang, Mingjun Pan, Li~Yuan, and Daling Wang.
+\newblock {SAFE-QAQ: End-to-End Slow-Thinking Audio-Text Fraud Detection via
+  Reinforcement Learning}.
+\newblock \emph{arXiv preprint arXiv:2601.01392}, 2026.
+
+\bibitem[Wang(2026)]{a260422096}
+Zhaohui Wang.
+\newblock {Who Audits the Auditor? Tamper-Proof Fraud Detection with
+  Blockchain-Anchored Explainable ML}.
+\newblock \emph{arXiv preprint arXiv:2604.22096}, 2026.
+
+\bibitem[Wauyo et~al.(2025)Wauyo, Bwiza, Murara, Mugume, and
+  Umuhoza]{a251002165}
+Peter Wauyo, Dalia Bwiza, Alain Murara, Edwin Mugume, and Eric Umuhoza.
+\newblock {Towards fairer public transit: Real-time tensor-based multimodal
+  fare evasion and fraud detection}.
+\newblock \emph{arXiv preprint arXiv:2510.02165}, 2025.
+
+\bibitem[Weber et~al.(2019)Weber, Domeniconi, Chen, Weidele, Bellei, Robinson,
+  and Leiserson]{weber2019elliptic}
+Mark Weber, Giacomo Domeniconi, Jie Chen, Daniel Karl~I. Weidele, Claudio
+  Bellei, Tom Robinson, and Charles~E. Leiserson.
+\newblock {Anti-Money Laundering in Bitcoin: Experimenting with Graph
+  Convolutional Networks for Financial Forensics}.
+\newblock \emph{arXiv preprint arXiv:1908.02591}, 2019.
+
+\bibitem[Wen et~al.(2026)Wen, Ogot, Li, and Bai]{a260707751}
+Zikai~Alex Wen, Corrazon Ogot, Juan Li, and Yan Bai.
+\newblock {Forensic Schema for Psychological Manipulation in Cyber Fraud:
+  LLM-Driven Victim Reports Analysis}.
+\newblock \emph{arXiv preprint arXiv:2607.07751}, 2026.
+
+\bibitem[Wu(2026)]{a260714686}
+Chenyu Wu.
+\newblock {Class Weighting versus Amount Conditioning in Credit-Card Fraud
+  Detection: A Dollar-Metric Study with a Temporal Explanation Audit}.
+\newblock \emph{arXiv preprint arXiv:2607.14686}, 2026.
+
+\bibitem[Wu et~al.(2026{\natexlab{a}})Wu, Chen, Lin, Li, and Zhao]{a260501207}
+Cong Wu, Jing Chen, Siqi Lin, Hongda Li, and Ziming Zhao.
+\newblock {Phishing Detection in Ethereum via Temporal Graph Contrastive
+  Learning}.
+\newblock \emph{arXiv preprint arXiv:2605.01207}, 2026{\natexlab{a}}.
+
+\bibitem[Wu et~al.(2026{\natexlab{b}})Wu, Wang, Li, Wu, Fan, Liu, and
+  Luo]{a260718869}
+Hao Wu, Haijun Wang, Shangwang Li, Yin Wu, Ming Fan, Ting Liu, and Xiapu Luo.
+\newblock {Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money
+  Laundering via Transaction Semantic Analysis}.
+\newblock \emph{arXiv preprint arXiv:2607.18869}, 2026{\natexlab{b}}.
+
+\bibitem[Wu and Yuan(2026)]{a260711107}
+Junpeng Wu and Ye~Yuan.
+\newblock {A Novel Graph Fraud Detector via Grouped Attribute Completion and
+  Confidence-Aware Contrastive Learning}.
+\newblock \emph{arXiv preprint arXiv:2607.11107}, 2026.
+
+\bibitem[Xu et~al.(2026)Xu, Zhang, He, Zhou, Wang, Fu, Du, Wang, and
+  Ji]{a260122485}
+Naen Xu, Jinghuai Zhang, Ping He, Chunyi Zhou, Jun Wang, Zhihui Fu, Tianyu Du,
+  Zhaoxiang Wang, and Shouling Ji.
+\newblock {FraudShield: Knowledge Graph Empowered Defense for LLMs against
+  Fraud Attacks}.
+\newblock \emph{arXiv preprint arXiv:2601.22485}, 2026.
+
+\bibitem[Xue et~al.(2026)Xue, Liu, Wang, Xing, and Yang]{a260313290}
+Chang Xue, Fang Liu, Jiaye Wang, Jinming Xing, and Chen Yang.
+\newblock {TAS-GNN: A Status-Aware Signed Graph Neural Network for Anomaly
+  Detection in Bitcoin Trust Systems}.
+\newblock \emph{arXiv preprint arXiv:2603.13290}, 2026.
+
+\bibitem[Yang et~al.(2025)Yang, Zhang, Cheng, Cheng, Yang, and
+  Wang]{a251218133}
+Jie Yang, Rui Zhang, Ziyang Cheng, Dawei Cheng, Guang Yang, and Bo~Wang.
+\newblock {Grad: Guided Relation Diffusion Generation for Graph Augmentation in
+  Graph Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2512.18133}, 2025.
+
+\bibitem[Yang(2025)]{a250809765}
+Zijiang Yang.
+\newblock {Enhance the machine learning algorithm performance in phishing
+  detection with keyword features}.
+\newblock \emph{arXiv preprint arXiv:2508.09765}, 2025.
+
+\bibitem[Ye et~al.(2026)Ye, Laxman, Yuan, Flautner, and Talati]{a260412241}
+Haojie Ye, Arjun Laxman, Yichao Yuan, Krisztian Flautner, and Nishil Talati.
+\newblock {BlazingAML: High-Throughput Anti-Money Laundering (AML) via
+  Multi-Stage Graph Mining}.
+\newblock \emph{arXiv preprint arXiv:2604.12241}, 2026.
+
+\bibitem[You et~al.(2026)You, Xu, Zheng, Peng, Xie, Wang, and Xu]{a260723075}
+Siqi You, Bingsong Xu, Zhixian Zheng, Xinjian Peng, Yang Xie, Ying Wang, and
+  Jiarong Xu.
+\newblock {Traceable LLM Reasoning for Fake-Order Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2607.23075}, 2026.
+
+\bibitem[Yuan et~al.(2026)Yuan, Wang, Wang, Wan, and Hu]{a260106774}
+Xiangzhe Yuan, Jiajun Wang, Huanchen Wang, Qian Wan, and Siying Hu.
+\newblock {ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to
+  Enhance Undergraduate Students' Cyber Fraud Awareness}.
+\newblock \emph{arXiv preprint arXiv:2601.06774}, 2026.
+
+\bibitem[Zaman et~al.(2026)Zaman, Sarkar, Ohi, and Mobin]{a260704184}
+Asif Zaman, Romona~Magdalene Sarkar, Sabiha~Khair Ohi, and Iftekharul Mobin.
+\newblock {A Clustering-Based Framework for Identifying Suspicious Trading
+  Patterns in Capital Market}.
+\newblock \emph{arXiv preprint arXiv:2607.04184}, 2026.
+
+\bibitem[Zhang et~al.(2025{\natexlab{a}})Zhang, Wei, and Li]{a251003819}
+Chunyi Zhang, Qinghong Wei, and Xiaoqi Li.
+\newblock {Security Analysis of Ponzi Schemes in Ethereum Smart Contracts}.
+\newblock \emph{arXiv preprint arXiv:2510.03819}, 2025{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2026)Zhang, Zhang, Jin, Razis, Choo, Wong, Tang, Ke, Lee,
+  and Zhao]{a260717586}
+Yuge Zhang, Yuanxing Zhang, Yichao Jin, Khairul Amsyar~Mohd Razis, Nicholas
+  Qi~An Choo, Kai Yin~Anders Wong, Xinyan Tang, Kenneth~Zhu Ke, Wee
+  Keong~Dennis Lee, and Jingyuan Zhao.
+\newblock {Detection, Attribution, Narration: An End-to-End Pipeline for
+  Explainable Money Mule Identification}.
+\newblock \emph{arXiv preprint arXiv:2607.17586}, 2026.
+
+\bibitem[Zhang et~al.(2025{\natexlab{b}})Zhang, Song, Bao, Lv, and
+  Wang]{a250820829}
+Zeyue Zhang, Lin Song, Erkang Bao, Xiaoling Lv, and Xinyue Wang.
+\newblock {ATM-GAD: Adaptive Temporal Motif Graph Anomaly Detection for
+  Financial Transaction Networks}.
+\newblock \emph{arXiv preprint arXiv:2508.20829}, 2025{\natexlab{b}}.
+
+\bibitem[Zhao et~al.(2026)Zhao, Xue, Qi, Zeng, and Yu]{a260122579}
+Sichen Zhao, Zhiming Xue, Yalun Qi, Xianling Zeng, and Zihan Yu.
+\newblock {Non-Intrusive Graph-Based Bot Detection for E-Commerce Using
+  Inductive Graph Neural Networks}.
+\newblock \emph{arXiv preprint arXiv:2601.22579}, 2026.
+
+\bibitem[Zhou et~al.(2026)Zhou, Ma, Zhou, Li, Xiang, Cheng, Chen, Zhang, Nan,
+  Ni, Wu, Pan, Zhang, Cheng, and Luo]{a260616659}
+Y.~H. Zhou, Z.~M. Ma, Y.~J. Zhou, Y.~T. Li, H.~X. Xiang, Y.~M. Cheng, T.~L.
+  Chen, K.~J. Zhang, Z.~H. Nan, J.~H. Ni, Z.~Wu, Q.~Y. Pan, S.~Zhang, S.~Cheng,
+  and M.~Y. Luo.
+\newblock {FraudSMSWalker: Benchmarking Agentic Large Language Models for
+  SMS-to-Webpage Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2606.16659}, 2026.
+
+\bibitem[Zola et~al.(2026)Zola, Muñoz, Venturi, and Gil]{a260121446}
+Francesco Zola, Lucia Muñoz, Andrea Venturi, and Amaia Gil.
+\newblock {Synthetic Pattern Generation and Detection of Financial Activities
+  using Graph Autoencoders}.
+\newblock \emph{arXiv preprint arXiv:2601.21446}, 2026.
+
+\bibitem[Zuo et~al.(2026)Zuo, He, Wu, and Cheng]{a260528524}
+Zhixing Zuo, Huilin He, Jiasheng Wu, and Dawei Cheng.
+\newblock {Let Relations Speak: An End-to-End LLM-GNN Soft Prompt Framework for
+  Fraud Detection}.
+\newblock \emph{arXiv preprint arXiv:2605.28524}, 2026.
+
+\end{thebibliography}

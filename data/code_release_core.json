@@ -1,0 +1,330 @@
+{
+ "own": [
+  [
+   "2601.19684",
+   "https://huggingface.co/datasets/emunah/authentication",
+   "ded answer. Your task is to determine whether the user\u2019s answer should be accepted. Do not grade based on exact wording. Evaluate the meaning of the a"
+  ],
+  [
+   "2602.17842",
+   "https://github.com/finos-labs/dtcch-2025-OpenAML",
+   "into a single class, providing an additional perspective on the expressiveness and robustness of the engineered feature space. To facilitate reproduci"
+  ],
+  [
+   "2602.23599",
+   "https://github.com/RMIT-BDSL/Blockchain-Anomaly-Detection",
+   "\"ltx_note ltx_role_footnote\"> 1 1 1 Our code is here: https://github.com/RMIT-BDSL/Blockchain-Anomaly-Detection . 3.9 Evaluation <"
+  ],
+  [
+   "2603.01863",
+   "https://github.com/mntijn/Tide",
+   "section\"> 4.6.4. Availability The Tide data generation framework is open-source and publicly available at https://github.com/mntijn/Tide . 4.7. Refere"
+  ],
+  [
+   "2604.01315",
+   "https://github.com/mhaseebtariq/redirect",
+   "hniques, particularly in terms of efficiency and real-world applicability. For validation, we used the real (open source) Libra dataset and the recent"
+  ],
+  [
+   "2604.02899",
+   "https://github.com/mhaseebtariq/exstraqt",
+   "\"abstract1.1.11\" class=\"ltx_text ltx_font_bold\">8% for one of the synthetic datasets. We also claim that our framework could seamlessly complement exi"
+  ],
+  [
+   "2604.12329",
+   "https://github.com/msy0513/UniDetect",
+   "ment in F 1 F_{1} over existing methods. The dataset and source code are available in https://github.com/msy0513/UniDetect . Keywords: Cryptocurrency,"
+  ],
+  [
+   "2604.14235",
+   "https://github.com/vidahee/DPF-GFD",
+   "gn enables more discriminative and stable node representations in highly heterophilous and imbalanced fraud graphs. Comprehensive experiments on four "
+  ],
+  [
+   "2604.17420",
+   "https://github.com/chaos-max/TransXion",
+   "paradigms, TransXion yields substantially lower detection performance than widely used benchmarks, demonstrating increased difficulty and realism. Tra"
+  ],
+  [
+   "2604.20652",
+   "https://github.com/npowdthavee/ai.financial.advisor",
+   "ptive finding. All analyses were conducted in Python using the statsmodels and scipy libraries; analysis code and data are available at the OSF regist"
+  ],
+  [
+   "2604.21093",
+   "https://github.com/bhavana3/travel-fraud-graphs",
+   "_paragraph\">Reproducibility. The full generator source code is released under MIT license at https://github.com/bhavana3/travel-fraud-graphs . Pre-gen"
+  ],
+  [
+   "2604.22096",
+   "https://github.com/GeoffreyWang1117/fraud-detection-chain",
+   "for enterprises where audit integrity is critical\u2014and where a single undetected fraud can cost millions\u2014these costs represent a worthwhile investment "
+  ],
+  [
+   "2604.23494",
+   "https://github.com/git-disl/EllipticPlusPlus",
+   "iewed all AI-assisted prose for accuracy. Data Availability The Elliptic++ dataset is publicly available at https://github.com/git-disl/EllipticPlusPl"
+  ],
+  [
+   "2605.18913",
+   "https://github.com/nasiruddinstudents-ctrl/SCAFDS-Fraud-Detection",
+   "AI Researcher Taskimpetus Inc., Los Angeles, CA 90020, USA ORCID: 0009-0009-0990-4616 | ResearcherID: PNG-1200-2026 Email: <redacted>@westcliff.edu P"
+  ],
+  [
+   "2605.20032",
+   "https://github.com/CampanulaBells/CAMERA",
+   "ourage modeling dominant benign patterns, thereby enabling reliable unsupervised detection of camouflaged fraudsters. Experiments on 4 challenging dat"
+  ],
+  [
+   "2605.26135",
+   "https://github.com/venkat15vk/silif-anomaly-detection",
+   "em> improve over plain IF, and we characterize the conditions that distinguish the two outcomes. The paper presents SilIF as a tunable, easy-to-deploy"
+  ],
+  [
+   "2606.08146",
+   "https://github.com/yichenC1c/SAGE",
+   "proves F1 by an average of 40.86 % 40.86\\% over baselines. The code is available at https://github.com/yichenC1c/SAGE . 1 Introduction <p id=\"S1.p1.1"
+  ],
+  [
+   "2606.28134",
+   "https://github.com/llmllmllm/ADC-GNN",
+   "-fg-color:#000000;\">Additional analyses on split stability, training ratios, oversampling alternatives, module-level ablations, diffusion schedules, a"
+  ],
+  [
+   "2607.09528",
+   "https://github.com/tsai-unb/MetaFraud",
+   "TSAI-MetaFraud: A Benchmark Dataset for Financial Fraud Transaction and Behavioral Risk Detection in Metaverse Ecosystems Thanks: Dataset available at"
+  ],
+  [
+   "2607.19259",
+   "https://github.com/jdonadio/FSFraud",
+   "The Dechow model 13 , as implemented in our study, incorporates the following features, based on the implementation from https://github.com/jdonadio/F"
+  ],
+  [
+   "2607.19266",
+   "https://github.com/rahil1303/auditable-fraud-investigation.git",
+   "tection: Combining Graph Features, Model Explanations, and Agentic Case Investigation\" class=\"ltx_ref\"> 3.1 . The implementation, experiment configura"
+  ],
+  [
+   "2607.21449",
+   "https://github.com/EpameinondasDouros/QFL-Fraud-Detection",
+   "id=\"Sx1\" class=\"ltx_section\"> Data and Code Availability The code developed for this paper is publicly available at https://github.com/EpameinondasDou"
+  ],
+  [
+   "2608.03063",
+   "https://github.com/125jx/SeqLLM.git",
+   "utperforms the strong User-LLM baseline by up to 32% relative Recall@5 while retaining markedly stronger language ability. On the RecIF benchmark, Seq"
+  ],
+  [
+   "2608.15718",
+   "https://github.com/muf148/quantum-kmeans-fraud",
+   "2> The dataset is publicly available from OpenML (ID 1597) and Kaggle. All code required to reproduce the experiments, figures and tables, including t"
+  ],
+  [
+   "2608.15768",
+   "https://github.com/Picard1701ent/ProtoCP.git",
+   "Experiments on four fraud benchmarks (YelpChi, S-FFSD, FTFD, and BankSim) show that ProtoCP achieves the target coverage with consistently smaller pre"
+  ],
+  [
+   "2601.01392",
+   "https://anonymous.4open.science/r/SAFE-QAQ",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2601.13581",
+   "https://anonymous.4open.science/r/ScriptMind-8D48",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2602.15773",
+   "https://anonymous.4open.science/r/CONAN-IMPL-34CE",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2605.01207",
+   "https://anonymous.4open.science/r/PhishEye-3CEE",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2606.16659",
+   "https://anonymous.4open.science/w/FraudMessageWalker-Bench",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2608.15177",
+   "https://anonymous.4open.science/r/FinFraudBench-B002",
+   "anonymous review mirror advertised in paper"
+  ],
+  [
+   "2508.02283",
+   "https://github.com/boabangf/Efficient-Focal-Loss-Function-for-Insurance-Fraud-Prediction",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2509.03860",
+   "https://anonymous.4open.science/r/KGBERT4ETH-0BB5",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2509.03939",
+   "https://github.com/lmae4eth/LMAE4Eth",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2509.09127",
+   "https://github.com/knamdar/IMI_BigData_AI_Hub_Competition_2023_2024",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2509.25410",
+   "https://github.com/MarazMia/Theme-Threat-Research-101",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2510.05676",
+   "https://github.com/VerbekeLab/GBDT_Graphs",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2510.06211",
+   "https://github.com/Anastasiou-Andreas/TenSeg",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2510.10102",
+   "https://github.com/WeChatPay-Pretraining/PANTHER",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2510.17848",
+   "https://github.com/Connector-Tool/RiskTagger",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2510.12652",
+   "https://github.com/0xllssFF/PromoGuardian",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2511.15434",
+   "https://github.com/sbaresearch/benchmarking-SLMs",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2512.06555",
+   "https://anonymous.4open.science/r/scam-analyzer-B754",
+   "2025 own-artifact candidate (context/early-position)"
+  ],
+  [
+   "2512.18133",
+   "https://github.com/AI4Risk/antifraud",
+   "2025 own-artifact candidate (context/early-position)"
+  ]
+ ],
+ "ref_only": [
+  "2601.01392",
+  "2601.05578",
+  "2601.06774",
+  "2601.07276",
+  "2601.11073",
+  "2601.12839",
+  "2601.13581",
+  "2601.17935",
+  "2601.21446",
+  "2601.22426",
+  "2601.22579",
+  "2601.22949",
+  "2602.02641",
+  "2602.06955",
+  "2603.13237",
+  "2602.15773",
+  "2603.06632",
+  "2602.24223",
+  "2603.13290",
+  "2603.01874",
+  "2603.06671",
+  "2603.03106",
+  "2603.06473",
+  "2603.11358",
+  "2603.13014",
+  "2603.13566",
+  "2603.13617",
+  "2603.19314",
+  "2603.14592",
+  "2603.16080",
+  "2603.23584",
+  "2603.26290",
+  "2605.16268",
+  "2604.07952",
+  "2604.13125",
+  "2604.12241",
+  "2605.05215",
+  "2604.19514",
+  "2604.21789",
+  "2604.23437",
+  "2607.19350",
+  "2605.01207",
+  "2605.02502",
+  "2605.07383",
+  "2605.10522",
+  "2605.11232",
+  "2605.12243",
+  "2605.17039",
+  "2605.17245",
+  "2605.17891",
+  "2605.20157",
+  "2605.21164",
+  "2605.25442",
+  "2605.26040",
+  "2605.27557",
+  "2605.28524",
+  "2605.29272",
+  "2605.31257",
+  "2606.00672",
+  "2607.01257",
+  "2606.08345",
+  "2606.10393",
+  "2606.16659",
+  "2606.17555",
+  "2607.09704",
+  "2606.24523",
+  "2606.25007",
+  "2606.28002",
+  "2606.28048",
+  "2607.00477",
+  "2607.04184",
+  "2607.07751",
+  "2607.09641",
+  "2607.10131",
+  "2607.10317",
+  "2607.13078",
+  "2607.11107",
+  "2607.11212",
+  "2607.11707",
+  "2607.14686",
+  "2607.17353",
+  "2607.17586",
+  "2607.18869",
+  "2607.23075",
+  "2608.02168",
+  "2608.15177",
+  "2608.15447",
+  "2608.17355"
+ ],
+ "none": [
+  "2601.06241",
+  "2601.06800",
+  "2601.22800",
+  "2604.19755",
+  "2605.21490",
+  "2604.14231",
+  "2608.07471",
+  "2604.24590",
+  "2605.12782",
+  "2605.18844",
+  "2606.16663",
+  "2606.18444",
+  "2606.26189",
+  "2607.18616"
+ ]
+}

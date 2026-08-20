@@ -1,0 +1,100 @@
+{
+ "2508.06574": {
+  "id": "2508.06574",
+  "url": "https://colab.research.google.com/drive/1eIWYQbhuCgcaQ6p4JZJJ2BZhF6cQOC-z",
+  "evidence": "The implementation is publicly available at: https://colab.research.google.com/drive/1eIWYQbhuCgcaQ6p4JZJJ2BZhF6cQOC-z",
+  "http_status": 200,
+  "status": "resolves_uninspectable",
+  "body_len": 94973
+ },
+ "2509.00931": {
+  "id": "2509.00931",
+  "url": "https://github.com/DavidHirnschall/logsig-bayesian-gan",
+  "evidence": "Codes for reproducing the results and figures for this paper are available on https://github.com/DavidHirnschall/logsig-bayesian-gan",
+  "http_status": 200,
+  "n_files": 10,
+  "n_source_files": 8,
+  "env_files": [],
+  "status": "cloned"
+ },
+ "2509.11595": {
+  "id": "2509.11595",
+  "url": "https://doi.org/10.5281/zenodo.16736515",
+  "evidence": "release the dataset (Version 1.0, https://doi.org/10.5281/zenodo.16736515), to advance reproducible and regulation-conscious AML experimentation",
+  "http_status": 200,
+  "status": "resolves_uninspectable",
+  "body_len": 114498
+ },
+ "2511.00047": {
+  "id": "2511.00047",
+  "url": null,
+  "evidence": "We provide an open-source code implementation for applying DynBERG to other dynamic graph anomaly detection problems in financial and other domains.",
+  "status": "no_url_in_text"
+ },
+ "2511.01746": {
+  "id": "2511.01746",
+  "url": "https://github.com/wilsonchang17/adversarialscam_dataset",
+  "evidence": "Available: https://github.com/wilsonchang17/adversarialscam_dataset",
+  "http_status": 200,
+  "n_files": 3,
+  "n_source_files": 0,
+  "env_files": [],
+  "status": "cloned"
+ },
+ "2603.13617": {
+  "id": "2603.13617",
+  "url": null,
+  "evidence": "Code for data generation and FL with NVIDIA FLARE is available55 5 https://nvidia.github.io/NVFlare/research/fsi-fraud-detection.",
+  "status": "no_url_in_text"
+ },
+ "2604.13125": {
+  "id": "2604.13125",
+  "url": "https://github.com/bhavana3/synthetic-data-experiments",
+  "evidence": "is released as open source at https://github.com/bhavana3/synthetic-data-experiments",
+  "http_status": 200,
+  "n_files": 24,
+  "n_source_files": 15,
+  "env_files": [
+   "requirements.txt"
+  ],
+  "status": "cloned"
+ },
+ "2604.24590": {
+  "id": "2604.24590",
+  "url": "https://github.com/lidialosavio-dotcom/crypto_fraud_stGNN",
+  "evidence": "Our code and data are publicly available at https://github.com/lidialosavio-dotcom/crypto_fraud_stGNN.",
+  "http_status": 200,
+  "n_files": 25,
+  "n_source_files": 16,
+  "env_files": [
+   "environment.yml"
+  ],
+  "status": "cloned"
+ },
+ "2605.25442": {
+  "id": "2605.25442",
+  "url": "https://huggingface.co/nitishshukla/demorphing_model_weights/",
+  "evidence": "Code, embeddings, evaluation scripts, and pretrained models will be released at https://huggingface.co/nitishshukla/demorphing_model_weights/.",
+  "http_status": 200,
+  "n_files": 24,
+  "n_source_files": 1,
+  "env_files": [],
+  "status": "cloned"
+ },
+ "2607.18869": {
+  "id": "2607.18869",
+  "url": "https://figshare.com/s/e01b691346bb352701e5",
+  "evidence": "Our replication package is available online: https://figshare.com/s/e01b691346bb352701e5",
+  "http_status": 202,
+  "status": "resolves_uninspectable",
+  "body_len": 0
+ },
+ "2608.17355": {
+  "id": "2608.17355",
+  "url": "https://osf.io/9s3j2/overview",
+  "evidence": "The implementation of FlowShield is available at https://osf.io/9s3j2/overview",
+  "http_status": 200,
+  "status": "resolves_uninspectable",
+  "body_len": 4207
+ }
+}

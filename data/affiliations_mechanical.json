@@ -1,0 +1,1927 @@
+{
+ "2508.02283": {
+  "verdict": "academic",
+  "domains": [
+   "torontomu.ca"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Francis Boabang Thanks: Department of Mathematics, Toronto Metropolitan University, Toronto, Canada. Corresponding author: <redacted>@torontomu.ca Samuel Asante Gyamerah 1 1 footnotemark: 1 "
+ },
+ "2508.06574": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Fatemeh Moradi Affiliation: Faculty of Engineering Isfahan (Khorasgan) Branch, Islamic Azad University Isfahan, Iran Mehran Tarif Affiliation: Department of Computer Science University of Verona Verona, Italy Mohammadhossein Homaei Affiliation: Media Engineering Group University of Extremadura C\u00e1ceres, Spain "
+ },
+ "2508.09237": {
+  "verdict": "industry",
+  "domains": [],
+  "signals": [
+   "industry"
+  ],
+  "block": "Luigi D\u2019Amico Affiliation: Multiverse Computing, Parque Cientifico y Tecnol\u00f3gico de Gipuzkua, Paseo de Miram\u00f3n, 170 3 \u2218 {}^{\\,\\circ} Planta, 20014 Donostia / San Sebasti\u00e1n, Spain Daniel De Rosso Affiliation: Multiverse Computing, Parque Cientifico y Tecnol\u00f3gico de Gipuzkua, Paseo de Miram\u00f3n, 170 3 \u2218 {}^{\\,\\circ} Planta, 20014 Donostia / San Sebasti\u00e1n, Spain Ninad Dixit Affiliation: Multiverse Computing, Parque Cientifico y Tecnol\u00f3gico de Gipuzkua, Paseo de Miram\u00f3n, 170 3 \u2218 {}^{\\,\\circ} Planta, 20014 Donostia / San Sebasti\u00e1n, Spain Raul Salles de Padua Affiliation: Multiverse Computing, Parque "
+ },
+ "2508.09765": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2508.11021": {
+  "verdict": "academic",
+  "domains": [
+   "ad.unc.edu",
+   "columbia.edu",
+   "duke.edu",
+   "gmail.com",
+   "ma.iitr.ac.in",
+   "nyu.edu",
+   "scam.ai",
+   "wisc.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zisheng Liang * Affiliation: Duke University, <redacted>@duke.edu Kidus Zewde * Affiliation: Scam.ai, kidus.zewde/<redacted>@scam.ai Rudra Pratap Singh * Affiliation: Indian Institute of Technology, Roorkee, p_dchetan/<redacted>@ma.iitr.ac.in Disha Patil * Affiliation: Indian Institute of Technology, Roorkee, p_dchetan/<redacted>@ma.iitr.ac.in Zexi Chen * Affiliation: New York University, <redacted>@nyu.edu Jiayu Xue * Affiliation: University of North Carolina at Chapel Hill <redacted>@ad.unc.edu Yao Yao * Affiliation: University of Wisconsin Madison, yyao39/<redacted>@wisc.edu Yifei Chen * Affiliation: Col"
+ },
+ "2508.12641": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yasaman Samadi Hai Dong Xiaoyu Xia Thanks: All authors are with the School of Computing Technologies, RMIT University, Melbourne, VIC, Australia. Thanks: Manuscript received July 10, 2025. "
+ },
+ "2508.14699": {
+  "verdict": "academic",
+  "domains": [
+   "cxnpl.com",
+   "data61.csiro.au",
+   "sydney.edu.au"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Jan Lum Fok a,b , Qingwen Zeng a ,Shiping Chen c , Oscar Fawkes b , Huaming Chen a Affiliation: a The University of Sydney, Australia Affiliation: b Constantinople, Australia Affiliation: c CSIRO, Australia Affiliation: <redacted>@cxnpl.com, {qingwen.zeng, huaming.chen}@sydney.edu.au, <redacted>@data61.csiro.au, <redacted>@cxnpl.com "
+ },
+ "2508.16915": {
+  "verdict": "academic",
+  "domains": [
+   "aiub.edu",
+   "stud.kuet.ac.bd",
+   "usc.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Sadman Mohammad Nasif <redacted>@stud.kuet.ac.bd Md Abrar Jahin <redacted>@usc.edu M. F. Mridha <redacted>@aiub.edu organization=Department of Computer Science Engineering, Khulna University of Engineering Technology (KUET), city=Khulna, postcode=9203, country=Bangladesh organization=Thomas Lord Department of Computer Science, Viterbi School of Engineering, University of Southern California, city=Los Angeles, state=CA, postcode=90089, country=USA organization=Department of Computer Science, American International University-Bangladesh (AIUB), city=Dhaka, postcode=1229, country=Bangladesh "
+ },
+ "2508.20829": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zeyue Zhang Affiliation: School of Statistics Affiliation: Renmin University of China Lin Song Affiliation: School of Statistics Affiliation: Renmin University of China Erkang Bao Affiliation: School of Statistics Affiliation: Renmin University of China Xiaoling Lu Affiliation: School of Statistics Affiliation: Renmin University of China Xinyue Wang Thanks: Corresponding author. Affiliation: School of Statistics Affiliation: Renmin University of China "
+ },
+ "2508.21366": {
+  "verdict": "academic",
+  "domains": [
+   "nyu.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Nouhaila Innan 1,2 , Akshat Singh 3 , Muhammad Shafique 1,2 Affiliation: 1 eBRAIN Lab, Division of Engineering, New York University Abu Dhabi (NYUAD), Abu Dhabi, UAE 2 Center for Quantum and Topological Systems (CQTS), NYUAD Research Institute, NYUAD, Abu Dhabi, UAE 3 New York University Tandon School of Engineering, New York, US { \\{ nouhaila.innan, akshat.singh, muhammad.shafique } \\} @nyu.edu "
+ },
+ "2509.00931": {
+  "verdict": "academic",
+  "domains": [
+   "wu.ac.at"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "David Hirnschall Affiliation: Institute for Statistics and Mathematics Vienna University of Economics and Business Welthandelsplatz 1, 1020 Vienna, Austria <redacted>@wu.ac.at "
+ },
+ "2509.03260": {
+  "verdict": "academic",
+  "domains": [
+   "ewha.ac.kr",
+   "gmail.com",
+   "kumoh.ac.kr"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Minjung Park Affiliation: Department of Business Administration Kumoh National Institute of Technology Gumi, Republic of Korea <redacted>@kumoh.ac.kr Gyuyeon Na Affiliation: AI and Business Analytics Ewha Womans University Seoul, Republic of Korea <redacted>@ewha.ac.kr Soyoun Kim Affiliation: AI and Business Analytics Ewha Womans University Seoul, Republic of Korea <redacted>@ewha.ac.kr Sunyoung Moon Affiliation: AI and Business Analytics Ewha Womans University Seoul, Republic of Korea <redacted>@gmail.com HyeonJeong Cha Affiliation: AI and Business Analytics Ewha Womans University Seoul, Republic"
+ },
+ "2509.05362": {
+  "verdict": "academic",
+  "domains": [
+   "miners.utep.edu",
+   "siu.edu",
+   "utep.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Ismail Hossain Affiliation: University of Texas at El Paso, TX, USA, 79902School of Computing Sai Puppala Affiliation: Southern Illinois University Carbondale, IL, USA, 62901 {ihossain, malam10}@miners.utep.edu, <redacted>@siu.edu, <redacted>@utep.edu Website: https://supreme-lab.github.io/ai-in-the-loop/ Md Jahangir Alam Affiliation: University of Texas at El Paso, TX, USA, 79902School of Computing Sajedul TalukderComputer Science Affiliation: University of Texas at El Paso, TX, USA, 79902School of Computing "
+ },
+ "2509.03860": {
+  "verdict": "academic",
+  "domains": [
+   "hrbeu.edu.cn",
+   "mails.ucas.ac.cn",
+   "xidian.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yifan Jia Ye Tian Liguo Zhang Yanbin Wang* Jianguo Sun* Liangliang Song Thanks: (* Corresponding author: Yanbin Wang, Jianguo Sun.) Thanks: Yifan Jia is with the Yantai Research Institute, Harbin Engineering University, Yantai 264000, China (e-mail:<redacted>@hrbeu.edu.cn). Ye Tian, Liangliang Song and Jianguo Sun are with the Hangzhou Research Institute, Xidian University, Hangzhou 311231, China (e-mail:<redacted>@xidian.edu.cn;<redacted>@xidian.edu.cn;<redacted>@xidian.edu.cn). Liguo Zhang is with the College of Computer Science and Technology, Harbin Engineering University, Harbin 150001, china (e-mail:z"
+ },
+ "2509.03939": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "hrbeu.edu.cn",
+   "mails.ucas.ac.cn",
+   "xidian.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yifan Jia Yanbin Wang* Jianguo Sun* Ye Tian Peng Qian Thanks: * Corresponding author: Yanbin Wang and Jianguo Sun. Thanks: Yifan Jia is with the Yantai Research Institute, Harbin Engineering University, Yantai 264000, China (e-mail:<redacted>@hrbeu.edu.cn). Jianguo Sun and Ye Tian are with the Hangzhou Research Institute, Xidian University, Hangzhou 311231, China (e-mail:<redacted>@xidian.edu.cn;<redacted>@xidian.edu.cn). Yanbin Wang and Peng Qian are with the College of Computer Science, Zhejiang University, Hangzhou 310058, China (e-mail:<redacted>@mails.ucas.ac.cn;<redacted>@gmail.com). "
+ },
+ "2509.08380": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Prathamesh Vasudeo Naik Naresh Kumar Dintakurthi Zhanghao Hu Yue Wang Robby Qiu "
+ },
+ "2509.08493": {
+  "verdict": "mixed",
+  "domains": [
+   "gmail.com",
+   "ucdenver.edu",
+   "uncw.edu"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Hossein Siadati \u2217 , Haadi Jafarian \u2020 , Sima Jafarikhah \u2021 \u2217 AI Research, Cybera Global Inc./ UNCW, Wilmington, USA <redacted>@gmail.com \u2020 Department of Computer Science and Engineering, UC Denver, USA <redacted>@ucdenver.edu \u2021 Department of Computer Science, UNCW, Wilmington, USA <redacted>@uncw.edu "
+ },
+ "2509.09127": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.09928": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.12255": {
+  "verdict": "unclear",
+  "domains": [
+   "natwest.com"
+  ],
+  "signals": [],
+  "block": "1 st Mihir Tare Affiliation: NatWest AI Research NatWest Group London, UK <redacted>@natwest.com 2 nd Clemens Rattasits Affiliation: NatWest AI Research NatWest Group London, UK <redacted>@natwest.com 3 rd Yiming Wu Affiliation: NatWest AI Research NatWest Group London, UK <redacted>@natwest.com 4 th Euan Wielewski Affiliation: NatWest AI Research NatWest Group Edinburgh, UK <redacted>@natwest.com "
+ },
+ "2509.12262": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.10715": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Anthony Bonato 1 Thanks: Supported by an NSERC Discovery Grant. Adam Szava 1 "
+ },
+ "2509.11595": {
+  "verdict": "academic",
+  "domains": [
+   "griffith.edu.au"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Sabin Huda Corresponding author: Corresponding author. Email : <redacted>@griffith.edu.au (Sabin Huda). Preprint (Version 1, 15 September 2025). Under review in Expert Systems with Applications. The content may change before formal publication. Address: School of Information and Communication Technology, Griffith University, QLD Australia Ernest Foo Address: School of Information and Communication Technology, Griffith University, QLD Australia Zahra Jadidi Address: School of Information and Communication Technology, Griffith University, QLD Australia MA Hakim Newton Address: School of Information "
+ },
+ "2509.19359": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.15044": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.15493": {
+  "verdict": "academic",
+  "domains": [
+   "andrew.cmu.edu",
+   "cs.cmu.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Robson L. F. Cordeiro Affiliation: Carnegie Mellon University , Pittsburgh, PA , USA email: <redacted>@andrew.cmu.edu , Meng-Chieh Lee Affiliation: Carnegie Mellon University , Pittsburgh, PA , USA email: <redacted>@cs.cmu.edu and Christos Faloutsos Affiliation: Carnegie Mellon University , Pittsburgh, PA , USA email: <redacted>@cs.cmu.edu 2025\u00a9 , 2025; "
+ },
+ "2509.17176": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.18405": {
+  "verdict": "unclear",
+  "domains": [
+   "gmail.com",
+   "usbank.com"
+  ],
+  "signals": [],
+  "block": "Sourav Halder Thanks: Corresponding author. Email : <redacted>@usbank.com, <redacted>@gmail.com Affiliation: U.S. Bank Affiliation: Chicago, IL, USA Jinjun Tong Affiliation: U.S. Bank Affiliation: Los Angeles, CA, USA Xinyu Wu Affiliation: U.S. Bank Affiliation: Chicago, IL, USA "
+ },
+ "2509.18499": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "mason.wm.edu",
+   "ua.edu",
+   "wm.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Rachel Chung Affiliation: College of William and Mary <redacted>@mason.wm.edu, <redacted>@wm.edu Pratyush Nidhi Sharma Affiliation: The University of Alabama <redacted>@ua.edu, <redacted>@ua.edu Mikko Siponen Affiliation: The University of Alabama <redacted>@ua.edu, <redacted>@ua.edu Rohit Vadodaria Affiliation: CGI Federal <redacted>@gmail.com Luke Smith Affiliation: College of William and Mary <redacted>@mason.wm.edu, <redacted>@wm.edu September, 2025 "
+ },
+ "2509.18719": {
+  "verdict": "academic",
+  "domains": [
+   "ebay.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Bo Qu Thanks: Corresponding Author. Zhurong Wang Daisuke Yagi Affiliation: eBay, University of Chicago, Etsy <redacted>@ebay.com Zhen Xu Yang Zhao Yinan Shan Frank Zahradnik "
+ },
+ "2509.18739": {
+  "verdict": "academic",
+  "domains": [
+   "tilburguniversity.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Christos Revelas <redacted>@tilburguniversity.edu Affiliation: Otilia Boldea <redacted>@tilburguniversity.edu Affiliation: Bas J.M. Werker <redacted>@tilburguniversity.edu Affiliation: Tilburg University Affiliation: Department of Econometrics and Operations Research Affiliation: Warandelaan 2, 5037 AB Tilburg, Netherlands "
+ },
+ "2509.19032": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2509.20339": {
+  "verdict": "industry",
+  "domains": [
+   "capitalone.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Mohsen Nayebi Kerdabadi Email: <redacted>@capitalone.com William Andrew Byron Email: <redacted>@capitalone.com Xin Sun Email: <redacted>@capitalone.com Amirfarrokh Iranitalab Thanks: Corresponding author. Affiliation: <redacted>@capitalone.com Affiliation: AI Foundations, Capital One, McLean, Virginia, United States "
+ },
+ "2509.21831": {
+  "verdict": "academic",
+  "domains": [
+   "uwaterloo.ca"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Hesam Sarkhosh Affiliation: University of Waterloo <redacted>@uwaterloo.ca Uzma Maroof Affiliation: University of Waterloo <redacted>@uwaterloo.ca Diogo Barradas Affiliation: University of Waterloo <redacted>@uwaterloo.ca "
+ },
+ "2509.25245": {
+  "verdict": "academic",
+  "domains": [
+   "aui.ma",
+   "usmba.ac.ma"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Fouad Mohammed Abbou Email: <redacted>@aui.ma Affiliation: School of Science and Engineering, Al Akhawayn University, Ifrane, Morocco. Mohamed Bouhadda Email: <redacted>@usmba.ac.ma Affiliation: Engineering Sciences Laboratory,Polydisciplinary Faculty of Taza, Sidi Mohamed Ben Abdellah University, Fez, Morocco. Lamiae Bouanane Affiliation: School of Science and Engineering, Al Akhawayn University, Ifrane, Morocco. Mouna Kettani Affiliation: School of Science and Engineering, Al Akhawayn University, Ifrane, Morocco. Affiliation: Signal Systems Components Laboratory, Faculty of Sciences and T"
+ },
+ "2509.23101": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "M.Z. Haider Affiliation: Department of Software Engineering(\u00c9TS), Universit\u00e9 du Qu\u00e9bec, Canada Tayyaba Noreen Affiliation: Department of Software Engineering(\u00c9TS), Universit\u00e9 du Qu\u00e9bec, Canada M. Salman Affiliation: Department of Computer Science, SZABIST University "
+ },
+ "2509.23712": {
+  "verdict": "mixed",
+  "domains": [
+   "ed.ac.uk",
+   "glasgow.ac.uk",
+   "hsbc.com",
+   "keble.ox.ac.uk",
+   "turing.ac.uk",
+   "warwick.ac.uk"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Gholamali Aminian Affiliation: The Alan Turing Institute , London , UK email: <redacted>@turing.ac.uk , Andrew Elliott Affiliation: Glasgow University , Glasgow , UK email: <redacted>@glasgow.ac.uk , Tiger Li Affiliation: HSBC , London , UK email: <redacted>@hsbc.com , Timothy Cheuk Hin Wong Affiliation: HSBC , London , UK email: <redacted>@hsbc.com , Victor Claude Dehon Affiliation: HSBC , London , UK email: <redacted>@hsbc.com , \u0141ukasz Szpruch Affiliation: Edinburgh University , Edinburgh , UK email: <redacted>@ed.ac.uk , Carsten Maple Affiliation: Warwick University , Co"
+ },
+ "2509.25410": {
+  "verdict": "academic",
+  "domains": [
+   "syr.edu",
+   "tntech.edu",
+   "uccs.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Maraz Mia Affiliation: Department of Computer Science Tennessee Tech University Cookeville, TN, USA <redacted>@tntech.edu Mir Mehedi A. Pritom Affiliation: Department of Computer Science Tennessee Tech University Cookeville, TN, USA <redacted>@tntech.edu Tariqul Islam Affiliation: School of Information Studies Syracuse University Syracuse, NY, USA <redacted>@syr.edu Shouhuai Xu Affiliation: Department of Computer Science University of Colorado Colorado Springs Colorado Springs, CO, USA <redacted>@uccs.edu "
+ },
+ "2510.00156": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "ia.ac.cn",
+   "mails.szu.edu.cn",
+   "mais.ia.ac.cn",
+   "pku.org.cn",
+   "siat.ac.cn",
+   "sustech.edu.cn",
+   "szu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Songran Bai Affiliation: Institute of Automation, Chinese Academy of Sciences , Beijing , China email: <redacted>@mais.ia.ac.cn , Bingzhe Wu Affiliation: Shenzhen University , Shenzhen , china email: <redacted>@gmail.com , Yiwei Zhang Affiliation: Shenzhen University , Shenzhen , china email: <redacted>@mails.szu.edu.cn , Chengke Wu Affiliation: Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences , Shenzhen , china email: <redacted>@siat.ac.cn , Xiaolong Zheng Affiliation: Institute of Automation, Chinese Academy of Sciences , Beijing , China email: <redacted>@ia.ac.cn ,"
+ },
+ "2510.02165": {
+  "verdict": "academic",
+  "domains": [
+   "andrew.cmu.edu",
+   "rura.rw"
+  ],
+  "signals": [
+   "academic",
+   "public_sector"
+  ],
+  "block": "Peter Wauyo, Dalia Bwiza Carnegie Mellon University Africa Kigali, Rwanda [pwauyo, bdalia]@andrew.cmu.edu Alain Murara Rwanda Utilities Regulatory Authority <redacted>@rura.rw Edwin Mugume , Eric Umuhoza Carnegie Mellon University Africa Kigali, Rwanda [emugume, eumuhoza]@andrew.cmu.edu September 9, 1985 "
+ },
+ "2510.03819": {
+  "verdict": "academic",
+  "domains": [
+   "ieee.org"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "CHUNYI ZHANG 1 1 1 Chunyi Zhang and Qinghong Wei contributed equally to this work. QINGHONG WEI 1 1 1 Chunyi Zhang and Qinghong Wei contributed equally to this work. XIAOQI LI 2 2 2 Authors\u2019 Contact Information: Chunyi Zhang, Hainan University, Haikou, China; Qinghong Wei, Hainan University, Haikou, China; Xiaoqi Li, <redacted>@ieee.org, Hainan University, Haikou, China. "
+ },
+ "2510.05167": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2510.14991": {
+  "verdict": "academic",
+  "domains": [
+   "tntech.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Cade Houston Kennedy Affiliation: Department of Computer Science Tennessee Technological University Cookeville, USA <redacted>@tntech.edu Amr Hilal Affiliation: Department of Computer Science Tennessee Technological University Cookeville, USA <redacted>@tntech.edu Morteza Momeni Affiliation: Department of Finance Tennessee Technological University Cookeville, USA <redacted>@tntech.edu "
+ },
+ "2510.05676": {
+  "verdict": "academic",
+  "domains": [
+   "kuleuven.be"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "F\u00e9lix Vandervorst Affiliation: Data Office, Allianz Benelux Affiliation: KU Leuven Affiliation: University of Antwerp-imec Bruno Deprez Thanks: Correspondening author: <redacted>@kuleuven.be Affiliation: KU Leuven Affiliation: University of Antwerp-imec Wouter Verbeke Affiliation: KU Leuven Tim Verdonck Affiliation: University of Antwerp-imec Affiliation: KU Leuven "
+ },
+ "2510.06211": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Andreas Anastasiou Affiliation: Department of Mathematics and Statistics, University of Cyprus Affiliation: and Affiliation: Ivor Cribben Affiliation: Department of Accounting and Business Analytics, Alberta School of Business, Affiliation: University of Alberta "
+ },
+ "2510.08948": {
+  "verdict": "mixed",
+  "domains": [
+   "bjtu.edu.cn",
+   "jd.com",
+   "seu.edu.cn",
+   "zju.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Nan Lu Note: Both authors are corresponding authors. OrcID: 0009-0007-0731-4343 email: <redacted>@jd.com Affiliation: Beijing Jiaotong University , Beijing , China Affiliation: JD.com , Beijing , China , Yurong Hu OrcID: 0009-0008-8997-0543 email: <redacted>@jd.com Affiliation: JD.com , Beijing , China , Jiaquan Fang OrcID: 0009-0003-8133-831X email: <redacted>@jd.com Affiliation: JD.com , Beijing , China , Yan Liu OrcID: 0009-0005-6564-7678 email: <redacted>@jd.com Affiliation: JD.com , Beijing , China , Rui Dong OrcID: 0009-0009-1685-3028 email: <redacted>@seu.edu.cn Affiliation: Southeast Uni"
+ },
+ "2510.10102": {
+  "verdict": "mixed",
+  "domains": [],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Guilin Li Affiliation: WeChat Pay, Tencent Yun Zhang Affiliation: WeChat Pay, Tencent Xiuyuan Chen Affiliation: [5pt] Shanghai Jiao Tong University Chengqi Li Affiliation: [5pt] Shanghai Jiao Tong University Bo Wang Affiliation: WeChat Pay, Tencent [2pt] Linghe Kong Affiliation: [5pt] Shanghai Jiao Tong University Wenjia Wang Affiliation: [2pt] Hong Kong University of Science and Technology (Guangzhou) Weiran Huang Affiliation: [5pt] Shanghai Jiao Tong University Matthias Hwai Yong Tan Affiliation: [2pt] Shanghai Innovation Institute City University of Hong Kong "
+ },
+ "2510.17848": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Dan Lin Yanli Ding Weipeng Zou Jiajing Wu Zhiyin Wu Affiliation: Jiachi Chen, Xiapu Luo, Zibin Zheng, "
+ },
+ "2510.12652": {
+  "verdict": "mixed",
+  "domains": [
+   "comp.nus.edu.sg",
+   "illinois.edu",
+   "meituan.com",
+   "pku.edu.cn",
+   "stu.pku.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Shaofei Li 2 , Xiao Han 2 , Ziqi Zhang 3 , Minyao Hua 4 , Shuli Gao 4 , Zhenkai Liang 5 , Yao Guo 2 , Xiangqun Chen 2 , Ding Li 2 1 Affiliation: 2 Key Laboratory of High-Confidence Software Technologies (MOE), School of Computer Science, Peking University 3 University of Illinois Urbana-Champaign, 4 Meituan, 5 National University of Singapore <redacted>@pku.edu.cn, <redacted>@stu.pku.edu.cn, <redacted>@illinois.edu {huaminyao,gaoshuli}@meituan.com, <redacted>@comp.nus.edu.sg {yaoguo, cherry, ding_li}@pku.edu.cn, 1 Corresponding Author "
+ },
+ "2510.13205": {
+  "verdict": "academic",
+  "domains": [
+   "brocku.ca",
+   "sfu.ca"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Amirhossein Mozafari \u2217 Affiliation: School of Computing Science Simon Fraser University Burnaby, Canada <redacted>@sfu.ca Kourosh Hashemi Affiliation: School of Computing Science Simon Fraser University Burnaby, Canada <redacted>@sfu.ca Erfan Shafagh Affiliation: School of Computing Science Simon Fraser University Burnaby, Canada <redacted>@sfu.ca Soroush Motamedi Affiliation: School of Computing Science Simon Fraser University Burnaby, Canada <redacted>@sfu.ca Azar Taheri Tayebi Affiliation: Department of Computer Science Brock University Ontario, Canada <redacted>@brocku.ca Moh"
+ },
+ "2510.18493": {
+  "verdict": "academic",
+  "domains": [
+   "comp.polyu.edu.hk",
+   "connect.polyu.hk",
+   "eduhk.hk",
+   "polyu.edu.hk"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Kangzhong Wang Affiliation: The Hong Kong Polytechnic University , Hong Kong , China email: <redacted>@connect.polyu.hk , Zitong Shen Affiliation: The Hong Kong Polytechnic University , Hong Kong , China email: <redacted>@connect.polyu.hk , Youqian Zhang Note: Corresponding author. Affiliation: The Hong Kong Polytechnic University , Hong Kong , China email: <redacted>@polyu.edu.hk , Michael MK Cheung Affiliation: The Hong Kong Polytechnic University , Hong Kong , China email: <redacted>@polyu.edu.hk , Xiapu Luo Affiliation: The Hong Kong Polytechnic University , Hong Kon"
+ },
+ "2510.19957": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2511.00047": {
+  "verdict": "academic",
+  "domains": [
+   "goa.bits-pilani.ac.in",
+   "unsw.edu.au"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Omkar Kulkarni Email: <redacted>@goa.bits-pilani.ac.in Affiliation: Affiliation: Department of Economics and Finance, BITS Pilani K.K. Birla Goa Campus, Goa, 403726, India Rohitash Chandra Email: <redacted>@unsw.edu.au Affiliation: Affiliation: April 2024 "
+ },
+ "2511.01746": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Chen-Wei Chang 1 , Shailik Sarkar 1 , Hossein Salemi 2 , Hyungmin Kim 1 , Shutonu Mitra 1 , Hemant Purohit 2 , Fengxiu Zhang 3 , Michin Hong 4 , Jin-Hee Cho 1 , Chang-Tien Lu 1 Affiliation: 1 Department of Computer Science, Virginia Tech, USA Affiliation: 2 Department of Information Sciences and Technology, 3 School of Policy and Government, George Mason University, USA Affiliation: 4 School of Social Work, Indiana University, USA "
+ },
+ "2511.15434": {
+  "verdict": "academic",
+  "domains": [
+   "sba-research.org"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Georg Goldenits Email: <redacted>@sba-research.org Corresponding author: Corresponding author Affiliation: SBA Research gGmbH, Floragasse 7/5.OG, Vienna, 1040, Vienna, Austria Philip K\u00f6nig Affiliation: University of Vienna, Universit\u00e4tsring 1, Vienna, 1010, Vienna, Austria Sebastian Raubitzek Affiliation: SBA Research gGmbH, Floragasse 7/5.OG, Vienna, 1040, Vienna, Austria Andreas Ekelhart Affiliation: SBA Research gGmbH, Floragasse 7/5.OG, Vienna, 1040, Vienna, Austria Affiliation: University of Vienna, Universit\u00e4tsring 1, Vienna, 1010, Vienna, Austria "
+ },
+ "2511.15764": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.02534": {
+  "verdict": "academic",
+  "domains": [
+   "mail.sysu.edu.cn",
+   "mail2.sysu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Guang Li Affiliation: Sun yat-sen University , Guangzhou , China email: <redacted>@mail2.sysu.edu.cn , Litong Sun Affiliation: Sun yat-sen University , Guangzhou , China email: <redacted>@mail2.sysu.edu.cn , Jieying Zhou Affiliation: Sun yat-sen University , Guangzhou , China email: <redacted>@mail.sysu.edu.cn and Weigang Wu Affiliation: Sun yat-sen University , Guangzhou , China email: <redacted>@mail.sysu.edu.cn "
+ },
+ "2512.02726": {
+  "verdict": "academic",
+  "domains": [
+   "dfki.de"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Md Abdul Kadir Affiliation: German Research Center for Artificial Intelligence (DFKI), Saarbr\u00fccken, Germany Affiliation: Oldenburg University, Oldenburg, Germany Sai Suresh Macharla Vasu Thanks: Equal contribution. Affiliation: German Research Center for Artificial Intelligence (DFKI), Saarbr\u00fccken, Germany Affiliation: Saarland University, Saarbr\u00fccken, Germany {abdul.kadir, sai_suresh.macharla_vasu, sidharth.nair, daniel.sonntag}@dfki.de Sidharth S. Nair 1 1 footnotemark: 1 Affiliation: German Research Center for Artificial Intelligence (DFKI), Saarbr\u00fccken, Germany Affiliation: Saarland Univer"
+ },
+ "2512.03696": {
+  "verdict": "academic",
+  "domains": [
+   "alum.sharif.edu",
+   "shahed.ac.ir"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Mohammad DoostDepartment of Electrical EngineeringSharif University of TechnologyTehran, Iran <redacted>@alum.sharif.edu Mohammad ManthouriDepartment of Electrical and Electronic EngineeringShahed UniversityTehran, Iran <redacted>@shahed.ac.ir "
+ },
+ "2512.06240": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.06555": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Arush Sachdeva 1 Rajendraprasad Saravanan 1 Gargi Sarkar 1 * Kavita Vemuri Sandeep Kumar Shukla organization=International Institute of Information Technology Hyderabad, addressline=Gachibowli, city=Hyderabad, postcode=500032, country=India "
+ },
+ "2512.06648": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.06925": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.12174": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Minfeng Qi 1 , Qin Wang 2 , Ruiqiang Li 3 , Tianqing Zhu 1 , Shiping Chen 2 Affiliation: 1 City University of Macau | | 2 CSIRO Data61 | | 3 University of Wollongong "
+ },
+ "2512.12689": {
+  "verdict": "academic",
+  "domains": [
+   "etu.univh2c.ma",
+   "nyu.edu",
+   "univh2c.ma"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Mansour El Alami 1 , Adam Innan 1 , Nouhaila Innan 2,3 , Muhammad Shafique 2,3 , and Mohamed Bennai 1 Affiliation: 1 Quantum Physics and Spintronic Team, LPMC, Faculty of Sciences Ben M\u2019sick, Hassan II University of Casablanca, Morocco 2 eBRAIN Lab, Division of Engineering, New York University Abu Dhabi (NYUAD), Abu Dhabi, UAE 3 Center for Quantum and Topological Systems (CQTS), NYUAD Research Institute, NYUAD, Abu Dhabi, UAE <redacted>@etu.univh2c.ma, <redacted>@etu.univh2c.ma, <redacted>@nyu.edu, <redacted>@nyu.edu, <redacted>@univh2c.ma "
+ },
+ "2512.13040": {
+  "verdict": "mixed",
+  "domains": [],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Xuwei Tan Thanks: Work done during internship at Coinbase. This paper contains the author\u2019s personal opinions and does not constitute a company policy or statement. These opinions are not endorsed by or affiliated with Coinbase, Inc. or its subsidiaries. Affiliation: The Ohio State University Affiliation: Coinbase, Inc. Yao Ma Affiliation: Coinbase, Inc. Xueru Zhang Affiliation: The Ohio State University "
+ },
+ "2512.14410": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.16037": {
+  "verdict": "academic",
+  "domains": [
+   "northeastern.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Ayush Jain Rahul Kulkarni Siyi Lin Northeastern University Northeastern University Northeastern University Boston, USA Boston, USA Boston, USA <redacted>@northeastern.edu <redacted>@northeastern.edu <redacted>@northeastern.edu "
+ },
+ "2512.17660": {
+  "verdict": "academic",
+  "domains": [
+   "niteqpuc.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Jo\u00e3o M. Neto e-mail: <redacted>@niteqpuc.com. Guilherme P. Tempor\u00e3o Affiliation: NITeQ, Electrical Engineering Department Pontif\u00edcia Universidade Cat\u00f3lica do Rio de Janeiro, Rio de Janeiro RJ 22451-900, Brazil Gustavo C. Amaral Affiliation: Quantum Technology Department, The Netherlands Organization for Applied Scientific Research, TNO, The Netherlands "
+ },
+ "2512.18133": {
+  "verdict": "mixed",
+  "domains": [
+   "outlook.com",
+   "tencent.com",
+   "tongji.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Jie Yang Note: Both authors contributed equally to this research. Affiliation: Tongji University , Shanghai , China email: <redacted>@tongji.edu.cn , Rui Zhang Affiliation: The University of New South Wales , Sydney , Australia email: <redacted>@outlook.com , Ziyang Cheng Affiliation: Tongji University , Shanghai , China email: <redacted>@tongji.edu.cn , Dawei Cheng Note: Corresponding author. Affiliation: Tongji University Shanghai Artificial Intelligence Laboratory , Shanghai , China email: <redacted>@tongji.edu.cn , Guang Yang Affiliation: Wechat Pay, Tencent Inc. , Shenzhen , China email: mecoolyang@ten"
+ },
+ "2512.19061": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Chi Liu \u00a9 none "
+ },
+ "2512.21866": {
+  "verdict": "academic",
+  "domains": [
+   "a-star.edu.sg",
+   "sc.com",
+   "student.xjtlu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yiming Qian email: <redacted>@a-star.edu.sg Affiliation: Institute of High Performance Computing, A*STAR , Singapore , Thorsten Neumann email: <redacted>@sc.com Affiliation: Standard Chartered Bank , Singapore , Xueyining Huang email: <redacted>@student.xjtlu.edu.cn Affiliation: Xi\u2019an Jiaotong\u2013Liverpool University , China , David Hardoon email: <redacted>@sc.com Affiliation: Standard Chartered Bank , Singapore , Fei Gao email: <redacted>@a-star.edu.sg Affiliation: Institute of High Performance Computing, A*STAR , Singapore , Yong Liu email: <redacted>@a-star.edu.sg Affiliation: Inst"
+ },
+ "2512.23124": {
+  "verdict": "unclear",
+  "domains": [
+   "biaotech.dev"
+  ],
+  "signals": [],
+  "block": "Paulo Fernandes Biao Affiliation: Biaotech.dev Email: <redacted>@biaotech.dev "
+ },
+ "2512.23777": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2602.23373": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2512.24888": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Qian\u2019ang Mao, Jiaxin Wang, Ya Liu, Li Zhu, Jiaman Chen, Jiaqi Yan Affiliation: Nanjing University, Nanjing, China "
+ },
+ "2601.01392": {
+  "verdict": "mixed",
+  "domains": [
+   "163.com",
+   "cse.neu.edu.cn",
+   "mails.neu.edu.cn",
+   "outlook.comdaix"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Peidong Wang Thanks: These authors contributed equally to this research. Affiliation: Northeastern University, China Zhiming Ma 1 1 footnotemark: 1 Affiliation: Northeastern University, China Affiliation: China Mobile Internet Company Ltd. Xin Dai 1 1 footnotemark: 1 Affiliation: Northeastern University, China Yongkang Liu Affiliation: Northeastern University, China Shi Feng Thanks: Corresponding author. Affiliation: Northeastern University, China Xiaocui Yang Affiliation: Northeastern University, China Wenxing Hu Affiliation: Shanghai University of Electric Power, China Zhihao Wang Affiliatio"
+ },
+ "2601.05578": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Cooper Lin Yanting Zhang Maohao Ran Affiliation: Hong Kong University of Science and Technology, Hong Kong Baptist University Wei Xue Hongwei Fan Yibo Xu Zhenglin Wan Affiliation: Imperial College London, National University of Singapore Sirui Han Yike Guo Jun Song Affiliation: Hong Kong University of Science and Technology, Hong Kong Baptist University "
+ },
+ "2601.06241": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2601.06774": {
+  "verdict": "academic",
+  "domains": [
+   "my.cityu.edu.hk",
+   "student.unsw.edu.au",
+   "uiowa.edu",
+   "uqconnect.edu.au"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Xiangzhe Yuan Affiliation: Department of Computer Science , The University of Iowa , Iowa City , America email: <redacted>@uiowa.edu , Jiajun Wang Affiliation: School of Information Systems and Technology Management , University of New South Wales , Sydney , Australia email: <redacted>@student.unsw.edu.au , Huanchen Wang Affiliation: Department of Computer Science , City University of Hong Kong , Hong Kong SAR , China email: <redacted>@my.cityu.edu.hk , Qian Wan Affiliation: Department of Computer Science , City University of Hong Kong , Hong Kong SAR , China email: <redacted>@my.cityu."
+ },
+ "2601.06800": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2601.07276": {
+  "verdict": "academic",
+  "domains": [
+   "saec.ac.in"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Karthikeyan VR Affiliation: Computer Science and Engineering SA Engineering College Chennai, India <redacted>@saec.ac.in Kavinraaj S Affiliation: Computer Science and Engineering SA Engineering College Chennai, India <redacted>@saec.ac.in Premnath S Affiliation: Computer Science and Engineering SA Engineering College Chennai, India <redacted>@saec.ac.in Mrs. J. Sangeetha M.E., (Ph.D) Affiliation: Computer Science and Engineering SA Engineering College Chennai, India <redacted>@saec.ac.in "
+ },
+ "2601.11073": {
+  "verdict": "academic",
+  "domains": [
+   "dhu.edu.cn",
+   "tongji.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Rongkun Cui OrcID: 0009-0000-9879-8775 Affiliation: School of Computer Science and Technology, Tongji University , Shanghai , China email: <redacted>@tongji.edu.cn , Nana Zhang OrcID: 0000-0002-9843-5269 Affiliation: School of Computer Science and Technology, Donghua University , Shanghai , China email: <redacted>@dhu.edu.cn , Kun Zhu Note: Corresponding author. OrcID: 0000-0002-5773-5089 Affiliation: School of Computer Science and Technology, Tongji University , Shanghai , China email: <redacted>@tongji.edu.cn and Qi Zhang OrcID: 0000-0002-1037-1361 Affiliation: School of Computer Science and Technolo"
+ },
+ "2601.12839": {
+  "verdict": "academic",
+  "domains": [
+   "ewha.ac.kr",
+   "kumoh.ac.kr"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Gyuyeon Na Thanks: These authors contributed equally to this work. Affiliation: AI and Business Analytics, Ewha Womans University, Seoul, Republic of Korea Email: <redacted>@ewha.ac.kr Minjung Park 1 1 footnotemark: 1 Affiliation: Department of Business Administration, Kumoh National Institute of Technology, Gumi, Republic of Korea Email: <redacted>@kumoh.ac.kr Soyoun Kim 1 1 footnotemark: 1 Affiliation: AI and Business Analytics, Ewha Womans University, Seoul, Republic of Korea Email: <redacted>@ewha.ac.kr Jungbin Shin Affiliation: AI and Business Analytics, Ewha Womans University, Seoul, Republic of Ko"
+ },
+ "2601.13581": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic",
+   "public_sector"
+  ],
+  "block": "Heedou Kim Affiliation: Korea University, Seoul, Republic of Korea, Affiliation: Korean National Police Agency, Seoul, Republic of Korea, Changsik Kim Affiliation: Korean National Police Agency, Seoul, Republic of Korea, Sanghwa Shin Affiliation: Inje University, Gimhae, Republic of Korea Affiliation: Co-corresponding authors. Jaewoo Kang Affiliation: Korea University, Seoul, Republic of Korea, Affiliation: Co-corresponding authors. "
+ },
+ "2601.17935": {
+  "verdict": "academic",
+  "domains": [
+   "kau.edu.sa",
+   "tamu.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Daniel Commey Matilda Nkoom Yousef Alsenani Sena G. Hounsinou and Garth V. Crosby Thanks: D. Commey and M. Nkoom are with the Dept. of Multidisciplinary Engineering, Texas A M University, College Station, TX 77843, USA (e-mail: <redacted>@tamu.edu). Thanks: Y. Alsenani is with the Dept. of Information Systems, King Abdulaziz University, Jeddah, Saudi Arabia (e-mail: <redacted>@kau.edu.sa). Thanks: S. G. Hounsinou is with the Dept. of Computer Science Cybersecurity, Metro State University, St. Paul, MN 55106, USA. Thanks: G. V. Crosby is with the Dept. of Engineering Technology Industrial Distribut"
+ },
+ "2601.19684": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2601.21446": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Francesco Zola Affiliation: Vicomtech, Mikeletegi Pasealekua, 57, San Sebastian, 20009, Spain Lucia Mu\u00f1oz Affiliation: Vicomtech, Mikeletegi Pasealekua, 57, San Sebastian, 20009, Spain Andrea Venturi Affiliation: Vicomtech, Mikeletegi Pasealekua, 57, San Sebastian, 20009, Spain Amaia Gil Affiliation: Vicomtech, Mikeletegi Pasealekua, 57, San Sebastian, 20009, Spain "
+ },
+ "2601.22426": {
+  "verdict": "academic",
+  "domains": [
+   "swarthmore.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Owen Hoffman email: <redacted>@swarthmore.edu Affiliation: Swarthmore College , Swarthmore , Pennsylvania , USA , Kangze Peng email: <redacted>@swarthmore.edu Affiliation: Swarthmore College , Swarthmore , Pennsylvania , USA , Sajid Kamal email: <redacted>@swarthmore.edu Affiliation: Swarthmore College , Swarthmore , Pennsylvania , USA , Zehua You email: <redacted>@swarthmore.edu Affiliation: Swarthmore College , Swarthmore , Pennsylvania , USA and Sukrit Venkatagiri email: <redacted>@swarthmore.edu Affiliation: Swarthmore College , Swarthmore , Pennsylvania , USA 2026; \u00a9 cc "
+ },
+ "2601.22579": {
+  "verdict": "academic",
+  "domains": [
+   "northeastern.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Sichen Zhao * Affiliation: College of Engineering Northeastern University Boston, USA <redacted>@northeastern.edu Zhiming Xue Affiliation: College of Engineering Northeastern University Boston, USA <redacted>@northeastern.edu Yalun Qi Affiliation: Khoury College of Computer Sciences Northeastern University Boston, USA <redacted>@northeastern.edu Xianling Zeng Affiliation: College of Engineering Northeastern University Boston, USA <redacted>@northeastern.edu Zihan Yu Affiliation: College of Professional Studies Northeastern University Boston, USA <redacted>@northeastern.edu "
+ },
+ "2601.22800": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2601.22949": {
+  "verdict": "mixed",
+  "domains": [
+   "bytedance.com",
+   "nus.edu.sgchencheng.sg",
+   "u.nus.edu"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Yuan Li Thanks: Work done during internship at ByteDance. Affiliation: Jun Hu Affiliation: National University of Singapore Bryan Hooi Affiliation: Jun Hu Affiliation: National University of Singapore Bingsheng He Affiliation: Jun Hu Affiliation: National University of Singapore Cheng Chen Affiliation: ByteDance Inc. <redacted>@u.nus.edu{jun.hu, dcsbhk, dcsheb}@<redacted>@bytedance.com "
+ },
+ "2602.02641": {
+  "verdict": "academic",
+  "domains": [
+   "bravemail.uncp.edu",
+   "uncp.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Najmul Hasan Affiliation: University of North Carolina at Pembroke Email: <redacted>@bravemail.uncp.edu Prashanth BusiReddyGari Affiliation: University of North Carolina at Pembroke Email: <redacted>@uncp.edu "
+ },
+ "2602.06955": {
+  "verdict": "mixed",
+  "domains": [
+   "dtu.dk",
+   "gmail.com"
+  ],
+  "signals": [
+   "academic",
+   "industry",
+   "public_sector"
+  ],
+  "block": "Reza E. Fazel Email: <redacted>@gmail.com Affiliation: Credit and Collection Department, EN Bank, Tehran, Iran Arash Bakhtiary Email: <redacted>@gmail.com Affiliation: ReDi School, Copenhagen, Denmark Siavash A. Bigdeli Email: <redacted>@dtu.dk Affiliation: Department of Applied Mathematics and Computer Science, DTU, Copenhagen, Denmark keywords Explainable Boosting Machine, Imbalanced Data, Fraud Detection, Machine Learning, Taguchi Method 1 Introduction In today\u2019s digital economy, banks and credit card issuers face a critical responsibility: protecting customers from the growing threat of cr"
+ },
+ "2603.13237": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Nasim Abdirahman Ismail Affiliation: Mugla Sitki Kocman University Enis Karaarslan Affiliation: Member, IEEE, Department of Computer Engineering, Mugla Sitki Kocman University 2026 "
+ },
+ "2602.15773": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Jiaxin Jiang Yunxiang Zhao Lyu Xu Byron Choi Fellow HKIE Affiliation: Bingsheng He , Fellow , IEEE , Shixuan Sun , Jia Chen "
+ },
+ "2602.17842": {
+  "verdict": "academic",
+  "domains": [
+   "duke.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Luciano Juvinski a Haochen Li a Alessio Brini a <redacted>@duke.edu <redacted>@duke.edu <redacted>@duke.edu "
+ },
+ "2603.06632": {
+  "verdict": "academic",
+  "domains": [
+   "utulsa.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Hamideh Khaleghpour email: <redacted>@utulsa.edu OrcID: 0000-0003-1441-0433 Affiliation: The University of Tulsa , 800 S Tucker Dr , Tulsa , Oklahoma , 74104 , USA and Brett McKinney email: <redacted>@utulsa.edu Affiliation: The University of Tulsa , 800 S Tucker Dr , Tulsa , Oklahoma , 74104 , USA "
+ },
+ "2602.23599": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "rmit.edu.vn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Dang Sy Duy Affiliation: RMIT University, Hanoi, Vietnam E-mail <redacted>@gmail.com, {kapil.dev, jeff.nijsse}@rmit.edu.vn Nguyen Duy Chien Affiliation: Vietnam National University, Hanoi, Vietnam E-mail <redacted>@gmail.com Kapil Dev Affiliation: RMIT University, Hanoi, Vietnam E-mail <redacted>@gmail.com, {kapil.dev, jeff.nijsse}@rmit.edu.vn Jeff Nijsse Affiliation: RMIT University, Hanoi, Vietnam E-mail <redacted>@gmail.com, {kapil.dev, jeff.nijsse}@rmit.edu.vn "
+ },
+ "2602.24223": {
+  "verdict": "academic",
+  "domains": [
+   "cs.stonybrook.edu",
+   "rahmati.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Abisheka Pitumpe Affiliation: Stony Brook University , New York , USA email: <redacted>@cs.stonybrook.edu and Amir Rahmati Affiliation: Stony Brook University , New York , USA email: <redacted>@rahmati.com "
+ },
+ "2603.13290": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "mail.yu.edu",
+   "ncsu.edu",
+   "upenn.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Chang Xue Affiliation: Yeshiva University E-mail <redacted>@mail.yu.edu Fang Liu Affiliation: Yale University E-mail <redacted>@gmail.com Jiaye Wang Affiliation: University of California, San Diego E-mail <redacted>@gmail.com Jinming Xing Affiliation: North Carolina State University E-mail <redacted>@ncsu.edu Chen Yang Affiliation: University of Pennsylvania E-mail <redacted>@upenn.edu "
+ },
+ "2603.01863": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "ijs.si",
+   "utwente.nl"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Montijn van den Beukel email: <redacted>@gmail.com Affiliation: University of Amsterdam , Amsterdam , The Netherlands , Jo\u017ee M. Ro\u017eanec email: <redacted>@ijs.si Affiliation: Jo\u017eef Stefan Institute , Ljubljana , Slovenia and Ana-Lucia Varbanescu email: <redacted>@utwente.nl Affiliation: University of Amsterdam/University of Twente , Amsterdam , The Netherlands "
+ },
+ "2603.01874": {
+  "verdict": "academic",
+  "domains": [
+   "ait.ac.at",
+   "polito.it"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Tailai Song Affiliation: Politecnico di Torino , Turin , Italy email: <redacted>@polito.it , Pedro Casas Affiliation: AIT Austrian Institute of Technology , Vienna , Austria email: <redacted>@ait.ac.at and Michela Meo Affiliation: Politecnico di Torino , Turin , Italy email: <redacted>@polito.it "
+ },
+ "2603.06671": {
+  "verdict": "unclear",
+  "domains": [
+   "icloud.com"
+  ],
+  "signals": [],
+  "block": "1 st Sanjay Mishra Affiliation: IEEE Member Raleigh, NC, USA <redacted>@icloud.com "
+ },
+ "2603.03106": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Jiaqi Lv Qingfeng Du Thanks: $\u02c6\u2217$Corresponding author: Qingfeng Du. This work was supported by National Science and Technology Major Project of China (Grant No. 2022ZD0120303). Yu Zhang Yongqi Han Sheng Li "
+ },
+ "2603.04328": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2603.06473": {
+  "verdict": "industry",
+  "domains": [
+   "mastercard.com",
+   "oqc.tech"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Rodrigo Chaves Affiliation: Hardware Engineering, Oxford Quantum Circuits, United Kingdom E-mail {rchaves, jmancilla, bbell}@oqc.tech Kunal Kumar Affiliation: Hardware Engineering, Oxford Quantum Circuits, Japan E-mail <redacted>@oqc.tech Bruno Chagas Affiliation: Foundry, Mastercard, Ireland E-mail <redacted>@mastercard.com Rory Linerud Affiliation: Foundry, Mastercard, United States of America E-mail {rory.linerud, brannen.sorem}@mastercard.com Brannen Sorem Affiliation: Foundry, Mastercard, United States of America E-mail {rory.linerud, brannen.sorem}@mastercard.com Javier Mancilla Affiliatio"
+ },
+ "2603.11358": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Mohammad Shihab Uddin 1 , Md Hasibul Amin 2 , Nusrat Jahan Ema 1 , Bushra Uddin 1 , Tanvir Ahmed 1 , and Arif Hassan Zidan 1 Thanks: *Corresponding author: <redacted>@gmail.com Affiliation: 1 Augusta University, Augusta, GA 30912, USA Affiliation: 2 University of Houston, Houston, TX 77004, USA "
+ },
+ "2603.13014": {
+  "verdict": "mixed",
+  "domains": [
+   "amazon.com"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Matthew Butler Affiliation: Amazon.com, Inc., 410 Terry Ave N, Seattle WA 98109, U.S.A. E-mail {matbutle,fnyi}@amazon.com Yi Fan Affiliation: Amazon.com, Inc., 410 Terry Ave N, Seattle WA 98109, U.S.A. E-mail {matbutle,fnyi}@amazon.com Christos Faloutsos Affiliation: Amazon.com, Inc., 410 Terry Ave N, Seattle WA 98109, U.S.A. E-mail {matbutle,fnyi}@amazon.com Affiliation: Carnegie Mellon University, 5000 Forbes Avenue, Pittsburgh, U.S.A. E-mail {faloutso}@amazon.com "
+ },
+ "2603.13566": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "En-Ya Kuo Thanks: Arizona State University \u2013 School of Mathematical and Statistical Sciences, Tempe, AZ, USA Sebastien Motsch 1 1 footnotemark: 1 August 11, 2026 "
+ },
+ "2603.13617": {
+  "verdict": "industry",
+  "domains": [],
+  "signals": [
+   "industry"
+  ],
+  "block": "Holger R. Roth * Affiliation: NVIDIA, Santa Clara, USA Sarthak Tickoo Affiliation: J.P. Morgan, New York, USA Mayank Kumar Affiliation: DeepTempo, San Francisco, USA Isaac Yang Affiliation: NVIDIA, Santa Clara, USA Andrew Liu Affiliation: NVIDIA, Santa Clara, USA Amit Varshney Affiliation: J.P. Morgan, New York, USA Sayani Kundu Affiliation: J.P. Morgan, New York, USA Iustina Vintila Affiliation: Royal Bank of Canada, Toronto, Canada Peter Madsgaard Affiliation: Royal Bank of Canada, Toronto, Canada Juraj Milcak Affiliation: Royal Bank of Canada, Toronto, Canada Chester Chen * Affiliation: NVI"
+ },
+ "2603.19314": {
+  "verdict": "academic",
+  "domains": [
+   "a-star.edu.sg",
+   "evydtech.com",
+   "srmap.edu.in"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Renuga Kanagavelu Affiliation: A*STAR IHPC Affiliation: Singapore Email: <redacted>@a-star.edu.sg Manjil Nepal Affiliation: SRM University-AP Affiliation: Andhra Pradesh, India Email: <redacted>@srmap.edu.in Ning Peiyan Affiliation: EVYD Affiliation: Singapore Email: <redacted>@evydtech.com Cai Kangning Affiliation: EVYD Affiliation: Singapore Email: <redacted>@evydtech.com Xu Jiming Affiliation: EVYD Affiliation: Singapore Email: <redacted>@evydtech.com Fei Gao Affiliation: A*STAR IHPC Affiliation: Singapore Email: <redacted>@a-star.edu.sg Yong Liu Affiliation: A*STAR IHPC Affiliation: Singapor"
+ },
+ "2603.14592": {
+  "verdict": "academic",
+  "domains": [
+   "bu.edu",
+   "gatech.edu",
+   "imperial.ac.uk"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yiming Lei Email: <redacted>@gatech.edu Address: Georgia Institute of Technology, Atlanta, GA, USA Qiannan Shen Email: <redacted>@bu.edu Corresponding author: Corresponding author Address: Boston University, Boston, MA, USA Junhao Song Email: <redacted>@imperial.ac.uk Address: Imperial College London, London, UK "
+ },
+ "2603.16080": {
+  "verdict": "academic",
+  "domains": [
+   "usm.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Ankit Ghimire 1 , Saydul Akbar Murad 1 , and Nick Rahimi 1 Affiliation: 1 School of Computing Sciences and Computer Engineering University of Southern Mississippi Hattiesburg, MS, 39406, USA {ankit.ghimire, saydulakbar.murad, nick.rahimi}@usm.edu "
+ },
+ "2604.19755": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2603.23584": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Chung-Hoo Poon * \\orcidicon James Kwok \\orcidicon Calvin Chow * Jang-Hyeon Choi "
+ },
+ "2603.26290": {
+  "verdict": "unclear",
+  "domains": [
+   "eigenphi.com"
+  ],
+  "signals": [],
+  "block": "Yixin Cao Affiliation: EigenPhi E-mail <redacted>@eigenphi.com Xianfeng Cheng Affiliation: EigenPhi E-mail <redacted>@eigenphi.com Yijie Liu Affiliation: Independent Researcher "
+ },
+ "2605.21490": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2605.16268": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Alankar Atreya Affiliation: NatWest AI Research Stefan Sylvius Wanger Affiliation: NatWest AI Research Devesh Batra Affiliation: NatWest AI Research Robert Hankache Affiliation: NatWest AI Research Cristovao Iglesias Jr Affiliation: NatWest AI Research Patrick Sinclair Affiliation: NatWest AI Research Giulio Pelosio Affiliation: NatWest AI Research Michael McMillan Affiliation: NatWest AI Research Greig A. Cowan Affiliation: NatWest AI Research Raad Khraishi Affiliation: NatWest AI Research "
+ },
+ "2604.01315": {
+  "verdict": "mixed",
+  "domains": [
+   "adyen.com",
+   "tue.nl"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Haseeb Tariq Affiliation: ING Bank Amsterdam, The Netherlands Eindhoven University of Technology Eindhoven, The Netherlands <redacted>@tue.nl Alen Kaja Affiliation: Identity Risk Intelligence Adyen Amsterdam, The Netherlands <redacted>@adyen.com Marwan Hassani Affiliation: Mathematics Computer Science Eindhoven University of Technology Eindhoven, The Netherlands <redacted>@tue.nl "
+ },
+ "2604.02899": {
+  "verdict": "mixed",
+  "domains": [
+   "tue.nl"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Haseeb Tariq Affiliation: ING Bank , Amsterdam , The Netherlands Affiliation: Eindhoven University of Technology , Eindhoven , The Netherlands email: <redacted>@tue.nl and Marwan Hassani Affiliation: Eindhoven University of Technology , Eindhoven , The Netherlands email: <redacted>@tue.nl "
+ },
+ "2604.07952": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "igdtuw.ac.in"
+  ],
+  "signals": [
+   "academic",
+   "public_sector"
+  ],
+  "block": "Ranya Batsyas Email: <redacted>@gmail.com Affiliation: Department of AI DS, IGDTUW, Delhi, India Ritesh Yaduwanshi Email: <redacted>@igdtuw.ac.in Affiliation: Department of AI DS, IGDTUW, Delhi, India keywords fraud detection, imbalanced data, HPO, SMOTE 1 Introduction 1.1 Background The rapid proliferation of digital payment systems and e-commerce platforms has significantly transformed the global financial landscape, facilitating millions of transactions daily while concurrently heightening susceptibility to financial fraud. As transaction volumes increase, fraudulent activities have"
+ },
+ "2604.13125": {
+  "verdict": "unclear",
+  "domains": [
+   "gmail.com"
+  ],
+  "signals": [],
+  "block": "Bhavana Sajja <redacted>@gmail.com Affiliation: Independent Researcher "
+ },
+ "2604.12241": {
+  "verdict": "academic",
+  "domains": [
+   "illinois.edu",
+   "umich.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Haojie Ye Affiliation: University of Michigan email: <redacted>@umich.edu , Arjun Laxman Affiliation: University of Michigan email: <redacted>@umich.edu , Yichao Yuan Affiliation: University of Illinois Urbana-Champaign email: <redacted>@illinois.edu , Krisztian Flautner Affiliation: University of Michigan email: <redacted>@umich.edu and Nishil Talati Affiliation: University of Illinois Urbana-Champaign email: <redacted>@illinois.edu "
+ },
+ "2604.12329": {
+  "verdict": "academic",
+  "domains": [
+   "buaa.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Shuyi Miao Affiliation: Beihang University , Beijing , China , Wangjie Qiu Note: Corresponding authors. Contact email: <redacted>@buaa.edu.cn Affiliation: Beihang University , Beijing , China , Shengda Zhuo Affiliation: Jinan University , Guangzhou , China , Fei Shen Affiliation: National University of Singapore , Singapore , Singapore , Dan Lin Affiliation: Sun Yat-Sen University , Guangzhou , China , Xingtong Yu Affiliation: The Chinese University of Hong Kong , Hong Kong , China , Tat-Seng Chua Affiliation: National University of Singapore , Singapore , Singapore and Zhiming Zheng Affiliatio"
+ },
+ "2604.14231": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2604.14235": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "uic.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Wei He <redacted>@gmail.com Wensheng Gan <redacted>@gmail.com Philip S. Yu <redacted>@uic.edu Address: School of Intelligent Systems Science and Engineering, Jinan University, Zhuhai 519070, China Address: Department of Computer Science, University of Illinois Chicago, Chicago 60607, USA "
+ },
+ "2605.05215": {
+  "verdict": "unclear",
+  "domains": [
+   "withpersona.com"
+  ],
+  "signals": [],
+  "block": "Jinxing Li Nicholas Ren Cathy Chang Hongkai Pan Daniel GeorgePersona Identities <redacted>@withpersona.com "
+ },
+ "2604.17420": {
+  "verdict": "academic",
+  "domains": [
+   "cis.pku.edu.cn",
+   "fudan.edu.cn",
+   "m.fudan.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Keyang Chen Note: Both authors contributed equally to this research. OrcID: 0009-0006-3318-0214 Affiliation: Fudan University , Shanghai , China email: <redacted>@m.fudan.edu.cn , Mingxuan Jiang OrcID: 0009-0009-0893-7512 Affiliation: Fudan University , Shanghai , China email: <redacted>@m.fudan.edu.cn , Yongsheng Zhao OrcID: 0009-0007-4150-6533 Affiliation: Fudan University , Shanghai , China email: <redacted>@m.fudan.edu.cn , Zeping Li OrcID: 0009-0007-0099-5879 Affiliation: Fudan University , Shanghai , China email: <redacted>@m.fudan.edu.cn , Zaiyuan Chen OrcID: 0009-0008-5162-2009 Affiliation:"
+ },
+ "2604.19514": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Saket Maganti "
+ },
+ "2604.20652": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2604.21093": {
+  "verdict": "unclear",
+  "domains": [
+   "gmail.com"
+  ],
+  "signals": [],
+  "block": "Bhavana Sajja Email: <redacted>@gmail.com "
+ },
+ "2608.07471": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2604.21789": {
+  "verdict": "academic",
+  "domains": [
+   "chicagobooth.edu",
+   "vt.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Jian Ni Lecheng Zheng John R Birge Thanks: Jian Ni: Pamplin College of Business, Virginia Tech, Email: <redacted>@vt.edu; Lecheng Zheng: Pamplin College of Business, Virginia Tech, Email: <redacted>@vt.edu; John R Birge: Booth School of Business, University of Chicago, Email: <redacted>@chicagobooth.edu "
+ },
+ "2604.22096": {
+  "verdict": "academic",
+  "domains": [
+   "usc.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zhaohui Wang Affiliation: Viterbi School of Engineering University of Southern California Los Angeles, CA, USA <redacted>@usc.edu "
+ },
+ "2604.23437": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Prajwal Panth Nishant Nigam Thanks: Prajwal Panth is with the School of Computer Engineering, KIIT Deemed to be University, Bhubaneswar, India. He is the corresponding author (e-mail: <redacted>@gmail.com). Thanks: Nishant Nigam is with the School of Electronics Engineering, KIIT Deemed to be University, Bhubaneswar, India (e-mail: <redacted>@gmail.com). "
+ },
+ "2604.23494": {
+  "verdict": "unclear",
+  "domains": [
+   "hudsondata.com"
+  ],
+  "signals": [],
+  "block": "Ankur Malik Affiliation: Hudson Data, New York, NY, USA Email: <redacted>@hudsondata.com Affiliation: ORCID: 0009-0005-0676-6239 April 2026 "
+ },
+ "2604.24590": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2607.19350": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Mariam Zakaria Moussa Ali Affiliation: Computer Science Student, Arab Open University "
+ },
+ "2605.01207": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "northeastern.edu",
+   "whu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Cong Wu Affiliation: Wuhan University , Wuhan , China email: <redacted>@whu.edu.cn , Jing Chen Affiliation: Wuhan University , Wuhan , China email: <redacted>@whu.edu.cn , Siqi Lin Affiliation: Wuhan University , Wuhan , China email: <redacted>@whu.edu.cn , Hongda Li Affiliation: Palo Alto Networks , California , USA email: <redacted>@gmail.com and Ziming Zhao Affiliation: Northeastern University , Boston , USA email: <redacted>@northeastern.edu 2026\u00a9 , 2026; "
+ },
+ "2605.02502": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "guardsec.io",
+   "umng.cg"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Gilda Rech Bansimba Affiliation: Dept. of Mathematics Computer Science Facult\u00e9 des Sciences et Techniques Universit\u00e9 Marien Ngouabi Soci\u00e9t\u00e9 Informatique du Congo (SIC) Brazzaville, Republic of Congo <redacted>@gmail.com <redacted>@guardsec.io Regis Freguin Babindamana Affiliation: Dept. of Mathematics Computer Science Facult\u00e9 des Sciences et Techniques Universit\u00e9 Marien Ngouabi Soci\u00e9t\u00e9 Informatique du Congo (SIC) Brazzaville, Republic of Congo <redacted>@umng.cg "
+ },
+ "2605.07383": {
+  "verdict": "industry",
+  "domains": [
+   "gmail.com",
+   "grabtaxi.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "HE Meng Affiliation: Trust Safety, Grab Holdings China <redacted>@grabtaxi.com Corresponding: <redacted>@gmail.com Jia Long LOH Affiliation: Trust Safety, Grab Holdings Singapore <redacted>@grabtaxi.com "
+ },
+ "2605.10522": {
+  "verdict": "industry",
+  "domains": [
+   "feedzai.com",
+   "mastercard.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Salom\u00e9 Esteves Feedzai Thanks: e-mail: <redacted>@feedzai.com Rita Costa Feedzai Thanks: e-mail: <redacted>@feedzai.com Louise Fallon Mastercard Thanks: e-mail: <redacted>@mastercard.com Pedro Bizarro Feedzai Thanks: e-mail: <redacted>@feedzai.com "
+ },
+ "2605.11232": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Prathamesh Vasudeo Naik Naresh Dintakurthi Yue Wang "
+ },
+ "2605.12243": {
+  "verdict": "academic",
+  "domains": [
+   "nd.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Weixiang Sun Thanks: Equal contribution. Email: {wsun4,sma5}@nd.edu Shang Ma 1 1 footnotemark: 1 Yiyang Li Tianyi Ma Zehong Wang Colby Nelson Affiliation: University of Notre Dame Xusheng Xiao Affiliation: Arizona State University Yanfang Ye Thanks: Corresponding author. Email: <redacted>@nd.edu Affiliation: University of Notre Dame "
+ },
+ "2605.12782": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2605.18844": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2605.17039": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "monash.edu",
+   "uestc.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Xiaolu Chen Chenghao Huang Yanru Zhang and Hao Wang Thanks: This work was supported in part by the Australian Research Council (ARC) Discovery Early Career Researcher Award (DECRA) under Grant DE230100046. (Corresponding author: Hao Wang, Yanru Zhang) Thanks: X. Chen is with the School of Computer Science and Technology, University of Electronic Science and Technology of China, Chengdu, China and the Department of Data Science and AI, Faculty of IT, Monash University, Melbourne, VIC 3800, Australia (e-mail: <redacted>@gmail.com; <redacted>@monash.edu). Thanks: C. Huang and H. Wang are with the "
+ },
+ "2605.17245": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2605.18913": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2605.17891": {
+  "verdict": "academic",
+  "domains": [
+   "kiit.ac.in",
+   "psu.edu",
+   "uis.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Nikhil Kumar Dora Email: <redacted>@kiit.ac.in Address: School of Computer Applications, Kalinga Institute of Industrial Technology, India Sumit Kumar Tetarave Email: <redacted>@kiit.ac.in Address: School of Computer Applications, Kalinga Institute of Industrial Technology, India Rishikesh Sahay Email: <redacted>@uis.edu Address: Department of Management Information Systems, University of Illinois, Springfield, USA Madhusudan Singh Email: <redacted>@psu.edu Address: Department of Computer Science and Engineering, Pennsylvania State University, University Park, PA, USA Xiaoqing Li Email: <redacted>@uis.edu A"
+ },
+ "2605.20032": {
+  "verdict": "academic",
+  "domains": [
+   "griffith.edu.au",
+   "griffithuni.edu.au",
+   "latrobe.edu.au"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Junjun Pan Affiliation: School of Information and Communication Technology, Griffith University, Australia Email: <redacted>@griffithuni.edu.au Yixin Liu Email: {yixin.liu Yu Zheng Email: yu.zheng Lianhua Chi Affiliation: Department of Computer Science and Information Technology, La Trobe University, Australia Email: a.liew Alan Wee-Chung Liew Affiliation: School of Information and Communication Technology, Griffith University, Australia Email: s.pan}@griffith.edu.au Shirui Pan Affiliation: School of Information and Communication Technology, Griffith University, Australia Email: l.chi@latrobe."
+ },
+ "2605.20157": {
+  "verdict": "industry",
+  "domains": [
+   "amazon.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Sudheer Tubati email: <redacted>@amazon.com OrcID: Affiliation: Amazon Music , Seattle , USA and Amit Goyal email: <redacted>@amazon.com OrcID: Affiliation: Amazon Music , San Francisco , USA 2026; \u00a9 cc "
+ },
+ "2605.21164": {
+  "verdict": "academic",
+  "domains": [
+   "etu.univh2c.ma",
+   "nyu.edu",
+   "univh2c.ma"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Adam Innan \u2217 1 , Mansour El Alami 1 , Nouhaila Innan 2,3 , Muhammad Shafique 2,3 , and Mohamed Bennai 1 Thanks: $\u02c6*$Corresponding author Affiliation: 1 Quantum Physics and Spintronics Team, LPMC, Faculty of Sciences Ben M\u2019sick, Hassan II University of Casablanca, Morocco 2 eBRAIN Lab, Division of Engineering, New York University Abu Dhabi (NYUAD), Abu Dhabi, UAE 3 Center for Quantum and Topological Systems (CQTS), NYUAD Research Institute, NYUAD, Abu Dhabi, UAE <redacted>@etu.univh2c.ma, <redacted>@etu.univh2c.ma, <redacted>@nyu.edu, <redacted>@nyu.edu, mohamed.bennai@u"
+ },
+ "2605.26135": {
+  "verdict": "academic",
+  "domains": [
+   "uchicago.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Venkatakrishnan Gopalakrishnan Affiliation: Independent Researcher Redmond, WA, USA <redacted>@uchicago.edu "
+ },
+ "2605.25442": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Nitish Shukla Arun Ross Thanks: Manuscript received April 19, 2026; revised \u2014 \u2013, \u2014-. "
+ },
+ "2605.26040": {
+  "verdict": "academic",
+  "domains": [
+   "hfut.edu.cn",
+   "mail.hfut.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Jinsheng Guo Note: Equal Contribution email: <redacted>@mail.hfut.edu.cn Affiliation: Hefei University of Technology , Hefei , China , Zhenhao Weng email: <redacted>@mail.hfut.edu.cn Affiliation: Hefei University of Technology , Hefei , China , Yibo Liu email: <redacted>@mail.hfut.edu.cn Affiliation: Hefei University of Technology , Hefei , China , Yan Qiao Note: Corresponding authors email: <redacted>@hfut.edu.cn Affiliation: Hefei University of Technology , Hefei , China and Meng Li email: <redacted>@hfut.edu.cn Affiliation: Hefei University of Technology , Hefei , China "
+ },
+ "2605.27557": {
+  "verdict": "industry",
+  "domains": [
+   "mastercard.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Gaurav Dhama Affiliation: Mastercard Email: <redacted>@mastercard.com August 11, 2026 "
+ },
+ "2605.28524": {
+  "verdict": "academic",
+  "domains": [
+   "alumni.tongji.edu.cn",
+   "tongji.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zhixing Zuo Affiliation: School of Computer Science and Technology, Tongji University {2352469, huilin3}@tongji.edu.cn , <redacted>@alumni.tongji.edu.cn * Correspondence: <redacted>@tongji.edu.cn Huilin He Affiliation: School of Computer Science and Technology, Tongji University {2352469, huilin3}@tongji.edu.cn , <redacted>@alumni.tongji.edu.cn * Correspondence: <redacted>@tongji.edu.cn Jiasheng Wu Affiliation: School of Computer Science and Technology, Tongji University {2352469, huilin3}@tongji.edu.cn , <redacted>@alumni.tongji.edu.cn * Correspondence: <redacted>@tongji.edu.cn Dawei Cheng "
+ },
+ "2605.29272": {
+  "verdict": "industry",
+  "domains": [
+   "mastercard.com"
+  ],
+  "signals": [
+   "industry"
+  ],
+  "block": "Gaurav Dhama Affiliation: Mastercard Email: <redacted>@mastercard.com August 11, 2026 "
+ },
+ "2605.31257": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Gaurav Dhama August 11, 2026 "
+ },
+ "2606.00672": {
+  "verdict": "mixed",
+  "domains": [
+   "gmail.com",
+   "umd.edu"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Farzana Akter Affiliation: Cognitive Links LLC, Maryland, USA E-mail {farzana.akter9814,lisanalamin,rakib.sat18}@gmail.com Lisan Al Amin Affiliation: Cognitive Links LLC, Maryland, USA E-mail {farzana.akter9814,lisanalamin,rakib.sat18}@gmail.com Rakib Hossain Affiliation: Cognitive Links LLC, Maryland, USA E-mail {farzana.akter9814,lisanalamin,rakib.sat18}@gmail.com Chaitanya Gunupudi Affiliation: University of Maryland, College Park, USA E-mail <redacted>@gmail.com, <redacted>@umd.edu Faisal Quader E-mail <redacted>@umd.edu Thanks: Corresponding author: Affiliation: University of Maryland,"
+ },
+ "2607.01257": {
+  "verdict": "mixed",
+  "domains": [
+   "gmail.com"
+  ],
+  "signals": [
+   "academic",
+   "industry",
+   "public_sector"
+  ],
+  "block": "Timothy Oluwapelumi Adeyemi Email: <redacted>@gmail.com Affiliation: WeAreGenius Research Institute, Founder and Principal Researcher, Lagos, Nigeria Abigail Omotola Ojogbede Email: <redacted>@gmail.com Affiliation: Park University, MBA, United States keywords Artificial Intelligence, Accounting Information Systems, Fraud Detection, Natural Language Processing, Financial Governance, Nigeria. 1 Introduction The accelerating digital transformation of global financial systems has fundamentally reshaped the operational architecture of banking, accounting, auditing, and institutional governa"
+ },
+ "2606.08146": {
+  "verdict": "academic",
+  "domains": [
+   "chinamobile.com",
+   "iie.ac.cn",
+   "nus.edu.sg",
+   "u.nus.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Yichen Chen Affiliation: National University of Singapore Affiliation: School of Computing, Singapore 117417 Email: <redacted>@u.nus.edu Siying Li Affiliation: University of Chinese Academy of Sciences Affiliation: Institute of Information Engineering, Beijing 100085 Email: <redacted>@iie.ac.cn Yuhang Liang Affiliation: China Mobile Communications Group Affiliation: Big Data Business Group, Beijing 102206 Email: <redacted>@chinamobile.com Lijun Wang Affiliation: China Mobile Communications Group Affiliation: Big Data Business Group, Beijing 102206 Email: <redacted>@chinamobile.com Renyang Liu "
+ },
+ "2606.08345": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "manchester.ac.ukxueqing.peng"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zhiwei Liu Affiliation: The University of Manchester Yueru He Affiliation: Columbia University Qing Ou Affiliation: Rutgers University Tianlei Zhu Affiliation: Columbia University Xiaorui Guo Affiliation: The University of Edinburgh Xueqing Peng Thanks: Corresponding Author Affiliation: The Fin AI {zhiwei.liu,sophia.ananiadou}@<redacted>@gmail.com Sophia Ananiadou "
+ },
+ "2606.10393": {
+  "verdict": "academic",
+  "domains": [
+   "alumni.emory.edu",
+   "outlook.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Xiao Han 1 Affiliation: Goizueta Business School Emory University Atlanta, Georgia, USA <redacted>@alumni.emory.edu Chenyu Wu 1 Affiliation: Pratt School of Engineering Duke University Durham, North Carolina, USA <redacted>@outlook.com "
+ },
+ "2606.16659": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Yanhan Zhou * Zhiming Ma * Yijin Zhou * Yutong Li * Hanxiao Xiang Yiming Cheng Tailai Chen Kaijie Zhang Zhihao Nan Jiahao Ni Zhao Wu \u2020 Qingyun Pan Shun Zhang \u2020 Shi Cheng Mingyu Luo "
+ },
+ "2606.16663": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2606.17555": {
+  "verdict": "academic",
+  "domains": [
+   "sun.ac.ug"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Joseph Walusimbi and Joshua Benjamin Ssentongo Thanks: J. Walusimbi and J. B. Ssentongo are with the Department of Electronics and Computer Engineering, Soroti University, Soroti, Uganda. (e-mail: <redacted>@sun.ac.ug; <redacted>@sun.ac.ug). Thanks: Corresponding author: J. Walusimbi (e-mail: <redacted>@sun.ac.ug). "
+ },
+ "2606.18444": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2607.09704": {
+  "verdict": "industry",
+  "domains": [],
+  "signals": [
+   "industry"
+  ],
+  "block": "Behnam Tonekaboni Affiliation: Infleqtion Australia, Melbourne Hiroshi Yamauchi Affiliation: SoftBank Corp., Japan, Tokyo "
+ },
+ "2606.24523": {
+  "verdict": "academic",
+  "domains": [
+   "connect.polyu.hk"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Arda Eren 1 , Micheal Cheung 1 , Youqian Zhang 1 , Grace Ngai 1 and Eugene Yujun Fu 2 Affiliation: 1 The Hong Kong Polytechnic University, Hong Kong Email: <redacted>@connect.polyu.hk Affiliation: 2 The Education University of Hong Kong, Hong Kong "
+ },
+ "2606.25007": {
+  "verdict": "industry",
+  "domains": [],
+  "signals": [
+   "industry"
+  ],
+  "block": "Amin Dashti Moghaddam Affiliation: Amazon Web Services Nick Sciarrilli Affiliation: Amazon Web Services "
+ },
+ "2606.26189": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2606.28002": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Muhammad Shakeel Amal Abdul Hamid Emma Karishma "
+ },
+ "2606.28048": {
+  "verdict": "academic",
+  "domains": [
+   "aston.ac.uk"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Muhammad Shakeel Akram Affiliation: Aston University Birmingham,UK <redacted>@aston.ac.uk Amal Htait Affiliation: Aston University Birmingham,UK <redacted>@aston.ac.uk Abdul Hamid Sadka Affiliation: Aston University Birmingham,UK <redacted>@aston.ac.uk Emma Meisingseth Affiliation: Domestic General Wimbledon, UK Emma.Meisingseth@ domesticandgeneral.com Karishma Jaitly Affiliation: Domestic General Wimbledon, UK Karishma.Jaitly@ domesticandgeneral.com "
+ },
+ "2606.28134": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Liming Liu Address: Central South University, Changsha, China Chao Hu Address: Central South University, Changsha, China Mingfei Lu Address: University of Technology Sydney, Australian Artificial Intelligence Institute, Sydney, Australia Yiwei Ge Address: Central South University, Changsha, China Xingle Li Address: Central South University, Changsha, China Heyuan Shi Address: Central South University, Changsha, China "
+ },
+ "2607.00477": {
+  "verdict": "academic",
+  "domains": [
+   "alumni.emory.edu",
+   "berkeley.edu",
+   "gmail.com",
+   "nyu.edu",
+   "outlook.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Xiao Han Affiliation: Goizueta Business School Emory University Atlanta, GA, USA <redacted>@alumni.emory.edu Jingjing (May) Liu Affiliation: Electrical Engineering and Computer Sciences University of California, Berkeley Kirkland, WA <redacted>@berkeley.edu Moxuan Zheng Affiliation: Stern School of Business New York University New York, NY, USA <redacted>@nyu.edu Zhen Zhang Affiliation: School of Data Science University of Pennsylvania Philadelphia, PA, USA <redacted>@gmail.com Chenyu Wu Affiliation: Pratt School of Engineering Duke University Durham, NC, USA <redacted>@outlook.com "
+ },
+ "2607.04184": {
+  "verdict": "academic",
+  "domains": [
+   "aiub.edu",
+   "student.aiub.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Asif Zaman Affiliation: Department of Computer Science Engineering American International University-Bangladesh Dhaka,Bangladesh <redacted>@student.aiub.edu Romona Magdalene Sarkar Affiliation: Department of Computer Science Engineering American International University-Bangladesh Dhaka,Bangladesh <redacted>@student.aiub.edu Sabiha Khair Ohi Affiliation: Department of Computer Science Engineering American International University-Bangladesh Dhaka,Bangladesh <redacted>@student.aiub.edu Iftekharul Mobin Affiliation: Department of Computer Science Engineering American International University-Ban"
+ },
+ "2607.07751": {
+  "verdict": "academic",
+  "domains": [
+   "ndsu.edu",
+   "uw.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Zikai Alex Wen \u2020 , Corrazon Ogot \u2020 , Juan Li \u2021 , Yan Bai \u2020 Affiliation: \u2020 School of Engineering and Technology University of Washington Tacoma, United States {zkwen, cogot12, yanb}@uw.edu \u2021 Department of Computer Science North Dakota State University Fargo, United States <redacted>@ndsu.edu "
+ },
+ "2607.09528": {
+  "verdict": "academic",
+  "domains": [
+   "unb.ca"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Refat Ishrak Hemel, Ehsan Hallaji, and Roozbeh Razavi-Far Affiliation: Trustworthy and Secure AI Lab (TSAI Lab), Faculty of Computer Science, University of New Brunswick, Canada {refatishrak.hemel, e.hallaji, roozbeh.razavi-far}@unb.ca "
+ },
+ "2607.09641": {
+  "verdict": "unclear",
+  "domains": [
+   "a3data.com.br"
+  ],
+  "signals": [],
+  "block": "Cl\u00e1udio L\u00facio do Val Lopes OrcID: 0000-0003-1655-2283 Affiliation: A3Data - http://www.a3data.com.br Affiliation: Correspondence to: E-mail <redacted>@a3data.com.br Lucca Machado da Silva OrcID: 0009-0002-7191-6756 Affiliation: A3Data - http://www.a3data.com.br "
+ },
+ "2607.10131": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Lidia Losavio Francesco Sovrano Dario Fenoglio Martin Gjoreski Marc Langheinrich "
+ },
+ "2607.10317": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Muhammad Abdullahi Said "
+ },
+ "2607.13078": {
+  "verdict": "unclear",
+  "domains": [],
+  "signals": [],
+  "block": "Keyur Gabani "
+ },
+ "2607.11107": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "swu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "1 st Junpeng Wu Affiliation: College of Computer and Information Science Southwest University Chongqing, China <redacted>@gmail.com Ye Yuan* Affiliation: College of Computer and Information Science Southwest University Chongqing, China *<redacted>@swu.edu.cn "
+ },
+ "2607.11212": {
+  "verdict": "academic",
+  "domains": [
+   "cs.edu.cn",
+   "csu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Liming Liu Email: <redacted>@cs.edu.cn Corresponding author: Corresponding author Affiliation: Central South University, Changsha, China Chao Hu Affiliation: Central South University, Changsha, China Mingfei Lu Affiliation: University of Technology Sydney, Australian Artificial Intelligence Institute, Sydney, Australia Yiwei Ge Email: <redacted>@csu.edu.cn Affiliation: Central South University, Changsha, China Xingle Li Email: <redacted>@csu.edu.cn Affiliation: Central South University, Changsha, China Heyuan Shi Affiliation: Central South University, Changsha, China "
+ },
+ "2607.11707": {
+  "verdict": "academic",
+  "domains": [
+   "newhaven.edu",
+   "unh.newhaven.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Ahmed Omar Salim Adnan Affiliation: University of New Haven Affiliation: M.S. in Data Science Email: <redacted>@unh.newhaven.edu Yogananda Manjunath Affiliation: University of New Haven Affiliation: M.S. in Data Science Email: <redacted>@unh.newhaven.edu Shivanjali Khare Affiliation: University of New Haven Affiliation: Department of Electrical Affiliation: Computer Engineering and Computer Science Email: <redacted>@newhaven.edu "
+ },
+ "2607.14686": {
+  "verdict": "academic",
+  "domains": [
+   "outlook.com"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Chenyu Wu Affiliation: Duke University 2080 Duke University Road, Durham, NC 27708, USA <redacted>@outlook.com "
+ },
+ "2607.17353": {
+  "verdict": "academic",
+  "domains": [
+   "ariel.ac.il",
+   "ccs.neu.edu",
+   "gendigital.com",
+   "northeastern.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Cem Topcuoglu Affiliation: Northeastern University Boston, MA, USA <redacted>@northeastern.edu Seyed Ali Akhavani Affiliation: Northeastern University Boston, MA, USA <redacted>@northeastern.edu Harel Berger Affiliation: Ariel University Israel <redacted>@ariel.ac.il Sadia Afroz Affiliation: Gen Digital USA <redacted>@gendigital.com Michalis Pachilakis Affiliation: Gen Digital Ireland <redacted>@gendigital.com Vibhor Sehgal Affiliation: Gen Digital USA <redacted>@gendigital.com Leyla Bilge Affiliation: Gen Digital France <redacted>@gendigital.com Engin Kirda Affiliation: North"
+ },
+ "2607.17586": {
+  "verdict": "unclear",
+  "domains": [
+   "ocbc.com"
+  ],
+  "signals": [],
+  "block": "Yuge Zhang email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Yuanxing Zhang email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Yichao Jin email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Khairul Amsyar Mohd Razis email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Nicholas Qi An Choo email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Kai Yin Anders Wong email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Xinyan Tang email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , Kenneth Zhu Ke email: <redacted>@ocbc.com Affiliation: OCBC, Singapore , "
+ },
+ "2607.18616": {
+  "verdict": "no_html",
+  "domains": [],
+  "signals": [],
+  "block": ""
+ },
+ "2607.18869": {
+  "verdict": "academic",
+  "domains": [
+   "comp.polyu.edu.hk",
+   "mail.xjtu.edu.cn",
+   "stu.xjtu.edu.cn",
+   "xjtu.edu.cn"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Hao Wu Affiliation: Xi\u2019an Jiaotong University and The Hong Kong Polytechnic University , China email: <redacted>@stu.xjtu.edu.cn , Haijun Wang Note: Corresponding author Affiliation: Xi\u2019an Jiaotong University , China email: <redacted>@xjtu.edu.cn , Shangwang Li Affiliation: Xi\u2019an Jiaotong University , China email: <redacted>@stu.xjtu.edu.cn , Yin Wu Affiliation: Xi\u2019an Jiaotong University , China email: <redacted>@stu.xjtu.edu.cn , Ming Fan Affiliation: Xi\u2019an Jiaotong University , China email: <redacted>@mail.xjtu.edu.cn , Ting Liu Affiliation: Xi\u2019an Jiaotong University , China email: <redacted>@mail.xjt"
+ },
+ "2607.19259": {
+  "verdict": "academic",
+  "domains": [
+   "forvismazars.com",
+   "lipn.fr",
+   "loria.fr"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Guy Stephane Waffo Dzuyo Affiliation: Forvis Mazars Affiliation: LORIA, CNRS, Universit\u00e9 de Lorraine Email: {guy.stephane.waffo Ga\u00ebl Guibon Affiliation: LORIA, CNRS, Universit\u00e9 de Lorraine Affiliation: Universit\u00e9 Sorbonne Paris Nord, CNRS, Laboratoire d\u2019Informatique de Paris Nord, LIPN, F-93430 Villetaneuse, France Email: luis.belmar-letelier}@forvismazars.com Christophe Cerisara Affiliation: LORIA, CNRS, Universit\u00e9 de Lorraine Email: <redacted>@lipn.fr Luis Belmar-Letelier Affiliation: Forvis Mazars Email: <redacted>@loria.fr "
+ },
+ "2607.19266": {
+  "verdict": "academic",
+  "domains": [
+   "student.vu.nl"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Rahil Sharma Vrije Universiteit Amsterdam <redacted>@student.vu.nl July 2026 "
+ },
+ "2607.21449": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "mail.ntua.gr",
+   "nyu.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Epameinondas Douros 1 , Konstantinos Dalampekis 1 , Nouhaila Innan 2,3 , Ioannis Theodonis 1 , Muhammad Shafique 2,3 Affiliation: 1 National Technical University of Athens, Athens, Greece 2 eBRAIN Lab, Division of Engineering, New York University Abu Dhabi (NYUAD), Abu Dhabi, UAE 3 Center for Quantum and Topological Systems (CQTS), NYUAD Research Institute, NYUAD, Abu Dhabi, UAE Emails: <redacted>@gmail.com, <redacted>@gmail.com, <redacted>@nyu.edu, <redacted>@mail.ntua.gr, <redacted>@nyu.edu "
+ },
+ "2607.23075": {
+  "verdict": "mixed",
+  "domains": [
+   "bytedance.com",
+   "fudan.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Siqi You Affiliation: ByteDance , Hangzhou , China email: <redacted>@bytedance.com , Bingsong Xu Affiliation: ByteDance , Beijing , China email: <redacted>@bytedance.com , Zhixian Zheng Affiliation: ByteDance , Hangzhou , China email: <redacted>@bytedance.com , Xinjian Peng Affiliation: ByteDance , Hangzhou , China email: <redacted>@bytedance.com , Yang Xie Affiliation: ByteDance , Hangzhou , China email: <redacted>@bytedance.com , Ying Wang Affiliation: ByteDance , Hangzhou , China email: <redacted>@bytedance.com and Jiarong Xu Affiliation: Fudan University , Shanghai , China email: jia"
+ },
+ "2608.02168": {
+  "verdict": "mixed",
+  "domains": [
+   "tencent.com",
+   "tongji.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Xin Liu email: <redacted>@tongji.edu.cn OrcID: 0009-0007-8007-1560 Affiliation: Tongji University , Shanghai , China , Xiyuan Chen email: <redacted>@tencent.com OrcID: 0009-0008-8408-338X Affiliation: Tencent Inc. , Shenzhen , China , Chenglong Wu email: <redacted>@tencent.com OrcID: 0009-0004-9096-3843 Affiliation: Tencent Inc. , Shenzhen , China , Xuan Zong email: <redacted>@tencent.com OrcID: 0009-0003-4109-8438 Affiliation: Tencent Inc. , Shenzhen , China , Jun Zhou email: <redacted>@tencent.com OrcID: 0009-0008-8182-4795 Affiliation: Tencent Inc. , Shenzhen , China and Dawei Cheng Note: Corresp"
+ },
+ "2608.03063": {
+  "verdict": "mixed",
+  "domains": [],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Guilin Li Note: Both authors contributed equally to this work. Affiliation: WeChat Pay, Tencent , China , Jiaxing Zhang Affiliation: Shanghai Jiao Tong University , China , Matthias Hwai Yong Tan Affiliation: City University of Hong Kong , Hong Kong SAR, China , Bo Wang Affiliation: WeChat Pay, Tencent , China and Weiran Huang Note: Corresponding author. Affiliation: Shanghai Jiao Tong University , China 2027 "
+ },
+ "2608.15177": {
+  "verdict": "mixed",
+  "domains": [
+   "ant-intl.com",
+   "ant-intl.comjunxia",
+   "connect.hkust-gz.edu.cn",
+   "hkust-gz.edu.cn",
+   "mails.jlu.edu.cn"
+  ],
+  "signals": [
+   "academic",
+   "industry"
+  ],
+  "block": "Yixuan Chen Hongyu Zhan 1 1 footnotemark: 1 Jie Sheng Weiyu Han Thanks: Equal contribution. Affiliation: HKUST-GZ Affiliation: HKUST-GZ Affiliation: Jilin University Affiliation: Ant Group Affiliation: Ant Group Shuai Chen Tianyi Zhang Xiao Tan Jun Xia 2 2 footnotemark: 2 Thanks: Corresponding authors. Affiliation: HKUST-GZ Affiliation: Ant Group Affiliation: Ant Group Affiliation: Ant Group Affiliation: HKUST <redacted>@mails.jlu.edu.cn, <redacted>@connect.hkust-gz.edu.cn{shengjie.sheng, hanweiyu.hwy, shuai.cs}@ant-intl.com{zty113091, alex.tx}@<redacted>@hkust-gz.edu.cn "
+ },
+ "2608.15447": {
+  "verdict": "academic",
+  "domains": [],
+  "signals": [
+   "academic"
+  ],
+  "block": "Emmanuel Nahimana Affiliation: African Institute for Mathematical Sciences (AIMS) Senegal, KM 2, Route de Joal, Mbour, Senegal Ya\u00e9 Ulrich Gaba Affiliation: AI Research and Innovation Nexus for Africa (AIRINA Labs), AI.Technipreneurs, Cotonou, B\u00e9nin Affiliation: Sefako Makgatho Health Sciences University, Pretoria, South Africa "
+ },
+ "2608.15718": {
+  "verdict": "academic",
+  "domains": [
+   "lums.edu.pk"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Muhammad Faryad Thanks: Correspondence: <redacted>@lums.edu.pk Affiliation: Department of Physics, Lahore University of Management Sciences, Lahore, Pakistan August 16, 2026 "
+ },
+ "2608.15768": {
+  "verdict": "academic",
+  "domains": [
+   "emory.edu",
+   "gmail.com",
+   "uic.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Xudong Chen Affiliation: Emory University , Atlanta , USA OrcID: 0009-0000-4892-2598 email: <redacted>@gmail.com , Shengbo Gong Affiliation: Emory University , Atlanta , USA email: <redacted>@emory.edu , Lu Cheng Affiliation: University of Illinois at Chicago , Chicago , IL , USA email: <redacted>@uic.edu and Wei Jin Affiliation: Emory University , Atlanta , USA email: <redacted>@emory.edu 2026; \u00a9 cc "
+ },
+ "2608.17355": {
+  "verdict": "academic",
+  "domains": [
+   "gmail.com",
+   "griffith.edu.au",
+   "monash.edu"
+  ],
+  "signals": [
+   "academic"
+  ],
+  "block": "Qishuang Fu Affiliation: Monash University <redacted>@monash.edu Andreas Deppeler Affiliation: Monash University <redacted>@monash.edu Joseph K. Liu Affiliation: Monash University <redacted>@monash.edu Yixin Liu Affiliation: Griffith University <redacted>@griffith.edu.au Shirui Pan Affiliation: Griffith University <redacted>@griffith.edu.au Qin Wang Affiliation: CSIRO Data61 <redacted>@gmail.com Weiqing Wang Affiliation: Monash University <redacted>@monash.edu Tsz Hon Yuen Affiliation: Monash University <redacted>@monash.edu "
+ }
+}

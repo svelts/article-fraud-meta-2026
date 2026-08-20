@@ -1,0 +1,20 @@
+# full-text cache: fetched from arXiv by scripts/fetch_fulltext.py, not redistributed
+data/.cache/
+.cache/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# latex build products (main.pdf and slides.pdf are committed deliberately)
+*.aux
+*.bbl.bak
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc

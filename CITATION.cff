@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the study."
+title: "A Year of Machine Learning for Fraud Prevention: A Systematic Meta-Research Study of 385 arXiv Papers"
+abstract: >-
+  Data and code companion to a meta-research study of every fraud-prevention
+  machine-learning paper posted to arXiv between 1 August 2025 and 19 August
+  2026: 385 screened, 204 core, 202 coded from full text, with five
+  pre-registered hypotheses, a corpus-wide extraction of proposed-versus-
+  conventional comparisons, and a mechanical audit of every advertised artifact.
+type: dataset
+authors:
+  - family-names: Velts
+    given-names: Sergey
+    email: svelts@gmail.com
+    affiliation: "Independent researcher, Haar, Germany"
+date-released: 2026-08-19
+version: "1.0.0"
+doi: 10.5281/zenodo.22024048
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+keywords:
+  - fraud detection
+  - anti-money laundering
+  - meta-research
+  - systematic review
+  - evaluation methodology
+  - reproducibility
+# Add once the repository is pushed, then delete this comment.
+# repository-code: "https://github.com/<user>/fraudml26-meta"
